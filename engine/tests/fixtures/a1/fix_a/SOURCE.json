@@ -1,0 +1,5 @@
+{
+ "run": "a1-cand-A",
+ "flight": "20261117T160449-b1",
+ "note": "recorded ArduCopter SITL flight, message types filtered, values unchanged"
+}

@@ -1,0 +1,25 @@
+{
+ "generator": "tools/twinval/synth_b1.py",
+ "case": "rotated_0p5",
+ "seed": 1,
+ "parameters": {
+  "rot_deg": 0.5,
+  "noise_m": 0.0,
+  "expect_h": "FAIL"
+ },
+ "world": {
+  "crs": "EPSG:32640",
+  "origin": [
+   330000.0,
+   2776000.0
+  ],
+  "size_m": 120.0,
+  "ortho_res_m": 0.1,
+  "dsm_res_m": 0.2,
+  "target_m": 1.0,
+  "rtk_noise_m": {
+   "h": 0.015,
+   "v": 0.02
+  }
+ }
+}

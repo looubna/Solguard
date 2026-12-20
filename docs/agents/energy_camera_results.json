@@ -1,0 +1,499 @@
+{
+ "dataset": "Slade et al. 2021 (Nat Commun 12:4312), wearable sensor set: 13 people x 11 conditions",
+ "reference": "gas analyser, steady state, W",
+ "test": "leave one person out; scored per person and condition",
+ "camera_simulation": {
+  "frame_rate_hz": 10,
+  "speed_error_sd": 0.1,
+  "angles": [
+   "ANG_hip_flex_L",
+   "ANG_knee_L"
+  ]
+ },
+ "by_noise": {
+  "5_deg": {
+   "windows": 836,
+   "methods": {
+    "F_formula_speed": {
+     "n_person_conditions": 143,
+     "mae_w": 95.7,
+     "bias_w": -69.8,
+     "mape_pct": 24.9,
+     "r": 0.945,
+     "mae_by_kind_w": {
+      "backwards": 171.8,
+      "hop": 275.3,
+      "loaded": 65.5,
+      "run": 60.7,
+      "sideways": 128.7,
+      "walk": 54.4
+     },
+     "mape_by_kind_pct": {
+      "backwards": 44.7,
+      "hop": 72.4,
+      "loaded": 20.0,
+      "run": 7.3,
+      "sideways": 38.4,
+      "walk": 18.8
+     },
+     "per_person_mae_w": {
+      "S01": 95.9,
+      "S03": 124.2,
+      "S04": 68.1,
+      "S05": 65.0,
+      "S06": 88.9,
+      "S07": 107.2,
+      "S08": 124.0,
+      "S09": 104.1,
+      "S10": 132.5,
+      "S11": 96.4,
+      "S12": 81.0,
+      "S13": 73.8,
+      "S14": 82.4
+     }
+    },
+    "P_pose": {
+     "n_person_conditions": 143,
+     "mae_w": 50.5,
+     "bias_w": -12.5,
+     "mape_pct": 10.8,
+     "r": 0.959,
+     "mae_by_kind_w": {
+      "backwards": 55.7,
+      "hop": 51.4,
+      "loaded": 29.6,
+      "run": 83.6,
+      "sideways": 35.4,
+      "walk": 34.3
+     },
+     "mape_by_kind_pct": {
+      "backwards": 13.6,
+      "hop": 12.2,
+      "loaded": 9.3,
+      "run": 9.8,
+      "sideways": 11.0,
+      "walk": 11.2
+     },
+     "per_person_mae_w": {
+      "S01": 26.8,
+      "S03": 55.7,
+      "S04": 43.0,
+      "S05": 61.6,
+      "S06": 46.6,
+      "S07": 55.0,
+      "S08": 106.1,
+      "S09": 39.2,
+      "S10": 46.3,
+      "S11": 35.9,
+      "S12": 47.0,
+      "S13": 25.9,
+      "S14": 67.4
+     }
+    },
+    "PS_pose_speed": {
+     "n_person_conditions": 143,
+     "mae_w": 46.5,
+     "bias_w": -9.6,
+     "mape_pct": 10.0,
+     "r": 0.965,
+     "mae_by_kind_w": {
+      "backwards": 50.8,
+      "hop": 56.8,
+      "loaded": 26.7,
+      "run": 73.4,
+      "sideways": 35.2,
+      "walk": 31.6
+     },
+     "mape_by_kind_pct": {
+      "backwards": 12.4,
+      "hop": 13.5,
+      "loaded": 8.4,
+      "run": 8.6,
+      "sideways": 11.0,
+      "walk": 10.3
+     },
+     "per_person_mae_w": {
+      "S01": 30.0,
+      "S03": 52.4,
+      "S04": 34.9,
+      "S05": 47.9,
+      "S06": 40.5,
+      "S07": 52.3,
+      "S08": 94.9,
+      "S09": 36.7,
+      "S10": 60.5,
+      "S11": 32.3,
+      "S12": 41.4,
+      "S13": 25.2,
+      "S14": 54.9
+     }
+    },
+    "REF_leg_imu": {
+     "n_person_conditions": 143,
+     "mae_w": 56.8,
+     "bias_w": -7.9,
+     "mape_pct": 12.1,
+     "r": 0.928,
+     "mae_by_kind_w": {
+      "backwards": 53.6,
+      "hop": 32.7,
+      "loaded": 40.3,
+      "run": 98.5,
+      "sideways": 60.6,
+      "walk": 34.0
+     },
+     "mape_by_kind_pct": {
+      "backwards": 13.7,
+      "hop": 7.3,
+      "loaded": 12.5,
+      "run": 11.4,
+      "sideways": 20.0,
+      "walk": 10.8
+     },
+     "per_person_mae_w": {
+      "S01": 48.0,
+      "S03": 37.0,
+      "S04": 38.3,
+      "S05": 51.0,
+      "S06": 23.7,
+      "S07": 37.6,
+      "S08": 150.7,
+      "S09": 48.6,
+      "S10": 61.7,
+      "S11": 37.1,
+      "S12": 74.8,
+      "S13": 74.1,
+      "S14": 56.1
+     }
+    }
+   },
+   "load": {
+    "pose_speed": {
+     "windows": 232,
+     "accuracy_3_levels": 0.328,
+     "accuracy_loaded_vs_not": 0.621,
+     "chance_3_levels": 0.333
+    },
+    "leg_imu_reference": {
+     "windows": 232,
+     "accuracy_3_levels": 0.431,
+     "accuracy_loaded_vs_not": 0.664,
+     "chance_3_levels": 0.333
+    }
+   },
+   "leave_task_out": {
+    "pose_speed": {
+     "loaded": {
+      "mae_w": 26.1,
+      "mape_pct": 8.0,
+      "bias_w": 1.7
+     },
+     "sideways": {
+      "mae_w": 34.0,
+      "mape_pct": 10.8,
+      "bias_w": 17.6
+     },
+     "backwards": {
+      "mae_w": 72.4,
+      "mape_pct": 18.0,
+      "bias_w": -72.4
+     },
+     "hop": {
+      "mae_w": 135.5,
+      "mape_pct": 34.6,
+      "bias_w": -135.5
+     },
+     "run": {
+      "mae_w": 387.6,
+      "mape_pct": 45.6,
+      "bias_w": -387.6
+     }
+    },
+    "formula_speed": {
+     "backwards": 44.7,
+     "hop": 72.4,
+     "loaded": 20.0,
+     "run": 7.3,
+     "sideways": 38.4,
+     "walk": 18.8
+    }
+   },
+   "load_effect_measured": {
+    "+10%_bodyweight": {
+     "extra_w_mean": 17.1,
+     "extra_pct_mean": 5.8
+    },
+    "+20%_bodyweight": {
+     "extra_w_mean": 21.4,
+     "extra_pct_mean": 7.0
+    }
+   },
+   "paired": {
+    "formula_vs_pose_speed": {
+     "mae_a": 95.7,
+     "mae_b": 46.5,
+     "b_better_for": 13,
+     "people": 13,
+     "p": 0.0002
+    },
+    "pose_vs_pose_speed": {
+     "mae_a": 50.5,
+     "mae_b": 46.5,
+     "b_better_for": 11,
+     "people": 13,
+     "p": 0.0479
+    },
+    "pose_speed_vs_leg_imu": {
+     "mae_a": 46.5,
+     "mae_b": 56.8,
+     "b_better_for": 3,
+     "people": 13,
+     "p": 0.1416
+    }
+   }
+  },
+  "0_deg": {
+   "windows": 836,
+   "methods": {
+    "F_formula_speed": {
+     "n_person_conditions": 143,
+     "mae_w": 94.3,
+     "bias_w": -73.2,
+     "mape_pct": 24.3,
+     "r": 0.947,
+     "mae_by_kind_w": {
+      "backwards": 176.0,
+      "hop": 275.3,
+      "loaded": 59.2,
+      "run": 63.0,
+      "sideways": 128.0,
+      "walk": 50.1
+     },
+     "mape_by_kind_pct": {
+      "backwards": 45.9,
+      "hop": 72.4,
+      "loaded": 17.9,
+      "run": 7.4,
+      "sideways": 38.1,
+      "walk": 17.7
+     },
+     "per_person_mae_w": {
+      "S01": 99.7,
+      "S03": 112.3,
+      "S04": 59.1,
+      "S05": 66.8,
+      "S06": 94.2,
+      "S07": 100.5,
+      "S08": 131.3,
+      "S09": 104.2,
+      "S10": 110.2,
+      "S11": 99.9,
+      "S12": 99.1,
+      "S13": 64.9,
+      "S14": 83.0
+     }
+    },
+    "P_pose": {
+     "n_person_conditions": 143,
+     "mae_w": 51.7,
+     "bias_w": -12.3,
+     "mape_pct": 11.2,
+     "r": 0.955,
+     "mae_by_kind_w": {
+      "backwards": 60.6,
+      "hop": 55.3,
+      "loaded": 31.3,
+      "run": 83.3,
+      "sideways": 32.5,
+      "walk": 36.0
+     },
+     "mape_by_kind_pct": {
+      "backwards": 14.9,
+      "hop": 13.0,
+      "loaded": 9.8,
+      "run": 9.8,
+      "sideways": 10.2,
+      "walk": 11.9
+     },
+     "per_person_mae_w": {
+      "S01": 34.7,
+      "S03": 48.9,
+      "S04": 44.8,
+      "S05": 62.9,
+      "S06": 55.0,
+      "S07": 53.3,
+      "S08": 111.0,
+      "S09": 35.1,
+      "S10": 54.7,
+      "S11": 32.1,
+      "S12": 47.8,
+      "S13": 24.1,
+      "S14": 68.0
+     }
+    },
+    "PS_pose_speed": {
+     "n_person_conditions": 143,
+     "mae_w": 45.9,
+     "bias_w": -11.5,
+     "mape_pct": 10.0,
+     "r": 0.965,
+     "mae_by_kind_w": {
+      "backwards": 55.2,
+      "hop": 58.0,
+      "loaded": 26.0,
+      "run": 69.4,
+      "sideways": 32.1,
+      "walk": 33.3
+     },
+     "mape_by_kind_pct": {
+      "backwards": 13.5,
+      "hop": 13.5,
+      "loaded": 8.1,
+      "run": 8.0,
+      "sideways": 10.2,
+      "walk": 10.7
+     },
+     "per_person_mae_w": {
+      "S01": 28.3,
+      "S03": 41.8,
+      "S04": 40.7,
+      "S05": 48.4,
+      "S06": 43.7,
+      "S07": 43.0,
+      "S08": 102.9,
+      "S09": 32.0,
+      "S10": 63.8,
+      "S11": 23.6,
+      "S12": 51.4,
+      "S13": 20.9,
+      "S14": 57.0
+     }
+    }
+   }
+  },
+  "10_deg": {
+   "windows": 836,
+   "methods": {
+    "F_formula_speed": {
+     "n_person_conditions": 143,
+     "mae_w": 95.7,
+     "bias_w": -69.8,
+     "mape_pct": 24.9,
+     "r": 0.945,
+     "mae_by_kind_w": {
+      "backwards": 171.8,
+      "hop": 275.3,
+      "loaded": 65.5,
+      "run": 60.7,
+      "sideways": 128.7,
+      "walk": 54.4
+     },
+     "mape_by_kind_pct": {
+      "backwards": 44.7,
+      "hop": 72.4,
+      "loaded": 20.0,
+      "run": 7.3,
+      "sideways": 38.4,
+      "walk": 18.8
+     },
+     "per_person_mae_w": {
+      "S01": 95.9,
+      "S03": 124.2,
+      "S04": 68.1,
+      "S05": 65.0,
+      "S06": 88.9,
+      "S07": 107.2,
+      "S08": 124.0,
+      "S09": 104.1,
+      "S10": 132.5,
+      "S11": 96.4,
+      "S12": 81.0,
+      "S13": 73.8,
+      "S14": 82.4
+     }
+    },
+    "P_pose": {
+     "n_person_conditions": 143,
+     "mae_w": 51.5,
+     "bias_w": -13.9,
+     "mape_pct": 10.8,
+     "r": 0.957,
+     "mae_by_kind_w": {
+      "backwards": 56.5,
+      "hop": 57.2,
+      "loaded": 27.1,
+      "run": 86.0,
+      "sideways": 34.4,
+      "walk": 35.3
+     },
+     "mape_by_kind_pct": {
+      "backwards": 14.0,
+      "hop": 14.1,
+      "loaded": 8.4,
+      "run": 10.1,
+      "sideways": 10.6,
+      "walk": 11.2
+     },
+     "per_person_mae_w": {
+      "S01": 29.5,
+      "S03": 53.1,
+      "S04": 44.8,
+      "S05": 61.0,
+      "S06": 48.0,
+      "S07": 52.8,
+      "S08": 108.7,
+      "S09": 37.2,
+      "S10": 47.2,
+      "S11": 36.8,
+      "S12": 51.8,
+      "S13": 35.3,
+      "S14": 63.2
+     }
+    },
+    "PS_pose_speed": {
+     "n_person_conditions": 143,
+     "mae_w": 46.2,
+     "bias_w": -9.0,
+     "mape_pct": 9.9,
+     "r": 0.965,
+     "mae_by_kind_w": {
+      "backwards": 48.6,
+      "hop": 58.5,
+      "loaded": 27.0,
+      "run": 72.5,
+      "sideways": 34.3,
+      "walk": 31.6
+     },
+     "mape_by_kind_pct": {
+      "backwards": 11.9,
+      "hop": 14.2,
+      "loaded": 8.4,
+      "run": 8.5,
+      "sideways": 10.7,
+      "walk": 10.0
+     },
+     "per_person_mae_w": {
+      "S01": 25.2,
+      "S03": 52.5,
+      "S04": 39.2,
+      "S05": 49.2,
+      "S06": 38.0,
+      "S07": 49.8,
+      "S08": 96.0,
+      "S09": 41.1,
+      "S10": 58.6,
+      "S11": 28.5,
+      "S12": 38.7,
+      "S13": 28.9,
+      "S14": 54.8
+     }
+    }
+   }
+  }
+ },
+ "reference_m_w": {
+  "mean": 471,
+  "min": 179,
+  "max": 1295
+ }
+}

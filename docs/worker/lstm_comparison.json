@@ -1,0 +1,65 @@
+{
+ "title": "Ullah & Khan (2026) attention-LSTM adapted to our wristband data",
+ "samples": 19786,
+ "sequence": "last 8 readings",
+ "task": "tier at the next reading within 30 min (corrected data)",
+ "randomSplit": {
+  "Persistence (baseline)": {
+   "accuracy": 0.946,
+   "macroF1": 0.724,
+   "alertRecall": 0.926,
+   "alertPrecision": 0.917
+  },
+  "LSTM (their baseline)": {
+   "accuracy": 0.955,
+   "macroF1": 0.717,
+   "alertRecall": 0.923,
+   "alertPrecision": 0.956,
+   "alertAUC": 0.965
+  },
+  "Attention-LSTM (their model)": {
+   "accuracy": 0.955,
+   "macroF1": 0.717,
+   "alertRecall": 0.923,
+   "alertPrecision": 0.955,
+   "alertAUC": 0.966
+  },
+  "XGBoost (our choice)": {
+   "accuracy": 0.956,
+   "macroF1": 0.728,
+   "alertRecall": 0.924,
+   "alertPrecision": 0.956,
+   "alertAUC": 0.966
+  }
+ },
+ "lowo": {
+  "Persistence (baseline)": {
+   "accuracy": 0.944,
+   "macroF1": 0.726,
+   "alertRecall": 0.925,
+   "alertPrecision": 0.913
+  },
+  "LSTM (their baseline)": {
+   "accuracy": 0.953,
+   "macroF1": 0.714,
+   "alertRecall": 0.92,
+   "alertPrecision": 0.951,
+   "alertAUC": 0.962
+  },
+  "Attention-LSTM (their model)": {
+   "accuracy": 0.952,
+   "macroF1": 0.714,
+   "alertRecall": 0.92,
+   "alertPrecision": 0.948,
+   "alertAUC": 0.962
+  },
+  "XGBoost (our choice)": {
+   "accuracy": 0.954,
+   "macroF1": 0.716,
+   "alertRecall": 0.922,
+   "alertPrecision": 0.953,
+   "alertAUC": 0.964
+  },
+  "workers": 20
+ }
+}

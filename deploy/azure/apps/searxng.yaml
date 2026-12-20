@@ -1,0 +1,19 @@
+# Web search for the AI settings assistant (internal only; starts when the assistant searches).
+location: ${LOCATION}
+properties:
+  managedEnvironmentId: ${ENV_ID}
+  configuration:
+    activeRevisionsMode: Single
+    ingress: {external: false, targetPort: 8080, transport: auto, allowInsecure: true}
+    secrets: [{name: searx-secret, value: "${SEARX_SECRET}"}]
+  template:
+    containers:
+      - name: searxng
+        image: docker.io/searxng/searxng:2026.11.15-2d500cb6b
+        resources: {cpu: 0.25, memory: 0.5Gi}
+        env:
+          - {name: SEARXNG_SETTINGS_PATH, value: /share/searxng/settings.yml}
+          - {name: SEARXNG_SECRET, secretRef: searx-secret}
+        volumeMounts: [{volumeName: data, mountPath: /share}]
+    scale: {minReplicas: 0, maxReplicas: 1}
+    volumes: [{name: data, storageType: AzureFile, storageName: data, mountOptions: "dir_mode=0777,file_mode=0777"}]

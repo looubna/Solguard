@@ -1,0 +1,125 @@
+{
+ "dataset": "WEEE (Gashi et al. 2022), 17 people",
+ "reference": "gas analyser (VO2 Master), 30 s windows",
+ "inputs": "wristband accelerometer only + simulated camera (activity, treadmill speed +/-10 %)",
+ "methods": {
+  "W_wrist_imu": {
+   "windows": 602,
+   "mae_w": 79.2,
+   "bias_w": -0.8,
+   "mape_pct": 37.6,
+   "r": 0.783,
+   "mae_by_activity_w": {
+    "Cycle1": 78.9,
+    "Cycle2": 114.5,
+    "Run1": 116.9,
+    "Run2": 170.2,
+    "Sit": 20.6,
+    "Stand": 28.4
+   },
+   "per_person_mae_w": {
+    "P01": 78.8,
+    "P02": 107.8,
+    "P03": 94.1,
+    "P04": 71.2,
+    "P05": 53.5,
+    "P06": 137.3,
+    "P07": 74.4,
+    "P08": 77.9,
+    "P09": 42.9,
+    "P10": 118.2,
+    "P11": 68.9,
+    "P12": 111.0,
+    "P13": 101.9,
+    "P14": 18.2,
+    "P15": 73.1,
+    "P16": 49.0,
+    "P17": 42.2
+   }
+  },
+  "C_camera": {
+   "windows": 602,
+   "mae_w": 76.8,
+   "bias_w": -2.4,
+   "mape_pct": 32.7,
+   "r": 0.741,
+   "mae_by_activity_w": {
+    "Cycle1": 91.8,
+    "Cycle2": 132.9,
+    "Run1": 100.9,
+    "Run2": 142.2,
+    "Sit": 13.9,
+    "Stand": 13.6
+   },
+   "per_person_mae_w": {
+    "P01": 37.3,
+    "P02": 58.3,
+    "P03": 108.0,
+    "P04": 126.0,
+    "P05": 63.9,
+    "P06": 144.7,
+    "P07": 28.2,
+    "P08": 69.0,
+    "P09": 69.0,
+    "P10": 51.8,
+    "P11": 45.5,
+    "P12": 133.9,
+    "P13": 41.5,
+    "P14": 3.8,
+    "P15": 127.2,
+    "P16": 77.4,
+    "P17": 100.4
+   }
+  },
+  "WC_wrist_imu_and_camera": {
+   "windows": 602,
+   "mae_w": 77.0,
+   "bias_w": -3.9,
+   "mape_pct": 33.4,
+   "r": 0.779,
+   "mae_by_activity_w": {
+    "Cycle1": 72.3,
+    "Cycle2": 112.7,
+    "Run1": 127.7,
+    "Run2": 176.0,
+    "Sit": 15.8,
+    "Stand": 18.6
+   },
+   "per_person_mae_w": {
+    "P01": 68.0,
+    "P02": 103.8,
+    "P03": 89.5,
+    "P04": 73.3,
+    "P05": 51.0,
+    "P06": 134.0,
+    "P07": 60.4,
+    "P08": 80.2,
+    "P09": 44.7,
+    "P10": 128.5,
+    "P11": 50.6,
+    "P12": 124.3,
+    "P13": 85.3,
+    "P14": 16.8,
+    "P15": 72.4,
+    "P16": 48.2,
+    "P17": 55.7
+   }
+  }
+ },
+ "paired": {
+  "wrist_vs_wrist_camera": {
+   "mae_a": 77.7,
+   "mae_b": 75.7,
+   "b_better_for": 11,
+   "people": 17,
+   "p": 0.2842
+  },
+  "camera_vs_wrist_camera": {
+   "mae_a": 75.6,
+   "mae_b": 75.7,
+   "b_better_for": 9,
+   "people": 17,
+   "p": 0.9632
+  }
+ }
+}

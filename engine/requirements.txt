@@ -1,0 +1,41 @@
+# Engine (FastAPI + risk step). SOLWEIG itself runs in QGIS: see README "QGIS + UMEP" (conda env qgis-umep,
+# UMEP for processing 3.0, tools/patch_umep.py).
+thermofeel==2.3.0
+numpy
+scipy
+rasterio
+shapely
+pyproj
+fastapi
+uvicorn
+websockets==13.1  # live weather stations stream readings over WebSocket (uvicorn serves it)
+python-multipart
+httpx
+pillow
+scikit-image==0.25.2
+laspy[lazrs]==2.5.4
+# worker monitoring (engine/worker); XGBoost/LightGBM need the OpenMP runtime on macOS: brew install libomp
+openpyxl==3.1.5
+scikit-learn==1.6.1
+xgboost==2.1.4
+lightgbm==4.6.0
+catboost==1.2.8
+joblib
+# tests (reference implementations)
+pytest
+pythermalcomfort
+# Agent 1, workload & activity (engine/workload): detection/tracking, pose, video. Licences: docs/agents/licences.md
+ultralytics==8.4.198
+rtmlib==0.0.16
+onnxruntime==1.31.1
+opencv-python-headless==5.0.0.93
+pyyaml==6.0.3
+torch==2.15.0
+lap
+transformers==4.57.1  # X-CLIP appearance path (workload/appearance.py)
+safetensors
+peft>=0.17          # slow path: LoRA add-on for the site-adapted video-language model (workload/vlm.py)
+kornia>=0.8          # automatic camera calibration: ALIKED + LightGlue matching (workload/camreg.py)
+pymavlink==2.4.49  # Drone Operations live link (engine/flight/link.py): MAVLink to ArduPilot / PX4 and the ArduPilot simulator
+paho-mqtt==2.1.0    # DJI Pilot 2 link (engine/djicloud/mqtt.py): the controller's and drone's live status
+minio==7.2.15       # DJI Pilot 2 link (engine/djicloud/media.py): photo store, short-lived upload credentials

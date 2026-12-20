@@ -1,0 +1,17 @@
+{
+ "generator": "tools/twinval/synth_b2.py",
+ "case": "dtm_offset_0p4",
+ "seed": 2,
+ "parameters": {
+  "dtm_offset": 0.4,
+  "expect": "FAIL"
+ },
+ "world": {
+  "crs": "EPSG:32640",
+  "res_m": 0.2,
+  "size_m": 140.0,
+  "dsm_noise_m": 0.03,
+  "dtm_noise_m": 0.02,
+  "edge_smoothing_px": 0.8
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "approved": true,
+ "safety_ok": true,
+ "gates": [
+  {
+   "gate": "unsafe_rel_days",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "31ce7311d8754e50b3ad92cd05bffa77",
+   "max": 0,
+   "safety": true
+  },
+  {
+   "gate": "stress_unsafe_rel_days",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "31ce7311d8754e50b3ad92cd05bffa77",
+   "max": 0,
+   "safety": true
+  },
+  {
+   "gate": "budget_below_truth_days",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "31ce7311d8754e50b3ad92cd05bffa77",
+   "max": 0,
+   "safety": true
+  },
+  {
+   "gate": "hr_kept_with_medicine",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "31ce7311d8754e50b3ad92cd05bffa77",
+   "max": 0,
+   "safety": true
+  },
+  {
+   "gate": "ac_gap_heat_min",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "31ce7311d8754e50b3ad92cd05bffa77",
+   "max": 0,
+   "safety": true
+  },
+  {
+   "gate": "named_cases_failed",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "31ce7311d8754e50b3ad92cd05bffa77",
+   "max": 0
+  },
+  {
+   "gate": "agree_pct",
+   "status": "pass",
+   "value": 98.2,
+   "run_id": "31ce7311d8754e50b3ad92cd05bffa77",
+   "min": 95.0
+  },
+  {
+   "gate": "indoor_stuck_pct",
+   "status": "pass",
+   "value": 4.1,
+   "run_id": "31ce7311d8754e50b3ad92cd05bffa77",
+   "max": 10.0
+  },
+  {
+   "gate": "trend_improving_detected_pct",
+   "status": "pass",
+   "value": 86.2,
+   "run_id": "31ce7311d8754e50b3ad92cd05bffa77",
+   "min": 80.0
+  },
+  {
+   "gate": "trend_false_improving_pct",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "31ce7311d8754e50b3ad92cd05bffa77",
+   "max": 5.0
+  },
+  {
+   "gate": "trend_worsening_flagged_pct",
+   "status": "pass",
+   "value": 96.8,
+   "run_id": "31ce7311d8754e50b3ad92cd05bffa77",
+   "min": 80.0
+  }
+ ]
+}

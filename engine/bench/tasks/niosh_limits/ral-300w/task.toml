@@ -1,0 +1,10 @@
+id = "niosh_limits/ral-300w"
+suite = "niosh_limits"
+version = "1.0.0"
+kind = "regression"
+split = "dev"
+source = "synthetic"
+group = "ral-300w"
+oracle_source = "NIOSH 2016 Criteria for a Recommended Standard (DHHS 2016-106), RAL = 59.9 - 14.1 log10 M; worked out by hand, not by the engine"
+must_fail = ["empty"]
+owner = "ATRiUM"

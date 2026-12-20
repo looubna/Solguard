@@ -1,0 +1,13 @@
+{
+ "id": "20261117T160449-b1",
+ "mission": "m-75e34d6b03",
+ "sortie": 0,
+ "kind": "sitl",
+ "address": "tcp:127.0.0.1:5770",
+ "by": {
+  "id": "a1-runner",
+  "name": "A1 test runner"
+ },
+ "uploadedAt": 1794931489.357132,
+ "items": 53
+}

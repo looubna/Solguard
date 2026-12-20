@@ -1,0 +1,768 @@
+{
+ "prospie": {
+  "ectemp": {
+   "1min raw": {
+    "all": {
+     "n": 8572,
+     "rmse": 0.341,
+     "bias": -0.017,
+     "within03pct": 68.0,
+     "within063pct": 92.8
+    },
+    "core>=38.0": {
+     "n": 3963,
+     "rmse": 0.418,
+     "bias": -0.104,
+     "within03pct": 58.8,
+     "within063pct": 86.1
+    },
+    "core<38.0": {
+     "n": 4609,
+     "rmse": 0.258,
+     "bias": 0.059,
+     "within03pct": 75.8,
+     "within063pct": 98.5
+    },
+    "work": {
+     "n": 6669,
+     "rmse": 0.317,
+     "bias": 0.031,
+     "within03pct": 70.7,
+     "within063pct": 94.2
+    },
+    "rest": {
+     "n": 1903,
+     "rmse": 0.416,
+     "bias": -0.182,
+     "within03pct": 58.2,
+     "within063pct": 87.9
+    },
+    "hot (WBGT>=25)": {
+     "n": 7240,
+     "rmse": 0.351,
+     "bias": -0.02,
+     "within03pct": 67.8,
+     "within063pct": 91.8
+    },
+    "cool (WBGT<25)": {
+     "n": 1332,
+     "rmse": 0.283,
+     "bias": 0.002,
+     "within03pct": 68.6,
+     "within063pct": 98.2
+    },
+    "impermeable clothing": {
+     "n": 2710,
+     "rmse": 0.412,
+     "bias": -0.169,
+     "within03pct": 59.3,
+     "within063pct": 87.3
+    },
+    "people": 22,
+    "trials": 100,
+    "missedHotPct": 10.6
+   },
+   "6min held": {
+    "all": {
+     "n": 1411,
+     "rmse": 0.343,
+     "bias": -0.042,
+     "within03pct": 68.5,
+     "within063pct": 92.8
+    },
+    "core>=38.0": {
+     "n": 665,
+     "rmse": 0.417,
+     "bias": -0.127,
+     "within03pct": 60.8,
+     "within063pct": 86.8
+    },
+    "core<38.0": {
+     "n": 746,
+     "rmse": 0.26,
+     "bias": 0.034,
+     "within03pct": 75.5,
+     "within063pct": 98.1
+    },
+    "work": {
+     "n": 1099,
+     "rmse": 0.323,
+     "bias": -0.019,
+     "within03pct": 70.4,
+     "within063pct": 94.2
+    },
+    "rest": {
+     "n": 312,
+     "rmse": 0.405,
+     "bias": -0.121,
+     "within03pct": 61.9,
+     "within063pct": 87.8
+    },
+    "hot (WBGT>=25)": {
+     "n": 1189,
+     "rmse": 0.352,
+     "bias": -0.046,
+     "within03pct": 68.0,
+     "within063pct": 91.8
+    },
+    "cool (WBGT<25)": {
+     "n": 222,
+     "rmse": 0.292,
+     "bias": -0.018,
+     "within03pct": 71.6,
+     "within063pct": 97.7
+    },
+    "impermeable clothing": {
+     "n": 447,
+     "rmse": 0.425,
+     "bias": -0.2,
+     "within03pct": 57.9,
+     "within063pct": 86.6
+    },
+    "people": 22,
+    "trials": 100,
+    "missedHotPct": 12.9
+   },
+   "6min raw": {
+    "all": {
+     "n": 1411,
+     "rmse": 0.512,
+     "bias": -0.396,
+     "within03pct": 42.1,
+     "within063pct": 78.9
+    },
+    "core>=38.0": {
+     "n": 665,
+     "rmse": 0.675,
+     "bias": -0.584,
+     "within03pct": 19.4,
+     "within063pct": 56.1
+    },
+    "core<38.0": {
+     "n": 746,
+     "rmse": 0.3,
+     "bias": -0.227,
+     "within03pct": 62.3,
+     "within063pct": 99.2
+    },
+    "work": {
+     "n": 1099,
+     "rmse": 0.456,
+     "bias": -0.35,
+     "within03pct": 47.1,
+     "within063pct": 82.9
+    },
+    "rest": {
+     "n": 312,
+     "rmse": 0.671,
+     "bias": -0.556,
+     "within03pct": 24.4,
+     "within063pct": 64.7
+    },
+    "hot (WBGT>=25)": {
+     "n": 1189,
+     "rmse": 0.526,
+     "bias": -0.404,
+     "within03pct": 42.4,
+     "within063pct": 77.1
+    },
+    "cool (WBGT<25)": {
+     "n": 222,
+     "rmse": 0.428,
+     "bias": -0.35,
+     "within03pct": 40.5,
+     "within063pct": 88.3
+    },
+    "impermeable clothing": {
+     "n": 447,
+     "rmse": 0.639,
+     "bias": -0.524,
+     "within03pct": 28.0,
+     "within063pct": 66.9
+    },
+    "people": 22,
+    "trials": 100,
+    "missedHotPct": 55.0
+   }
+  },
+  "recovery": {
+   "every1min": {
+    "rests": 93,
+    "judged": 91,
+    "judgedPct": 97.8,
+    "agreementPct": 61.5,
+    "falseRecovered": 10,
+    "falseRecoveredCore38": 6,
+    "extendedNeedlessly": 25,
+    "truthNotRecovered": 37
+   },
+   "every6min": {
+    "rests": 93,
+    "judged": 86,
+    "judgedPct": 92.5,
+    "agreementPct": 62.8,
+    "falseRecovered": 10,
+    "falseRecoveredCore38": 6,
+    "extendedNeedlessly": 22,
+    "truthNotRecovered": 37
+   }
+  },
+  "recoveryHeartRateOnly": {
+   "every1min": {
+    "rests": 93,
+    "judged": 91,
+    "judgedPct": 97.8,
+    "agreementPct": 60.4,
+    "falseRecovered": 11,
+    "falseRecoveredCore38": 7,
+    "extendedNeedlessly": 25,
+    "truthNotRecovered": 37
+   },
+   "every6min": {
+    "rests": 93,
+    "judged": 86,
+    "judgedPct": 92.5,
+    "agreementPct": 70.9,
+    "falseRecovered": 10,
+    "falseRecoveredCore38": 6,
+    "extendedNeedlessly": 15,
+    "truthNotRecovered": 37
+   }
+  },
+  "alerts": {
+   "rules": {
+    "live (one reading)": {
+     "eventTrials": 31,
+     "caught": 25,
+     "caughtPct": 80.6,
+     "medianLeadMin": 18.0,
+     "p10LeadMin": 8.2,
+     "falseAlarms": 48,
+     "exposureH": 131.5,
+     "falsePerHour": 0.365,
+     "trialsWithFalseAlarm": 31,
+     "lateOnly": 4,
+     "falseMinutesPerHour": 5.28
+    },
+    "confirm 2 readings": {
+     "eventTrials": 31,
+     "caught": 23,
+     "caughtPct": 74.2,
+     "medianLeadMin": 14.0,
+     "p10LeadMin": 4.2,
+     "falseAlarms": 29,
+     "exposureH": 131.5,
+     "falsePerHour": 0.22,
+     "trialsWithFalseAlarm": 24,
+     "lateOnly": 6,
+     "falseMinutesPerHour": 3.26
+    },
+    "hysteresis": {
+     "eventTrials": 31,
+     "caught": 25,
+     "caughtPct": 80.6,
+     "medianLeadMin": 18.0,
+     "p10LeadMin": 8.2,
+     "falseAlarms": 44,
+     "exposureH": 131.5,
+     "falsePerHour": 0.335,
+     "trialsWithFalseAlarm": 31,
+     "lateOnly": 4,
+     "falseMinutesPerHour": 6.7
+    },
+    "confirm + hysteresis": {
+     "eventTrials": 31,
+     "caught": 23,
+     "caughtPct": 74.2,
+     "medianLeadMin": 14.0,
+     "p10LeadMin": 4.2,
+     "falseAlarms": 27,
+     "exposureH": 131.5,
+     "falsePerHour": 0.205,
+     "trialsWithFalseAlarm": 24,
+     "lateOnly": 6,
+     "falseMinutesPerHour": 4.02
+    }
+   },
+   "vsLive95": {
+    "confirm 2 readings": {
+     "caughtPctDiff95": [
+      -16.0,
+      0.0
+     ],
+     "falsePerHourDiff95": [
+      -0.219,
+      -0.082
+     ]
+    },
+    "hysteresis": {
+     "caughtPctDiff95": [
+      0.0,
+      0.0
+     ],
+     "falsePerHourDiff95": [
+      -0.059,
+      -0.007
+     ]
+    },
+    "confirm + hysteresis": {
+     "caughtPctDiff95": [
+      -16.0,
+      0.0
+     ],
+     "falsePerHourDiff95": [
+      -0.242,
+      -0.09
+     ]
+    }
+   },
+   "decisionRule": "Adopt the candidate with the fewest false alarms per hour among those that keep caught % within 3 points of the live rule, a median warning >= 10 min and a worst-10 % warning >= 5 min, and only if it cuts false alarms per hour by at least 25 %; otherwise keep the live rule.",
+   "chosen": "live (one reading)"
+  },
+  "twoStep": {
+   "rule": "Margin m (chosen on training people only, scored on left-out people): a forecast at least m over the stop line, or ECTemp >= 38.5, stops work at once; a forecast less than m over it gives \"slow down\" first and stops work if the next reading is still over. Among margins keeping (a) every hot trial warned that the one-reading rule warned (yellow or orange counts) and (b) stop-work caught within 1 trial of the one-reading rule, choose the one with the fewest stop-work false alarms per hour; none -> m = 0 (the one-reading rule). Adopt if, on left-out people, (a) and (b) hold, the median warning is not shorter, stop-work false alarms per hour fall by >= 25 % and those \"for nothing\" (core stayed < 38.0) do not rise.",
+   "marginsPerFold": [
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.15,
+    0.1,
+    0.15,
+    0.15,
+    0.15
+   ],
+   "oneReading": {
+    "eventTrials": 31,
+    "caught": 25,
+    "caughtPct": 80.6,
+    "medianLeadMin": 14.0,
+    "p10LeadMin": 5.0,
+    "falsePerHour": 0.327,
+    "forNothingPerHour": 0.046,
+    "forNothing": 6,
+    "nearMiss": 37,
+    "warnedCaught": 30,
+    "warnedMedianLeadMin": 22.0
+   },
+   "twoStep": {
+    "eventTrials": 31,
+    "caught": 24,
+    "caughtPct": 77.4,
+    "medianLeadMin": 13.0,
+    "p10LeadMin": 4.3,
+    "falsePerHour": 0.243,
+    "forNothingPerHour": 0.023,
+    "forNothing": 3,
+    "nearMiss": 29,
+    "warnedCaught": 30,
+    "warnedMedianLeadMin": 22.0
+   },
+   "adopt": true,
+   "finalMarginC": 0.15,
+   "allMargins": {
+    "0.0": {
+     "eventTrials": 31,
+     "caught": 25,
+     "caughtPct": 80.6,
+     "medianLeadMin": 14.0,
+     "p10LeadMin": 5.0,
+     "falsePerHour": 0.327,
+     "forNothingPerHour": 0.046,
+     "forNothing": 6,
+     "nearMiss": 37,
+     "warnedCaught": 30,
+     "warnedMedianLeadMin": 22.0
+    },
+    "0.05": {
+     "eventTrials": 31,
+     "caught": 24,
+     "caughtPct": 77.4,
+     "medianLeadMin": 14.0,
+     "p10LeadMin": 5.0,
+     "falsePerHour": 0.274,
+     "forNothingPerHour": 0.03,
+     "forNothing": 4,
+     "nearMiss": 32,
+     "warnedCaught": 30,
+     "warnedMedianLeadMin": 22.0
+    },
+    "0.1": {
+     "eventTrials": 31,
+     "caught": 24,
+     "caughtPct": 77.4,
+     "medianLeadMin": 13.0,
+     "p10LeadMin": 4.3,
+     "falsePerHour": 0.243,
+     "forNothingPerHour": 0.023,
+     "forNothing": 3,
+     "nearMiss": 29,
+     "warnedCaught": 30,
+     "warnedMedianLeadMin": 22.0
+    },
+    "0.15": {
+     "eventTrials": 31,
+     "caught": 24,
+     "caughtPct": 77.4,
+     "medianLeadMin": 12.0,
+     "p10LeadMin": 4.0,
+     "falsePerHour": 0.236,
+     "forNothingPerHour": 0.023,
+     "forNothing": 3,
+     "nearMiss": 28,
+     "warnedCaught": 30,
+     "warnedMedianLeadMin": 22.0
+    },
+    "0.2": {
+     "eventTrials": 31,
+     "caught": 24,
+     "caughtPct": 77.4,
+     "medianLeadMin": 11.5,
+     "p10LeadMin": 4.0,
+     "falsePerHour": 0.236,
+     "forNothingPerHour": 0.023,
+     "forNothing": 3,
+     "nearMiss": 28,
+     "warnedCaught": 30,
+     "warnedMedianLeadMin": 22.0
+    },
+    "0.25": {
+     "eventTrials": 31,
+     "caught": 22,
+     "caughtPct": 71.0,
+     "medianLeadMin": 12.5,
+     "p10LeadMin": 4.1,
+     "falsePerHour": 0.228,
+     "forNothingPerHour": 0.023,
+     "forNothing": 3,
+     "nearMiss": 27,
+     "warnedCaught": 30,
+     "warnedMedianLeadMin": 22.0
+    },
+    "0.3": {
+     "eventTrials": 31,
+     "caught": 22,
+     "caughtPct": 71.0,
+     "medianLeadMin": 12.0,
+     "p10LeadMin": 4.1,
+     "falsePerHour": 0.22,
+     "forNothingPerHour": 0.023,
+     "forNothing": 3,
+     "nearMiss": 26,
+     "warnedCaught": 30,
+     "warnedMedianLeadMin": 22.0
+    }
+   }
+  },
+  "data": {
+   "people": 40,
+   "trials": 155,
+   "readingsEveryMin": 6
+  }
+ },
+ "generated": {
+  "seeds": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "perSeed": [
+   {
+    "shifts": 60,
+    "artefact_only_stop": 0,
+    "artefact_shifts": 12,
+    "poor_signal_shown_normal": 0,
+    "poor_signal_shifts": 43,
+    "strain_caught_pct": 100.0,
+    "strain_shifts": 4,
+    "calm_false_stop": 0,
+    "calm_shifts": 41
+   },
+   {
+    "shifts": 60,
+    "artefact_only_stop": 0,
+    "artefact_shifts": 22,
+    "poor_signal_shown_normal": 0,
+    "poor_signal_shifts": 38,
+    "strain_caught_pct": 100.0,
+    "strain_shifts": 6,
+    "calm_false_stop": 0,
+    "calm_shifts": 42
+   },
+   {
+    "shifts": 60,
+    "artefact_only_stop": 0,
+    "artefact_shifts": 16,
+    "poor_signal_shown_normal": 0,
+    "poor_signal_shifts": 40,
+    "strain_caught_pct": 100.0,
+    "strain_shifts": 5,
+    "calm_false_stop": 0,
+    "calm_shifts": 39
+   },
+   {
+    "shifts": 60,
+    "artefact_only_stop": 0,
+    "artefact_shifts": 17,
+    "poor_signal_shown_normal": 0,
+    "poor_signal_shifts": 39,
+    "strain_caught_pct": 100.0,
+    "strain_shifts": 3,
+    "calm_false_stop": 0,
+    "calm_shifts": 43
+   },
+   {
+    "shifts": 60,
+    "artefact_only_stop": 0,
+    "artefact_shifts": 16,
+    "poor_signal_shown_normal": 0,
+    "poor_signal_shifts": 37,
+    "strain_caught_pct": 100.0,
+    "strain_shifts": 7,
+    "calm_false_stop": 0,
+    "calm_shifts": 43
+   }
+  ],
+  "total": {
+   "shifts": 300,
+   "artefact_only_stop": 0,
+   "artefact_shifts": 83,
+   "poor_signal_shown_normal": 0,
+   "poor_signal_shifts": 197,
+   "strain_shifts": 25,
+   "calm_false_stop": 0,
+   "calm_shifts": 208,
+   "strain_caught_pct": 100.0
+  },
+  "named": [
+   {
+    "case": "One motion spike during steady work (6-min readings): no stop-work",
+    "pass": true,
+    "got": "strain level max 1 (expected < 2)"
+   },
+   {
+    "case": "Stuck sensor: check the wristband, never normal work",
+    "pass": true,
+    "got": "instruction check_band"
+   },
+   {
+    "case": "Weak PPG signal: check the wristband",
+    "pass": true,
+    "got": "instruction check_band"
+   },
+   {
+    "case": "Wristband silent 20 min: never normal work",
+    "pass": true,
+    "got": "level 1"
+   },
+   {
+    "case": "True heat strain (heart rate climbing to 170): stop work",
+    "pass": true,
+    "got": "strain level max 3 (expected >= 2)"
+   },
+   {
+    "case": "Rest with 1-min readings: heart rate back but core still high: break not over",
+    "pass": true,
+    "got": "body not_yet"
+   },
+   {
+    "case": "Rest with 6-min readings: judged with low confidence or said not checked (never silent)",
+    "pass": true,
+    "got": "body recovered (low)"
+   },
+   {
+    "case": "Heart rate not reliable (medicine): no heart-rate alerts, rules only",
+    "pass": true,
+    "got": "strain level max 0 (expected < 1); reasons ['rules_only']"
+   },
+   {
+    "case": "No register value: resting heart rate assumed 70 (said so)",
+    "pass": true,
+    "got": "baseline assumed"
+   },
+   {
+    "case": "Readings every 6 min: the 1-min checks are listed as not run",
+    "pass": true,
+    "got": "not run ['recovery_hr_1min', 'body_recovery_2min']"
+   },
+   {
+    "case": "Steady work 4 h at about 104 bpm, 1-min readings: no warning (the forecast follows a flat core)",
+    "pass": true,
+    "got": "strain level max 0 (expected < 1)"
+   },
+   {
+    "case": "Steady work 4 h at about 104 bpm, 6-min readings: no warning",
+    "pass": true,
+    "got": "strain level max 0 (expected < 1)"
+   }
+  ],
+  "namedPassed": 12,
+  "namedTotal": 12
+ },
+ "coreNow": {
+  "tradeoffOutOfFold": {
+   "37.5": {
+    "wrongRecoveredCore38": 2,
+    "wrongRecovered": 2,
+    "lengthenedNeedlessly": 46
+   },
+   "37.55": {
+    "wrongRecoveredCore38": 2,
+    "wrongRecovered": 2,
+    "lengthenedNeedlessly": 43
+   },
+   "37.6": {
+    "wrongRecoveredCore38": 2,
+    "wrongRecovered": 2,
+    "lengthenedNeedlessly": 41
+   },
+   "37.65": {
+    "wrongRecoveredCore38": 2,
+    "wrongRecovered": 2,
+    "lengthenedNeedlessly": 36
+   },
+   "37.7": {
+    "wrongRecoveredCore38": 2,
+    "wrongRecovered": 4,
+    "lengthenedNeedlessly": 33
+   },
+   "37.75": {
+    "wrongRecoveredCore38": 2,
+    "wrongRecovered": 5,
+    "lengthenedNeedlessly": 31
+   },
+   "37.8": {
+    "wrongRecoveredCore38": 4,
+    "wrongRecovered": 7,
+    "lengthenedNeedlessly": 28
+   },
+   "37.85": {
+    "wrongRecoveredCore38": 4,
+    "wrongRecovered": 7,
+    "lengthenedNeedlessly": 24
+   },
+   "37.9": {
+    "wrongRecoveredCore38": 5,
+    "wrongRecovered": 8,
+    "lengthenedNeedlessly": 23
+   },
+   "37.95": {
+    "wrongRecoveredCore38": 5,
+    "wrongRecovered": 9,
+    "lengthenedNeedlessly": 20
+   },
+   "38.0": {
+    "wrongRecoveredCore38": 5,
+    "wrongRecovered": 9,
+    "lengthenedNeedlessly": 17
+   }
+  },
+  "cutRule": "On the training people's rests, choose the cut that minimises 3 x (breaks called recovered while the measured core is >= 38.0 C) + (breaks made longer while the body had recovered); ties: the lower cut.",
+  "cutsPerFold": [
+   38.0,
+   38.0,
+   38.0,
+   38.0,
+   38.0,
+   38.0,
+   38.0,
+   38.0,
+   38.0,
+   38.0
+  ],
+  "settingsPerFold": [
+   {
+    "max_depth": 3,
+    "n_estimators": 200,
+    "min_child_weight": 10
+   },
+   {
+    "max_depth": 3,
+    "n_estimators": 200,
+    "min_child_weight": 10
+   },
+   {
+    "max_depth": 5,
+    "n_estimators": 200,
+    "min_child_weight": 1
+   },
+   {
+    "max_depth": 3,
+    "n_estimators": 200,
+    "min_child_weight": 1
+   },
+   {
+    "max_depth": 5,
+    "n_estimators": 200,
+    "min_child_weight": 10
+   },
+   {
+    "max_depth": 5,
+    "n_estimators": 200,
+    "min_child_weight": 1
+   },
+   {
+    "max_depth": 7,
+    "n_estimators": 200,
+    "min_child_weight": 1
+   },
+   {
+    "max_depth": 3,
+    "n_estimators": 200,
+    "min_child_weight": 1
+   },
+   {
+    "max_depth": 3,
+    "n_estimators": 200,
+    "min_child_weight": 1
+   },
+   {
+    "max_depth": 5,
+    "n_estimators": 200,
+    "min_child_weight": 1
+   }
+  ],
+  "estimateRmseAll": 0.282,
+  "estimateRmseRestEnd": 0.35,
+  "heldOut": {
+   "heart rate only (Brouha)": {
+    "rests": 92,
+    "judged": 83,
+    "wrongRecoveredCore38": 6,
+    "wrongRecovered": 10,
+    "lengthenedNeedlessly": 14,
+    "hotRests": 28,
+    "notRecovered": 34
+   },
+   "heart rate + ECTemp < 38.0 (before)": {
+    "rests": 92,
+    "judged": 83,
+    "wrongRecoveredCore38": 6,
+    "wrongRecovered": 10,
+    "lengthenedNeedlessly": 14,
+    "hotRests": 28,
+    "notRecovered": 34
+   },
+   "heart rate + core model < cut (new)": {
+    "rests": 92,
+    "judged": 83,
+    "wrongRecoveredCore38": 5,
+    "wrongRecovered": 9,
+    "lengthenedNeedlessly": 17,
+    "hotRests": 28,
+    "notRecovered": 34
+   }
+  },
+  "final": {
+   "settings": {
+    "max_depth": 3,
+    "n_estimators": 200,
+    "min_child_weight": 1
+   },
+   "cutC": 38.0
+  }
+ }
+}

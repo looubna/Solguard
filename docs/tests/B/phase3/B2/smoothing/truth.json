@@ -1,0 +1,111 @@
+{
+ "case": "smoothing",
+ "expect": "FAIL",
+ "expect_rules": {},
+ "objects": {
+  "BLD1": {
+   "category": "building",
+   "true_height": 9.5,
+   "measured_height": 9.486322687276532,
+   "effects": []
+  },
+  "BLD2": {
+   "category": "building",
+   "true_height": 6.2,
+   "measured_height": 6.2067443581367865,
+   "effects": []
+  },
+  "BLD3": {
+   "category": "building",
+   "true_height": 3.3,
+   "measured_height": 3.3408274664063273,
+   "effects": []
+  },
+  "CON1": {
+   "category": "container",
+   "true_height": 2.59,
+   "measured_height": 2.5776160998250996,
+   "effects": []
+  },
+  "CON2": {
+   "category": "container",
+   "true_height": 2.59,
+   "measured_height": 2.5991900946861013,
+   "effects": []
+  },
+  "CON3": {
+   "category": "container",
+   "true_height": 5.18,
+   "measured_height": 5.235664879569913,
+   "effects": []
+  },
+  "CON4": {
+   "category": "container",
+   "true_height": 2.9,
+   "measured_height": 2.900611386012408,
+   "effects": []
+  },
+  "TRE1": {
+   "category": "tree",
+   "true_height": 6.5,
+   "measured_height": 6.54690598802002,
+   "effects": [
+    "crown top reconstructed 5 % low"
+   ]
+  },
+  "TRE2": {
+   "category": "tree",
+   "true_height": 4.2,
+   "measured_height": 4.223174267805199,
+   "effects": [
+    "crown top reconstructed 5 % low"
+   ]
+  },
+  "TRE3": {
+   "category": "tree",
+   "true_height": 8.0,
+   "measured_height": 8.027119057903763,
+   "effects": [
+    "crown top reconstructed 5 % low"
+   ]
+  },
+  "TRE4": {
+   "category": "tree",
+   "true_height": 3.1,
+   "measured_height": 3.083128974210209,
+   "effects": [
+    "crown top reconstructed 5 % low"
+   ]
+  },
+  "TMP1": {
+   "category": "temporary",
+   "true_height": 3.0,
+   "measured_height": 2.972842912807607,
+   "effects": []
+  },
+  "TMP2": {
+   "category": "temporary",
+   "true_height": 2.8,
+   "measured_height": 2.769188959122534,
+   "effects": []
+  },
+  "TMP3": {
+   "category": "temporary",
+   "true_height": 8.0,
+   "measured_height": 8.096109107995105,
+   "effects": []
+  },
+  "TMP4": {
+   "category": "temporary",
+   "true_height": 4.5,
+   "measured_height": 4.509806088734421,
+   "effects": []
+  },
+  "TMP5": {
+   "category": "temporary",
+   "true_height": 2.5,
+   "measured_height": 2.4548939950868185,
+   "effects": []
+  }
+ }
+}

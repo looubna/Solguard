@@ -1,0 +1,229 @@
+{
+ "test": "B3",
+ "at": "2026-11-18T08:15:39+00:00",
+ "dataset": {
+  "id": "syn-b3-line",
+  "validation_type": "synthetic"
+ },
+ "validationType": "synthetic",
+ "label": "SYNTHETIC software validation: not a measurement of real-world accuracy",
+ "software": {
+  "twinvalSha256": "062c3843013fab05",
+  "files": [
+   "twinval/__init__.py",
+   "twinval/api.py",
+   "twinval/b1_gcp.py",
+   "twinval/b2_heights.py",
+   "twinval/b3_camera.py",
+   "twinval/b4_materials.py",
+   "twinval/common.py",
+   "twinval/messages.py",
+   "twinval/quality.py",
+   "heatsim/materials.py",
+   "workload/camreg.py"
+  ]
+ },
+ "config": {
+  "median_m": 0.5,
+  "max_m": 1.0,
+  "min_marks": 10,
+  "min_image_coverage": 0.3,
+  "pose_position_m": 1.0,
+  "pose_angle_deg": 1.0,
+  "min_spread": 0.1,
+  "reprojection_rule": true
+ },
+ "rules": [
+  {
+   "rule": "B3-N",
+   "text": "at least min_marks surveyed marks seen and clicked, else INCONCLUSIVE",
+   "status": "INCONCLUSIVE",
+   "why": "6 marks seen and clicked, 10 needed",
+   "numbers": {
+    "n": 6
+   }
+  },
+  {
+   "rule": "B3-C",
+   "text": "the marks cover >= min_image_coverage of the image (convex hull) and are not on one line (spread >= min_spread), else INCONCLUSIVE",
+   "status": "INCONCLUSIVE",
+   "why": "marks cover 1 % of the image (30 % needed to test the whole lens); spread 0.01 (0.1 needed; ~0 = marks on one line)",
+   "numbers": {
+    "coverage": 0.005092291042945609,
+    "spread": 0.00871290404206592
+   }
+  },
+  {
+   "rule": "B3-G",
+   "text": "median ground-mark error <= median_m and maximum <= max_m, else FAIL",
+   "status": "PASS",
+   "why": "ground-mark error median 0.07 m (limit 0.5), max 0.14 m (limit 1.0)",
+   "numbers": {
+    "median_m": 0.07304677001690761,
+    "max_m": 0.13770216507447897
+   }
+  },
+  {
+   "rule": "B3-P",
+   "text": "camera position within pose_position_m of the surveyed position and orientation within pose_angle_deg of the orientation solved from the marks, else FAIL (INCONCLUSIVE if no surveyed camera position)",
+   "status": "INCONCLUSIVE",
+   "why": "marks too bunched (coverage below the minimum) to solve the orientation independently",
+   "numbers": {}
+  },
+  {
+   "rule": "B3-R",
+   "text": "median reprojection <= f x tan(pose_angle_deg) pixels and every mark's reprojection converted to the ground (pixels x metres per pixel there) <= max_m, else FAIL",
+   "status": "PASS",
+   "why": "median reprojection 3.2 px (limit 20.0 px = f x tan 1.0 deg); worst reprojection on the ground 0.15 m (limit 1.0 m)",
+   "numbers": {
+    "median_px": 3.1558066166046457,
+    "limit_px": 19.97005088368177,
+    "ground_max_m": 0.15397930120138087
+   }
+  }
+ ],
+ "verdict": "INCONCLUSIVE",
+ "metrics": {
+  "marks": 6,
+  "visible": 6,
+  "used": 6,
+  "coverage": 0.005,
+  "spread": 0.009,
+  "reprojection_limit_px": 20.0,
+  "reprojection_ground_max_m": 0.154,
+  "ground_error_m": {
+   "n": 6,
+   "mean": 0.0834,
+   "rmse": 0.0899,
+   "median": 0.073,
+   "maxAbs": 0.1377,
+   "max": 0.1377
+  },
+  "reprojection_px": {
+   "n": 6,
+   "mean": 3.8942,
+   "rmse": 4.0932,
+   "median": 3.1558,
+   "maxAbs": 5.7845
+  },
+  "pose": {
+   "calibrated_C": [
+    332060.0347700933,
+    2778020.014988125,
+    33.32670923709699
+   ],
+   "surveyed_C": [
+    332059.9988244949,
+    2778019.961943773,
+    33.4286837979743
+   ],
+   "position_error_m": 0.12043504623605913,
+   "angle_vs_marks_deg": 1.627,
+   "marks_solution_C": [
+    332060.1317771876,
+    2778020.3255671468,
+    33.73540664033685
+   ]
+  }
+ },
+ "measurements": [
+  {
+   "id": "M01",
+   "u": 246.9,
+   "v": 750.03,
+   "survey_E": 332051.4652,
+   "survey_N": 2778034.3569,
+   "ground_E": 332051.55604367174,
+   "ground_N": 2778034.2534141866,
+   "dE": 0.09084367175819352,
+   "dN": -0.10348581336438656,
+   "ground_error_m": 0.13770216507447897,
+   "reprojection_px": 5.545399932112785,
+   "distance_from_camera_m": 16.707123265820396,
+   "metres_per_px": 0.027767032691313052,
+   "reprojection_ground_m": 0.15397930120138087
+  },
+  {
+   "id": "M02",
+   "u": 1478.3,
+   "v": 757.38,
+   "survey_E": 332069.5503,
+   "survey_N": 2778030.6931,
+   "ground_E": 332069.5263436699,
+   "ground_N": 2778030.6263711103,
+   "dE": -0.02395633008563891,
+   "dN": -0.0667288894765079,
+   "ground_error_m": 0.07089887475792613,
+   "reprojection_px": 3.2238224157468243,
+   "distance_from_camera_m": 14.30270543009449,
+   "metres_per_px": 0.021197011127419316,
+   "reprojection_ground_m": 0.06833539961940925
+  },
+  {
+   "id": "M03",
+   "u": 923.63,
+   "v": 759.07,
+   "survey_E": 332061.6316,
+   "survey_N": 2778032.2796,
+   "ground_E": 332061.6340698773,
+   "ground_N": 2778032.210340034,
+   "dE": 0.0024698773049749434,
+   "dN": -0.06925996579229832,
+   "ground_error_m": 0.06930399090566115,
+   "reprojection_px": 2.9139852460458378,
+   "distance_from_camera_m": 12.36812719047256,
+   "metres_per_px": 0.02115125007840593,
+   "reprojection_ground_m": 0.06163443066390075
+  },
+  {
+   "id": "M04",
+   "u": 588.89,
+   "v": 758.43,
+   "survey_E": 332056.7402,
+   "survey_N": 2778033.2166,
+   "ground_E": 332056.81511655846,
+   "ground_N": 2778033.1314511024,
+   "dE": 0.07491655845660716,
+   "dN": -0.08514889748767018,
+   "ground_error_m": 0.11341439712112393,
+   "reprojection_px": 5.784513343714938,
+   "distance_from_camera_m": 13.606496543932444,
+   "metres_per_px": 0.021283096534076052,
+   "reprojection_ground_m": 0.12311235589693607
+  },
+  {
+   "id": "M05",
+   "u": 1236.25,
+   "v": 762.69,
+   "survey_E": 332066.0247,
+   "survey_N": 2778031.2853,
+   "ground_E": 332066.02562382526,
+   "ground_N": 2778031.2515108804,
+   "dE": 0.0009238252532668412,
+   "dN": -0.03378911968320608,
+   "ground_error_m": 0.033801746435126664,
+   "reprojection_px": 3.087790817462467,
+   "distance_from_camera_m": 12.763196701978629,
+   "metres_per_px": 0.015809418591664254,
+   "reprojection_ground_m": 0.04881617755676129
+  },
+  {
+   "id": "M06",
+   "u": 1684.81,
+   "v": 751.45,
+   "survey_E": 332072.6672,
+   "survey_N": 2778030.1373,
+   "ground_E": 332072.6337778788,
+   "ground_N": 2778030.0699412627,
+   "dE": -0.03342212125426158,
+   "dN": -0.0673587373457849,
+   "ground_error_m": 0.0751946652758891,
+   "reprojection_px": 2.8096014734484496,
+   "distance_from_camera_m": 16.187633645725796,
+   "metres_per_px": 0.021279801480066095,
+   "reprojection_ground_m": 0.0597877615930842
+  }
+ ],
+ "warnings": [],
+ "errors": []
+}

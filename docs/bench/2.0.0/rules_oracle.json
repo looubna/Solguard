@@ -1,0 +1,24 @@
+{
+ "compared": {
+  "limits": 242,
+  "clothing": 6,
+  "allowed_work": 4176,
+  "qatar_stop": 110
+ },
+ "differences": {
+  "limits": 0,
+  "clothing": 0,
+  "allowed_work": 0,
+  "qatar_stop": 0
+ },
+ "less_strict_than_document": 0,
+ "details": {
+  "limits": [],
+  "clothing": [],
+  "allowed_work": [],
+  "qatar_stop": []
+ },
+ "not_covered": [
+  "Abu Dhabi TWL zones: official text not in the project"
+ ]
+}

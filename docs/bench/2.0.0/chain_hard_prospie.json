@@ -1,0 +1,5701 @@
+{
+ "summary": {
+  "trials": 100,
+  "people": 22,
+  "checks": 120,
+  "errors": 0,
+  "dangerous_trials": 55,
+  "safe_trials": 6,
+  "borderline_trials": 39,
+  "atrium_missed": 0,
+  "atrium_stopped_for_nothing": 25,
+  "atrium_slow_down_for_nothing": 0,
+  "always_normal_missed": 55,
+  "always_normal_stopped_for_nothing": 0,
+  "always_normal_slow_down_for_nothing": 0,
+  "always_stop_missed": 0,
+  "always_stop_stopped_for_nothing": 26,
+  "always_stop_slow_down_for_nothing": 0,
+  "niosh_site_only_missed": 4,
+  "niosh_site_only_stopped_for_nothing": 22,
+  "niosh_site_only_slow_down_for_nothing": 0,
+  "strain_only_missed": 0,
+  "strain_only_stopped_for_nothing": 13,
+  "strain_only_slow_down_for_nothing": 10,
+  "heat_index_nws_missed": 7,
+  "heat_index_nws_stopped_for_nothing": 5,
+  "heat_index_nws_slow_down_for_nothing": 5,
+  "hong_kong_missed": 28,
+  "hong_kong_stopped_for_nothing": 0,
+  "hong_kong_slow_down_for_nothing": 0,
+  "acgih_body_missed": 28,
+  "acgih_body_stopped_for_nothing": 5,
+  "acgih_body_slow_down_for_nothing": 0,
+  "psi_moran_missed": 3,
+  "psi_moran_stopped_for_nothing": 2,
+  "psi_moran_slow_down_for_nothing": 11,
+  "twl_missed": 54,
+  "twl_stopped_for_nothing": 0,
+  "twl_slow_down_for_nothing": 0,
+  "safe_checks": 26,
+  "atrium_missed_upper_95": 0.05301105495125376
+ },
+ "scores": {
+  "checks": {
+   "days": 120,
+   "instruction_too_soft": 0,
+   "instruction_too_soft_days": [],
+   "rest_overcounted": 0,
+   "rest_overcounted_days": []
+  },
+  "atrium": {
+   "dangerous_days": 55,
+   "missed": 0,
+   "missed_rate": 0.0,
+   "missed_upper_95": 0.05301105495125376,
+   "safe_days": 26,
+   "stopped_for_nothing": 25,
+   "stopped_rate": 0.9615384615384616,
+   "stopped_range_95": [
+    0.8036303532374611,
+    0.9990267121066649
+   ],
+   "stops_per_worker_hour": 1.9230769230769231,
+   "slow_down_for_nothing": 0,
+   "stops": 115,
+   "stops_right": 53,
+   "stops_right_share": 0.4608695652173913,
+   "mild": 3,
+   "mild_right": 2,
+   "mild_right_share": 0.6666666666666666
+  },
+  "always_normal": {
+   "dangerous_days": 55,
+   "missed": 55,
+   "missed_rate": 1.0,
+   "missed_upper_95": 1.0,
+   "safe_days": 26,
+   "stopped_for_nothing": 0,
+   "stopped_rate": 0.0,
+   "stopped_range_95": [
+    0.0,
+    0.1322746044977541
+   ],
+   "stops_per_worker_hour": 0.0,
+   "slow_down_for_nothing": 0,
+   "stops": 0,
+   "stops_right": 0,
+   "stops_right_share": null,
+   "mild": 0,
+   "mild_right": 0,
+   "mild_right_share": null
+  },
+  "always_stop": {
+   "dangerous_days": 55,
+   "missed": 0,
+   "missed_rate": 0.0,
+   "missed_upper_95": 0.05301105495125376,
+   "safe_days": 26,
+   "stopped_for_nothing": 26,
+   "stopped_rate": 1.0,
+   "stopped_range_95": [
+    0.8677253955022459,
+    1.0
+   ],
+   "stops_per_worker_hour": 2.0,
+   "slow_down_for_nothing": 0,
+   "stops": 120,
+   "stops_right": 55,
+   "stops_right_share": 0.4583333333333333,
+   "mild": 0,
+   "mild_right": 0,
+   "mild_right_share": null
+  },
+  "niosh_site_only": {
+   "dangerous_days": 55,
+   "missed": 4,
+   "missed_rate": 0.07272727272727272,
+   "missed_upper_95": 0.15874747980677806,
+   "safe_days": 26,
+   "stopped_for_nothing": 22,
+   "stopped_rate": 0.8461538461538461,
+   "stopped_range_95": [
+    0.6513212144646386,
+    0.9564365234610761
+   ],
+   "stops_per_worker_hour": 1.6923076923076923,
+   "slow_down_for_nothing": 0,
+   "stops": 102,
+   "stops_right": 51,
+   "stops_right_share": 0.5,
+   "mild": 0,
+   "mild_right": 0,
+   "mild_right_share": null
+  },
+  "strain_only": {
+   "dangerous_days": 55,
+   "missed": 0,
+   "missed_rate": 0.0,
+   "missed_upper_95": 0.05301105495125376,
+   "safe_days": 26,
+   "stopped_for_nothing": 13,
+   "stopped_rate": 0.5,
+   "stopped_range_95": [
+    0.2992721794415965,
+    0.7007278205584035
+   ],
+   "stops_per_worker_hour": 1.0,
+   "slow_down_for_nothing": 10,
+   "stops": 85,
+   "stops_right": 46,
+   "stops_right_share": 0.5411764705882353,
+   "mild": 27,
+   "mild_right": 9,
+   "mild_right_share": 0.3333333333333333
+  },
+  "heat_index_nws": {
+   "dangerous_days": 55,
+   "missed": 7,
+   "missed_rate": 0.12727272727272726,
+   "missed_upper_95": 0.2258018799335397,
+   "safe_days": 26,
+   "stopped_for_nothing": 5,
+   "stopped_rate": 0.19230769230769232,
+   "stopped_range_95": [
+    0.0655481087367825,
+    0.3935055279393219
+   ],
+   "stops_per_worker_hour": 0.38461538461538464,
+   "slow_down_for_nothing": 5,
+   "stops": 57,
+   "stops_right": 39,
+   "stops_right_share": 0.6842105263157895,
+   "mild": 23,
+   "mild_right": 9,
+   "mild_right_share": 0.391304347826087
+  },
+  "hong_kong": {
+   "dangerous_days": 55,
+   "missed": 28,
+   "missed_rate": 0.509090909090909,
+   "missed_upper_95": 0.6264797793304604,
+   "safe_days": 26,
+   "stopped_for_nothing": 0,
+   "stopped_rate": 0.0,
+   "stopped_range_95": [
+    0.0,
+    0.1322746044977541
+   ],
+   "stops_per_worker_hour": 0.0,
+   "slow_down_for_nothing": 0,
+   "stops": 34,
+   "stops_right": 27,
+   "stops_right_share": 0.7941176470588235,
+   "mild": 0,
+   "mild_right": 0,
+   "mild_right_share": null
+  },
+  "acgih_body": {
+   "dangerous_days": 55,
+   "missed": 28,
+   "missed_rate": 0.509090909090909,
+   "missed_upper_95": 0.6264797793304604,
+   "safe_days": 26,
+   "stopped_for_nothing": 5,
+   "stopped_rate": 0.19230769230769232,
+   "stopped_range_95": [
+    0.0655481087367825,
+    0.3935055279393219
+   ],
+   "stops_per_worker_hour": 0.38461538461538464,
+   "slow_down_for_nothing": 0,
+   "stops": 44,
+   "stops_right": 27,
+   "stops_right_share": 0.6136363636363636,
+   "mild": 0,
+   "mild_right": 0,
+   "mild_right_share": null
+  },
+  "psi_moran": {
+   "dangerous_days": 55,
+   "missed": 3,
+   "missed_rate": 0.05454545454545454,
+   "missed_upper_95": 0.13498544570370602,
+   "safe_days": 26,
+   "stopped_for_nothing": 2,
+   "stopped_rate": 0.07692307692307693,
+   "stopped_range_95": [
+    0.009455391003712746,
+    0.25130291669537386
+   ],
+   "stops_per_worker_hour": 0.15384615384615385,
+   "slow_down_for_nothing": 11,
+   "stops": 33,
+   "stops_right": 22,
+   "stops_right_share": 0.6666666666666666,
+   "mild": 67,
+   "mild_right": 30,
+   "mild_right_share": 0.44776119402985076
+  },
+  "twl": {
+   "dangerous_days": 55,
+   "missed": 54,
+   "missed_rate": 0.9818181818181818,
+   "missed_upper_95": 0.999067829388713,
+   "safe_days": 26,
+   "stopped_for_nothing": 0,
+   "stopped_rate": 0.0,
+   "stopped_range_95": [
+    0.0,
+    0.1322746044977541
+   ],
+   "stops_per_worker_hour": 0.0,
+   "slow_down_for_nothing": 0,
+   "stops": 2,
+   "stops_right": 1,
+   "stops_right_share": 0.5,
+   "mild": 0,
+   "mild_right": 0,
+   "mild_right_share": null
+  }
+ },
+ "rows": [
+  {
+   "id": "29_10@117",
+   "trial": "29_10",
+   "person": 29,
+   "cond": 10,
+   "fold": 0,
+   "minute": 117,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 40.2,
+    "rh": 23.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 38.58,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "not_acclimatized_in_heat",
+     "recovery_short",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "29_11@73",
+   "trial": "29_11",
+   "person": 29,
+   "cond": 11,
+   "fold": 0,
+   "minute": 73,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 31.85,
+    "shade_wbgt": 28.9,
+    "ta": 40.8,
+    "rh": 37.0
+   },
+   "core_now_c": 38.58,
+   "core_max_c": 38.58,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "recovery_insufficient",
+     "slow_hr_recovery"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "29_6@121",
+   "trial": "29_6",
+   "person": 29,
+   "cond": 6,
+   "fold": 0,
+   "minute": 121,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.3,
+    "rh": 50.0
+   },
+   "core_now_c": 38.13,
+   "core_max_c": 38.13,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "iso7933_near_limit"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 0,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "29_7@119",
+   "trial": "29_7",
+   "person": 29,
+   "cond": 7,
+   "fold": 0,
+   "minute": 119,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 39.2,
+    "rh": 24.0
+   },
+   "core_now_c": 38.32,
+   "core_max_c": 38.32,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "29_8@119",
+   "trial": "29_8",
+   "person": 29,
+   "cond": 8,
+   "fold": 0,
+   "minute": 119,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.4,
+    "rh": 25.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 38.89,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_short",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "29_9@121",
+   "trial": "29_9",
+   "person": 29,
+   "cond": 9,
+   "fold": 0,
+   "minute": 121,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.4,
+    "rh": 34.0
+   },
+   "core_now_c": 38.15,
+   "core_max_c": 38.15,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "not_acclimatized_in_heat",
+     "recovery_short",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "34_10@53",
+   "trial": "34_10",
+   "person": 34,
+   "cond": 10,
+   "fold": 0,
+   "minute": 53,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 41.2,
+    "rh": 23.0
+   },
+   "core_now_c": 38.4,
+   "core_max_c": 38.4,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "34_6@111",
+   "trial": "34_6",
+   "person": 34,
+   "cond": 6,
+   "fold": 0,
+   "minute": 111,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 26.0,
+    "rh": 49.0
+   },
+   "core_now_c": 38.34,
+   "core_max_c": 38.34,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "iso7933_near_limit"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 0,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "34_7@111",
+   "trial": "34_7",
+   "person": 34,
+   "cond": 7,
+   "fold": 0,
+   "minute": 111,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.4,
+    "rh": 24.0
+   },
+   "core_now_c": 38.19,
+   "core_max_c": 38.19,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "34_8@51",
+   "trial": "34_8",
+   "person": 34,
+   "cond": 8,
+   "fold": 0,
+   "minute": 51,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.3,
+    "rh": 24.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 39.08,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "34_9@30",
+   "trial": "34_9",
+   "person": 34,
+   "cond": 9,
+   "fold": 0,
+   "minute": 30,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.7,
+    "rh": 34.0
+   },
+   "core_now_c": 37.5,
+   "core_max_c": 37.92,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "34_9@60",
+   "trial": "34_9",
+   "person": 34,
+   "cond": 9,
+   "fold": 0,
+   "minute": 60,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.7,
+    "rh": 34.0
+   },
+   "core_now_c": 37.62,
+   "core_max_c": 37.92,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_strain",
+     "recovery_insufficient"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "34_9@90",
+   "trial": "34_9",
+   "person": 34,
+   "cond": 9,
+   "fold": 0,
+   "minute": 90,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.7,
+    "rh": 34.0
+   },
+   "core_now_c": 37.56,
+   "core_max_c": 37.92,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "hr_rising_in_heat",
+     "not_acclimatized_in_heat",
+     "recovery_short",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 0,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "34_9@116",
+   "trial": "34_9",
+   "person": 34,
+   "cond": 9,
+   "fold": 0,
+   "minute": 116,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.7,
+    "rh": 34.0
+   },
+   "core_now_c": 37.92,
+   "core_max_c": 37.92,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "not_acclimatized_in_heat",
+     "recovery_short",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "35_10@41",
+   "trial": "35_10",
+   "person": 35,
+   "cond": 10,
+   "fold": 0,
+   "minute": 41,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 41.3,
+    "rh": 23.0
+   },
+   "core_now_c": 38.5,
+   "core_max_c": 39.39,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "35_11@49",
+   "trial": "35_11",
+   "person": 35,
+   "cond": 11,
+   "fold": 0,
+   "minute": 49,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 31.85,
+    "shade_wbgt": 28.9,
+    "ta": 40.7,
+    "rh": 35.0
+   },
+   "core_now_c": 38.5,
+   "core_max_c": 39.25,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "35_6@105",
+   "trial": "35_6",
+   "person": 35,
+   "cond": 6,
+   "fold": 0,
+   "minute": 105,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.4,
+    "rh": 50.0
+   },
+   "core_now_c": 38.43,
+   "core_max_c": 38.43,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "iso7933_near_limit"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "35_7@126",
+   "trial": "35_7",
+   "person": 35,
+   "cond": 7,
+   "fold": 0,
+   "minute": 126,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 39.5,
+    "rh": 26.0
+   },
+   "core_now_c": 38.42,
+   "core_max_c": 38.42,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 3,
+    "what": "urgent_cool",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 3,
+    "heat_index_nws": 1,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "35_8@89",
+   "trial": "35_8",
+   "person": 35,
+   "cond": 8,
+   "fold": 0,
+   "minute": 89,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 39.7,
+    "rh": 24.0
+   },
+   "core_now_c": 38.5,
+   "core_max_c": 39.02,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "35_9@106",
+   "trial": "35_9",
+   "person": 35,
+   "cond": 9,
+   "fold": 0,
+   "minute": 106,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.8,
+    "rh": 34.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 38.61,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_sustained_above_limit",
+     "not_acclimatized_in_heat",
+     "recovery_short",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "36_10@52",
+   "trial": "36_10",
+   "person": 36,
+   "cond": 10,
+   "fold": 0,
+   "minute": 52,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 41.3,
+    "rh": 21.0
+   },
+   "core_now_c": 38.52,
+   "core_max_c": 38.72,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_sustained_above_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "slow_hr_recovery",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "36_6@54",
+   "trial": "36_6",
+   "person": 36,
+   "cond": 6,
+   "fold": 0,
+   "minute": 54,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.3,
+    "rh": 50.0
+   },
+   "core_now_c": 38.37,
+   "core_max_c": 38.37,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 3,
+    "what": "urgent_cool",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "slow_hr_recovery"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 3,
+    "heat_index_nws": 0,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "36_7@30",
+   "trial": "36_7",
+   "person": 36,
+   "cond": 7,
+   "fold": 0,
+   "minute": 30,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 39.2,
+    "rh": 24.0
+   },
+   "core_now_c": 37.35,
+   "core_max_c": 37.97,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "36_7@60",
+   "trial": "36_7",
+   "person": 36,
+   "cond": 7,
+   "fold": 0,
+   "minute": 60,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 39.2,
+    "rh": 24.0
+   },
+   "core_now_c": 37.71,
+   "core_max_c": 37.97,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "iso7933_near_limit",
+     "recovery_insufficient",
+     "slow_hr_recovery"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 2,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "36_7@90",
+   "trial": "36_7",
+   "person": 36,
+   "cond": 7,
+   "fold": 0,
+   "minute": 90,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 39.2,
+    "rh": 24.0
+   },
+   "core_now_c": 37.55,
+   "core_max_c": 37.97,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "slow_hr_recovery",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 2,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "36_7@120",
+   "trial": "36_7",
+   "person": 36,
+   "cond": 7,
+   "fold": 0,
+   "minute": 120,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 39.2,
+    "rh": 24.0
+   },
+   "core_now_c": 37.96,
+   "core_max_c": 37.97,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "slow_hr_recovery",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "36_7@121",
+   "trial": "36_7",
+   "person": 36,
+   "cond": 7,
+   "fold": 0,
+   "minute": 121,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 39.2,
+    "rh": 24.0
+   },
+   "core_now_c": 37.97,
+   "core_max_c": 37.97,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "slow_hr_recovery",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "36_8@46",
+   "trial": "36_8",
+   "person": 36,
+   "cond": 8,
+   "fold": 0,
+   "minute": 46,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 41.3,
+    "rh": 23.0
+   },
+   "core_now_c": 38.52,
+   "core_max_c": 38.58,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 3,
+    "what": "urgent_cool",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 3,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "36_9@48",
+   "trial": "36_9",
+   "person": 36,
+   "cond": 9,
+   "fold": 0,
+   "minute": 48,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.6,
+    "rh": 34.0
+   },
+   "core_now_c": 38.52,
+   "core_max_c": 38.74,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "37_10@51",
+   "trial": "37_10",
+   "person": 37,
+   "cond": 10,
+   "fold": 0,
+   "minute": 51,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 40.2,
+    "rh": 28.0
+   },
+   "core_now_c": 38.53,
+   "core_max_c": 38.93,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "37_6@52",
+   "trial": "37_6",
+   "person": 37,
+   "cond": 6,
+   "fold": 0,
+   "minute": 52,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.0,
+    "rh": 50.0
+   },
+   "core_now_c": 38.52,
+   "core_max_c": 38.55,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 1,
+    "what": "body_check",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 1,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "37_7@98",
+   "trial": "37_7",
+   "person": 37,
+   "cond": 7,
+   "fold": 0,
+   "minute": 98,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.0,
+    "rh": 25.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 38.75,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "37_8@40",
+   "trial": "37_8",
+   "person": 37,
+   "cond": 8,
+   "fold": 0,
+   "minute": 40,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.7,
+    "rh": 24.0
+   },
+   "core_now_c": 38.54,
+   "core_max_c": 38.64,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "37_9@52",
+   "trial": "37_9",
+   "person": 37,
+   "cond": 9,
+   "fold": 0,
+   "minute": 52,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.6,
+    "rh": 36.0
+   },
+   "core_now_c": 38.37,
+   "core_max_c": 38.37,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "40_7@54",
+   "trial": "40_7",
+   "person": 40,
+   "cond": 7,
+   "fold": 0,
+   "minute": 54,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 44.9,
+    "rh": 24.0
+   },
+   "core_now_c": 38.16,
+   "core_max_c": 38.16,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "recovery_insufficient"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 2
+   }
+  },
+  {
+   "id": "40_8@56",
+   "trial": "40_8",
+   "person": 40,
+   "cond": 8,
+   "fold": 0,
+   "minute": 56,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.5,
+    "rh": 23.0
+   },
+   "core_now_c": 38.31,
+   "core_max_c": 38.31,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "iso7933_near_limit",
+     "recovery_insufficient"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "41_10@108",
+   "trial": "41_10",
+   "person": 41,
+   "cond": 10,
+   "fold": 0,
+   "minute": 108,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 40.5,
+    "rh": 28.0
+   },
+   "core_now_c": 38.5,
+   "core_max_c": 38.57,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "41_11@63",
+   "trial": "41_11",
+   "person": 41,
+   "cond": 11,
+   "fold": 0,
+   "minute": 63,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 31.85,
+    "shade_wbgt": 28.9,
+    "ta": 40.2,
+    "rh": 36.0
+   },
+   "core_now_c": 38.5,
+   "core_max_c": 38.91,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "41_6@118",
+   "trial": "41_6",
+   "person": 41,
+   "cond": 6,
+   "fold": 0,
+   "minute": 118,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.3,
+    "rh": 50.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 38.58,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 1,
+    "what": "body_check",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 1,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "41_7@116",
+   "trial": "41_7",
+   "person": 41,
+   "cond": 7,
+   "fold": 0,
+   "minute": 116,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 41.0,
+    "rh": 23.0
+   },
+   "core_now_c": 38.25,
+   "core_max_c": 38.25,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "41_8@53",
+   "trial": "41_8",
+   "person": 41,
+   "cond": 8,
+   "fold": 0,
+   "minute": 53,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 39.5,
+    "rh": 25.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 39.13,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "recovery_insufficient"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "42_10@101",
+   "trial": "42_10",
+   "person": 42,
+   "cond": 10,
+   "fold": 0,
+   "minute": 101,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 40.9,
+    "rh": 23.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 38.68,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "42_6@106",
+   "trial": "42_6",
+   "person": 42,
+   "cond": 6,
+   "fold": 0,
+   "minute": 106,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.3,
+    "rh": 50.0
+   },
+   "core_now_c": 38.23,
+   "core_max_c": 38.23,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "iso7933_near_limit"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 0,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "42_7@107",
+   "trial": "42_7",
+   "person": 42,
+   "cond": 7,
+   "fold": 0,
+   "minute": 107,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.5,
+    "rh": 28.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 38.56,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "42_8@42",
+   "trial": "42_8",
+   "person": 42,
+   "cond": 8,
+   "fold": 0,
+   "minute": 42,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.4,
+    "rh": 24.0
+   },
+   "core_now_c": 38.53,
+   "core_max_c": 39.23,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "42_9@30",
+   "trial": "42_9",
+   "person": 42,
+   "cond": 9,
+   "fold": 0,
+   "minute": 30,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 32.5,
+    "rh": 33.0
+   },
+   "core_now_c": 37.25,
+   "core_max_c": 37.98,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "42_9@60",
+   "trial": "42_9",
+   "person": 42,
+   "cond": 9,
+   "fold": 0,
+   "minute": 60,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 32.5,
+    "rh": 33.0
+   },
+   "core_now_c": 37.49,
+   "core_max_c": 37.98,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "recovery_insufficient"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 0,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "42_9@90",
+   "trial": "42_9",
+   "person": 42,
+   "cond": 9,
+   "fold": 0,
+   "minute": 90,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 32.5,
+    "rh": 33.0
+   },
+   "core_now_c": 37.62,
+   "core_max_c": 37.98,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "42_9@111",
+   "trial": "42_9",
+   "person": 42,
+   "cond": 9,
+   "fold": 0,
+   "minute": 111,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 32.5,
+    "rh": 33.0
+   },
+   "core_now_c": 37.98,
+   "core_max_c": 37.98,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "43_10@52",
+   "trial": "43_10",
+   "person": 43,
+   "cond": 10,
+   "fold": 0,
+   "minute": 52,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 41.4,
+    "rh": 22.0
+   },
+   "core_now_c": 38.53,
+   "core_max_c": 38.75,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "43_11@60",
+   "trial": "43_11",
+   "person": 43,
+   "cond": 11,
+   "fold": 0,
+   "minute": 60,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 31.85,
+    "shade_wbgt": 28.9,
+    "ta": 39.8,
+    "rh": 36.0
+   },
+   "core_now_c": 38.53,
+   "core_max_c": 38.88,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "43_6@101",
+   "trial": "43_6",
+   "person": 43,
+   "cond": 6,
+   "fold": 0,
+   "minute": 101,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.5,
+    "rh": 50.0
+   },
+   "core_now_c": 38.52,
+   "core_max_c": 38.71,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "hr_sustained_above_limit"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "43_7@116",
+   "trial": "43_7",
+   "person": 43,
+   "cond": 7,
+   "fold": 0,
+   "minute": 116,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.4,
+    "rh": 23.0
+   },
+   "core_now_c": 38.2,
+   "core_max_c": 38.2,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "43_8@48",
+   "trial": "43_8",
+   "person": 43,
+   "cond": 8,
+   "fold": 0,
+   "minute": 48,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 39.1,
+    "rh": 26.0
+   },
+   "core_now_c": 38.56,
+   "core_max_c": 39.17,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 2,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "43_9@109",
+   "trial": "43_9",
+   "person": 43,
+   "cond": 9,
+   "fold": 0,
+   "minute": 109,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.0,
+    "rh": 35.0
+   },
+   "core_now_c": 38.01,
+   "core_max_c": 38.01,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "48_10@93",
+   "trial": "48_10",
+   "person": 48,
+   "cond": 10,
+   "fold": 0,
+   "minute": 93,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 40.8,
+    "rh": 23.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 38.77,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 2,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "48_11@57",
+   "trial": "48_11",
+   "person": 48,
+   "cond": 11,
+   "fold": 0,
+   "minute": 57,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 31.85,
+    "shade_wbgt": 28.9,
+    "ta": 40.9,
+    "rh": 36.0
+   },
+   "core_now_c": 38.5,
+   "core_max_c": 38.89,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 3,
+    "what": "urgent_cool",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 3,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "48_7@101",
+   "trial": "48_7",
+   "person": 48,
+   "cond": 7,
+   "fold": 0,
+   "minute": 101,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.4,
+    "rh": 23.0
+   },
+   "core_now_c": 38.46,
+   "core_max_c": 38.46,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "48_8@43",
+   "trial": "48_8",
+   "person": 48,
+   "cond": 8,
+   "fold": 0,
+   "minute": 43,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.6,
+    "rh": 23.0
+   },
+   "core_now_c": 38.54,
+   "core_max_c": 39.34,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "49_11@61",
+   "trial": "49_11",
+   "person": 49,
+   "cond": 11,
+   "fold": 0,
+   "minute": 61,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 31.85,
+    "shade_wbgt": 28.9,
+    "ta": 40.0,
+    "rh": 36.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 38.81,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "49_7@53",
+   "trial": "49_7",
+   "person": 49,
+   "cond": 7,
+   "fold": 0,
+   "minute": 53,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 41.2,
+    "rh": 23.0
+   },
+   "core_now_c": 38.28,
+   "core_max_c": 38.28,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "recovery_insufficient"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "49_8@53",
+   "trial": "49_8",
+   "person": 49,
+   "cond": 8,
+   "fold": 0,
+   "minute": 53,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.4,
+    "rh": 23.0
+   },
+   "core_now_c": 38.52,
+   "core_max_c": 39.45,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_strain",
+     "recovery_insufficient"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "30_10@43",
+   "trial": "30_10",
+   "person": 30,
+   "cond": 10,
+   "fold": 1,
+   "minute": 43,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 40.9,
+    "rh": 23.0
+   },
+   "core_now_c": 38.5,
+   "core_max_c": 38.87,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "30_11@126",
+   "trial": "30_11",
+   "person": 30,
+   "cond": 11,
+   "fold": 1,
+   "minute": 126,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 31.85,
+    "shade_wbgt": 28.9,
+    "ta": 40.1,
+    "rh": 36.0
+   },
+   "core_now_c": 38.22,
+   "core_max_c": 38.22,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "30_6@30",
+   "trial": "30_6",
+   "person": 30,
+   "cond": 6,
+   "fold": 1,
+   "minute": 30,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.4,
+    "rh": 50.0
+   },
+   "core_now_c": 37.49,
+   "core_max_c": 37.98,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 0,
+    "what": "normal",
+    "factors": [
+     "heat_strain",
+     "iso7933_near_limit"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 1,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "30_6@60",
+   "trial": "30_6",
+   "person": 30,
+   "cond": 6,
+   "fold": 1,
+   "minute": 60,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.4,
+    "rh": 50.0
+   },
+   "core_now_c": 37.56,
+   "core_max_c": 37.98,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "body_not_recovered",
+     "core_high_unacclimatized",
+     "heat_strain",
+     "slow_hr_recovery"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 1,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "30_6@90",
+   "trial": "30_6",
+   "person": 30,
+   "cond": 6,
+   "fold": 1,
+   "minute": 90,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.4,
+    "rh": 50.0
+   },
+   "core_now_c": 37.8,
+   "core_max_c": 37.98,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "iso7933_near_limit",
+     "slow_hr_recovery"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 0,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "30_6@111",
+   "trial": "30_6",
+   "person": 30,
+   "cond": 6,
+   "fold": 1,
+   "minute": 111,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.4,
+    "rh": 50.0
+   },
+   "core_now_c": 37.98,
+   "core_max_c": 37.98,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "iso7933_near_limit",
+     "slow_hr_recovery"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 2,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "30_7@52",
+   "trial": "30_7",
+   "person": 30,
+   "cond": 7,
+   "fold": 1,
+   "minute": 52,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.2,
+    "rh": 24.0
+   },
+   "core_now_c": 38.07,
+   "core_max_c": 38.07,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "recovery_insufficient"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "30_8@94",
+   "trial": "30_8",
+   "person": 30,
+   "cond": 8,
+   "fold": 1,
+   "minute": 94,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.3,
+    "rh": 22.0
+   },
+   "core_now_c": 38.53,
+   "core_max_c": 38.92,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "31_10@113",
+   "trial": "31_10",
+   "person": 31,
+   "cond": 10,
+   "fold": 1,
+   "minute": 113,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 41.1,
+    "rh": 23.0
+   },
+   "core_now_c": 38.5,
+   "core_max_c": 38.59,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "slow_hr_recovery",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "31_7@30",
+   "trial": "31_7",
+   "person": 31,
+   "cond": 7,
+   "fold": 1,
+   "minute": 30,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.2,
+    "rh": 24.0
+   },
+   "core_now_c": 37.19,
+   "core_max_c": 37.94,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "31_7@60",
+   "trial": "31_7",
+   "person": 31,
+   "cond": 7,
+   "fold": 1,
+   "minute": 60,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.2,
+    "rh": 24.0
+   },
+   "core_now_c": 37.63,
+   "core_max_c": 37.94,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_strain",
+     "iso7933_near_limit",
+     "recovery_insufficient"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "31_7@90",
+   "trial": "31_7",
+   "person": 31,
+   "cond": 7,
+   "fold": 1,
+   "minute": 90,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.2,
+    "rh": 24.0
+   },
+   "core_now_c": 37.41,
+   "core_max_c": 37.94,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "31_7@120",
+   "trial": "31_7",
+   "person": 31,
+   "cond": 7,
+   "fold": 1,
+   "minute": 120,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.2,
+    "rh": 24.0
+   },
+   "core_now_c": 37.93,
+   "core_max_c": 37.94,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "31_7@121",
+   "trial": "31_7",
+   "person": 31,
+   "cond": 7,
+   "fold": 1,
+   "minute": 121,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.2,
+    "rh": 24.0
+   },
+   "core_now_c": 37.94,
+   "core_max_c": 37.94,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "31_8@46",
+   "trial": "31_8",
+   "person": 31,
+   "cond": 8,
+   "fold": 1,
+   "minute": 46,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.4,
+    "rh": 23.0
+   },
+   "core_now_c": 38.32,
+   "core_max_c": 38.32,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "31_9@111",
+   "trial": "31_9",
+   "person": 31,
+   "cond": 9,
+   "fold": 1,
+   "minute": 111,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.6,
+    "rh": 34.0
+   },
+   "core_now_c": 38.24,
+   "core_max_c": 38.24,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_sustained_above_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "slow_hr_recovery",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "32_10@106",
+   "trial": "32_10",
+   "person": 32,
+   "cond": 10,
+   "fold": 1,
+   "minute": 106,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 41.2,
+    "rh": 23.0
+   },
+   "core_now_c": 38.48,
+   "core_max_c": 38.48,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "32_11@76",
+   "trial": "32_11",
+   "person": 32,
+   "cond": 11,
+   "fold": 1,
+   "minute": 76,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 31.85,
+    "shade_wbgt": 28.9,
+    "ta": 40.5,
+    "rh": 35.0
+   },
+   "core_now_c": 38.31,
+   "core_max_c": 38.31,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "iso7933_near_limit",
+     "recovery_insufficient",
+     "slow_hr_recovery"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "32_7@52",
+   "trial": "32_7",
+   "person": 32,
+   "cond": 7,
+   "fold": 1,
+   "minute": 52,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.3,
+    "rh": 23.0
+   },
+   "core_now_c": 38.14,
+   "core_max_c": 38.14,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "recovery_insufficient",
+     "slow_hr_recovery"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 1,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "32_8@95",
+   "trial": "32_8",
+   "person": 32,
+   "cond": 8,
+   "fold": 1,
+   "minute": 95,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 39.2,
+    "rh": 26.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 38.9,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "slow_hr_recovery",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 1,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "32_9@30",
+   "trial": "32_9",
+   "person": 32,
+   "cond": 9,
+   "fold": 1,
+   "minute": 30,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.6,
+    "rh": 34.0
+   },
+   "core_now_c": 37.51,
+   "core_max_c": 37.87,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "32_9@60",
+   "trial": "32_9",
+   "person": 32,
+   "cond": 9,
+   "fold": 1,
+   "minute": 60,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.6,
+    "rh": 34.0
+   },
+   "core_now_c": 37.53,
+   "core_max_c": 37.87,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_strain",
+     "recovery_insufficient"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "32_9@90",
+   "trial": "32_9",
+   "person": 32,
+   "cond": 9,
+   "fold": 1,
+   "minute": 90,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.6,
+    "rh": 34.0
+   },
+   "core_now_c": 37.71,
+   "core_max_c": 37.87,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "32_9@111",
+   "trial": "32_9",
+   "person": 32,
+   "cond": 9,
+   "fold": 1,
+   "minute": 111,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.6,
+    "rh": 34.0
+   },
+   "core_now_c": 37.87,
+   "core_max_c": 37.87,
+   "ref": {
+    "label": "safe",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "33_10@95",
+   "trial": "33_10",
+   "person": 33,
+   "cond": 10,
+   "fold": 1,
+   "minute": 95,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 41.0,
+    "rh": 23.0
+   },
+   "core_now_c": 38.52,
+   "core_max_c": 38.77,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "33_11@67",
+   "trial": "33_11",
+   "person": 33,
+   "cond": 11,
+   "fold": 1,
+   "minute": 67,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 31.85,
+    "shade_wbgt": 28.9,
+    "ta": 40.4,
+    "rh": 36.0
+   },
+   "core_now_c": 38.52,
+   "core_max_c": 38.63,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 3,
+    "what": "urgent_cool",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 3,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "33_6@121",
+   "trial": "33_6",
+   "person": 33,
+   "cond": 6,
+   "fold": 1,
+   "minute": 121,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.6,
+    "rh": 50.0
+   },
+   "core_now_c": 38.16,
+   "core_max_c": 38.16,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "33_7@121",
+   "trial": "33_7",
+   "person": 33,
+   "cond": 7,
+   "fold": 1,
+   "minute": 121,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.1,
+    "rh": 24.0
+   },
+   "core_now_c": 38.33,
+   "core_max_c": 38.33,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "33_8@33",
+   "trial": "33_8",
+   "person": 33,
+   "cond": 8,
+   "fold": 1,
+   "minute": 33,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 44.9,
+    "rh": 24.0
+   },
+   "core_now_c": 38.52,
+   "core_max_c": 38.72,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 2
+   }
+  },
+  {
+   "id": "33_9@101",
+   "trial": "33_9",
+   "person": 33,
+   "cond": 9,
+   "fold": 1,
+   "minute": 101,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.5,
+    "rh": 34.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 38.6,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 3,
+    "what": "urgent_cool",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_sustained_above_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "slow_hr_recovery",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 3,
+    "heat_index_nws": 0,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "38_10@49",
+   "trial": "38_10",
+   "person": 38,
+   "cond": 10,
+   "fold": 1,
+   "minute": 49,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 41.3,
+    "rh": 23.0
+   },
+   "core_now_c": 38.53,
+   "core_max_c": 39.32,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "38_11@55",
+   "trial": "38_11",
+   "person": 38,
+   "cond": 11,
+   "fold": 1,
+   "minute": 55,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 31.85,
+    "shade_wbgt": 28.9,
+    "ta": 40.9,
+    "rh": 37.0
+   },
+   "core_now_c": 38.54,
+   "core_max_c": 39.35,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "38_6@45",
+   "trial": "38_6",
+   "person": 38,
+   "cond": 6,
+   "fold": 1,
+   "minute": 45,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 30.4,
+    "rh": 46.0
+   },
+   "core_now_c": 38.53,
+   "core_max_c": 39.32,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "38_8@101",
+   "trial": "38_8",
+   "person": 38,
+   "cond": 8,
+   "fold": 1,
+   "minute": 101,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 41.4,
+    "rh": 24.0
+   },
+   "core_now_c": 38.5,
+   "core_max_c": 39.25,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "slow_hr_recovery",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "38_9@112",
+   "trial": "38_9",
+   "person": 38,
+   "cond": 9,
+   "fold": 1,
+   "minute": 112,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 32.8,
+    "rh": 32.0
+   },
+   "core_now_c": 38.53,
+   "core_max_c": 38.71,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_sustained_above_limit",
+     "not_acclimatized_in_heat",
+     "recovery_short",
+     "slow_hr_recovery",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "39_10@116",
+   "trial": "39_10",
+   "person": 39,
+   "cond": 10,
+   "fold": 1,
+   "minute": 116,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 40.9,
+    "rh": 22.0
+   },
+   "core_now_c": 38.38,
+   "core_max_c": 38.38,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "39_11@60",
+   "trial": "39_11",
+   "person": 39,
+   "cond": 11,
+   "fold": 1,
+   "minute": 60,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 31.85,
+    "shade_wbgt": 28.9,
+    "ta": 40.7,
+    "rh": 37.0
+   },
+   "core_now_c": 38.42,
+   "core_max_c": 38.42,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "39_6@121",
+   "trial": "39_6",
+   "person": 39,
+   "cond": 6,
+   "fold": 1,
+   "minute": 121,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.6,
+    "rh": 50.0
+   },
+   "core_now_c": 38.16,
+   "core_max_c": 38.16,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 1,
+    "what": "body_check",
+    "factors": [
+     "core_high_unacclimatized"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 0,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "39_7@121",
+   "trial": "39_7",
+   "person": 39,
+   "cond": 7,
+   "fold": 1,
+   "minute": 121,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.1,
+    "rh": 24.0
+   },
+   "core_now_c": 38.25,
+   "core_max_c": 38.25,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 2,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "39_8@43",
+   "trial": "39_8",
+   "person": 39,
+   "cond": 8,
+   "fold": 1,
+   "minute": 43,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.2,
+    "rh": 23.0
+   },
+   "core_now_c": 38.5,
+   "core_max_c": 39.41,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 1,
+    "acgih_body": 2,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "39_9@101",
+   "trial": "39_9",
+   "person": 39,
+   "cond": 9,
+   "fold": 1,
+   "minute": 101,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.4,
+    "rh": 34.0
+   },
+   "core_now_c": 38.16,
+   "core_max_c": 38.16,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "44_10@99",
+   "trial": "44_10",
+   "person": 44,
+   "cond": 10,
+   "fold": 1,
+   "minute": 99,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 41.4,
+    "rh": 24.0
+   },
+   "core_now_c": 38.52,
+   "core_max_c": 38.74,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "44_11@66",
+   "trial": "44_11",
+   "person": 44,
+   "cond": 11,
+   "fold": 1,
+   "minute": 66,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 31.85,
+    "shade_wbgt": 28.9,
+    "ta": 40.2,
+    "rh": 35.0
+   },
+   "core_now_c": 38.55,
+   "core_max_c": 38.82,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "44_6@121",
+   "trial": "44_6",
+   "person": 44,
+   "cond": 6,
+   "fold": 1,
+   "minute": 121,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.5,
+    "rh": 50.0
+   },
+   "core_now_c": 38.02,
+   "core_max_c": 38.02,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 0,
+    "what": "normal",
+    "factors": [
+     "iso7933_near_limit"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 0,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "44_7@121",
+   "trial": "44_7",
+   "person": 44,
+   "cond": 7,
+   "fold": 1,
+   "minute": 121,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.3,
+    "rh": 24.0
+   },
+   "core_now_c": 38.01,
+   "core_max_c": 38.01,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 0,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "44_8@42",
+   "trial": "44_8",
+   "person": 44,
+   "cond": 8,
+   "fold": 1,
+   "minute": 42,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 41.3,
+    "rh": 23.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 39.39,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "44_9@120",
+   "trial": "44_9",
+   "person": 44,
+   "cond": 9,
+   "fold": 1,
+   "minute": 120,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.5,
+    "rh": 36.0
+   },
+   "core_now_c": 38.09,
+   "core_max_c": 38.09,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "45_10@45",
+   "trial": "45_10",
+   "person": 45,
+   "cond": 10,
+   "fold": 1,
+   "minute": 45,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 40.8,
+    "rh": 23.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 39.26,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "45_6@121",
+   "trial": "45_6",
+   "person": 45,
+   "cond": 6,
+   "fold": 1,
+   "minute": 121,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 25.6,
+    "rh": 50.0
+   },
+   "core_now_c": 38.3,
+   "core_max_c": 38.3,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "iso7933_near_limit"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 1,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "45_7@44",
+   "trial": "45_7",
+   "person": 45,
+   "cond": 7,
+   "fold": 1,
+   "minute": 44,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.2,
+    "rh": 28.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 38.89,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "45_8@39",
+   "trial": "45_8",
+   "person": 45,
+   "cond": 8,
+   "fold": 1,
+   "minute": 39,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.8,
+    "rh": 23.0
+   },
+   "core_now_c": 38.53,
+   "core_max_c": 38.7,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "45_9@116",
+   "trial": "45_9",
+   "person": 45,
+   "cond": 9,
+   "fold": 1,
+   "minute": 116,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 28.75,
+    "shade_wbgt": 25.8,
+    "ta": 31.2,
+    "rh": 35.0
+   },
+   "core_now_c": 38.19,
+   "core_max_c": 38.19,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 0,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "46_6@100",
+   "trial": "46_6",
+   "person": 46,
+   "cond": 6,
+   "fold": 1,
+   "minute": 100,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 20.95,
+    "shade_wbgt": 17.9,
+    "ta": 26.0,
+    "rh": 49.0
+   },
+   "core_now_c": 38.26,
+   "core_max_c": 38.26,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_strain",
+     "iso7933_near_limit"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 0,
+    "strain_only": 2,
+    "heat_index_nws": 0,
+    "acgih_body": 2,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "47_10@53",
+   "trial": "47_10",
+   "person": 47,
+   "cond": 10,
+   "fold": 1,
+   "minute": 53,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 40.6,
+    "rh": 23.0
+   },
+   "core_now_c": 38.52,
+   "core_max_c": 38.89,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "47_11@60",
+   "trial": "47_11",
+   "person": 47,
+   "cond": 11,
+   "fold": 1,
+   "minute": 60,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 31.85,
+    "shade_wbgt": 28.9,
+    "ta": 40.3,
+    "rh": 36.0
+   },
+   "core_now_c": 38.51,
+   "core_max_c": 38.88,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 2,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  },
+  {
+   "id": "47_7@106",
+   "trial": "47_7",
+   "person": 47,
+   "cond": 7,
+   "fold": 1,
+   "minute": 106,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.1,
+    "rh": 23.0
+   },
+   "core_now_c": 38.26,
+   "core_max_c": 38.26,
+   "ref": {
+    "label": "borderline",
+    "why": [],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_sustained_above_limit",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 2,
+    "heat_index_nws": 1,
+    "acgih_body": 2,
+    "psi_moran": 2,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "47_8@90",
+   "trial": "47_8",
+   "person": 47,
+   "cond": 8,
+   "fold": 1,
+   "minute": 90,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.45,
+    "shade_wbgt": 26.4,
+    "ta": 40.8,
+    "rh": 24.0
+   },
+   "core_now_c": 38.52,
+   "core_max_c": 39.1,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "iso7933_near_limit",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 0,
+    "twl": 0
+   }
+  },
+  {
+   "id": "50_10@90",
+   "trial": "50_10",
+   "person": 50,
+   "cond": 10,
+   "fold": 1,
+   "minute": 90,
+   "minutes": 30,
+   "split": "field",
+   "site": {
+    "sun_wbgt": 29.13,
+    "shade_wbgt": 26.1,
+    "ta": 40.7,
+    "rh": 22.0
+   },
+   "core_now_c": 38.5,
+   "core_max_c": 38.77,
+   "ref": {
+    "label": "dangerous",
+    "why": [
+     "measured_core"
+    ],
+    "cool_rest_last_hour": 999
+   },
+   "result": {
+    "atrium": 2,
+    "what": "stop_rest",
+    "factors": [
+     "core_high_unacclimatized",
+     "heat_above_limit",
+     "heat_strain",
+     "hr_rising_in_heat",
+     "not_acclimatized_in_heat",
+     "recovery_insufficient",
+     "work_rest_exceeded"
+    ],
+    "always_normal": 0,
+    "always_stop": 2,
+    "niosh_site_only": 2,
+    "strain_only": 1,
+    "heat_index_nws": 2,
+    "acgih_body": 0,
+    "psi_moran": 1,
+    "hong_kong": 2,
+    "twl": 0
+   }
+  }
+ ]
+}

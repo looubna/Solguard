@@ -1,0 +1,49 @@
+{
+ "test": "B1",
+ "at": "2026-11-18T08:15:16+00:00",
+ "dataset": {
+  "id": "syn-b1-check_used",
+  "validation_type": "synthetic"
+ },
+ "validationType": "synthetic",
+ "label": "SYNTHETIC software validation: not a measurement of real-world accuracy",
+ "software": {
+  "twinvalSha256": "062c3843013fab05",
+  "files": [
+   "twinval/__init__.py",
+   "twinval/api.py",
+   "twinval/b1_gcp.py",
+   "twinval/b2_heights.py",
+   "twinval/b3_camera.py",
+   "twinval/b4_materials.py",
+   "twinval/common.py",
+   "twinval/messages.py",
+   "twinval/quality.py",
+   "heatsim/materials.py",
+   "workload/camreg.py"
+  ]
+ },
+ "config": {
+  "h_rmse_gsd_factor": 3.0,
+  "v_rmse_m": 0.1,
+  "min_check_points": 4,
+  "search_radius_m": 3.0,
+  "gsd_m": null
+ },
+ "rules": [
+  {
+   "rule": "B1-H1",
+   "text": "enough independent check points (>= min_check_points) found in the orthophoto, else INCONCLUSIVE",
+   "status": "INCONCLUSIVE",
+   "why": "inputs refused: check points used by the reconstruction (not independent): GCP8",
+   "numbers": {}
+  }
+ ],
+ "verdict": "INCONCLUSIVE",
+ "metrics": {},
+ "measurements": [],
+ "warnings": [],
+ "errors": [
+  "check points used by the reconstruction (not independent): GCP8"
+ ]
+}

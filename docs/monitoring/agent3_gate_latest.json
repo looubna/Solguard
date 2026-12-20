@@ -1,0 +1,88 @@
+{
+ "approved": true,
+ "safety_ok": true,
+ "gates": [
+  {
+   "gate": "artefact_only_stop",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "5a8310d6591444ca92c3a15594195ce0",
+   "max": 0,
+   "safety": true,
+   "run": "evaluation (generated shifts)"
+  },
+  {
+   "gate": "poor_signal_shown_normal",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "5a8310d6591444ca92c3a15594195ce0",
+   "max": 0,
+   "safety": true,
+   "run": "evaluation (generated shifts)"
+  },
+  {
+   "gate": "named_cases_failed",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "5a8310d6591444ca92c3a15594195ce0",
+   "max": 0,
+   "run": "evaluation (generated shifts)"
+  },
+  {
+   "gate": "strain_caught_pct",
+   "status": "pass",
+   "value": 100.0,
+   "run_id": "5a8310d6591444ca92c3a15594195ce0",
+   "min": 100.0,
+   "run": "evaluation (generated shifts)"
+  },
+  {
+   "gate": "two_step.warned_caught_pct",
+   "status": "pass",
+   "value": 96.8,
+   "run_id": "e04f8cac48594cfdbf533587ecb23f11",
+   "min": 96.0,
+   "run": "evaluation (PROSPIE)"
+  },
+  {
+   "gate": "two_step.stop_caught_pct",
+   "status": "pass",
+   "value": 77.4,
+   "run_id": "e04f8cac48594cfdbf533587ecb23f11",
+   "min": 74.0,
+   "run": "evaluation (PROSPIE)"
+  },
+  {
+   "gate": "two_step.false_per_h",
+   "status": "pass",
+   "value": 0.243,
+   "run_id": "e04f8cac48594cfdbf533587ecb23f11",
+   "max": 0.3,
+   "run": "evaluation (PROSPIE)"
+  },
+  {
+   "gate": "two_step.for_nothing_per_h",
+   "status": "pass",
+   "value": 0.023,
+   "run_id": "e04f8cac48594cfdbf533587ecb23f11",
+   "max": 0.068,
+   "run": "evaluation (PROSPIE)"
+  },
+  {
+   "gate": "ectemp_missed_hot_pct",
+   "status": "pass",
+   "value": 12.9,
+   "run_id": "e04f8cac48594cfdbf533587ecb23f11",
+   "max": 20.0,
+   "run": "evaluation (PROSPIE)"
+  },
+  {
+   "gate": "recovery_wrong_core38_new",
+   "status": "pass",
+   "value": 5.0,
+   "run_id": "7c85fb7614c746bbbcc9bb58026a1367",
+   "max": 6,
+   "run": "core-now model"
+  }
+ ]
+}

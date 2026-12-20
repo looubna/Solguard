@@ -1,0 +1,19 @@
+id,name,trade,crew,device,lang
+W01,Ana Ruiz,Formwork,A,PWB-1001,es
+W02,Karim Benali,Steel fixer,A,PWB-1002,ar
+W03,Luc Moreau,Formwork,A,PWB-1003,fr
+W04,Daniel Costa,Concrete,B,PWB-1004,
+W05,Youssef Amrani,Concrete,B,PWB-1005,ar
+W06,Marta Silva,Electrician,C,PWB-1006,es
+W07,Pierre Dubois,Crane signaller,C,PWB-1007,fr
+W08,Omar Haddad,Steel fixer,A,PWB-1008,ar
+W09,Jonas Keller,Scaffolder,D,PWB-1009,
+W10,Sofia Rossi,Site engineer,,PWB-1010,
+W11,Hamza Idrissi,Labourer,B,PWB-1011,ar
+W12,Carlos Mendez,Labourer,B,PWB-1012,es
+W13,Nora Weber,Surveyor,,PWB-1013,
+W14,Ali Ziani,Scaffolder,D,PWB-1014,ar
+W15,Marc Girard,Foreman,A,PWB-1015,fr
+W16,Diego Torres,Concrete,B,PWB-1016,es
+W18,Samir Kaci,Labourer,D,PWB-1018,ar
+W19,Elena Novak,Electrician,C,PWB-1019,

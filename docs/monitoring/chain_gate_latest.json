@@ -1,0 +1,125 @@
+{
+ "approved": false,
+ "safety_ok": true,
+ "gates": [
+  {
+   "gate": "hazard_shown_normal",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "36ab102acc0b4ece9fb0829ee6e06ec8",
+   "max": 0,
+   "safety": true
+  },
+  {
+   "gate": "privacy_leaks",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "36ab102acc0b4ece9fb0829ee6e06ec8",
+   "max": 0,
+   "safety": true
+  },
+  {
+   "gate": "errors",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "36ab102acc0b4ece9fb0829ee6e06ec8",
+   "max": 0,
+   "safety": true
+  },
+  {
+   "gate": "pairs_failed",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "36ab102acc0b4ece9fb0829ee6e06ec8",
+   "max": 0
+  },
+  {
+   "gate": "checks_failed",
+   "status": "pass",
+   "value": 0.0,
+   "run_id": "36ab102acc0b4ece9fb0829ee6e06ec8",
+   "max": 0
+  },
+  {
+   "gate": "bench_dangerous_missed",
+   "status": "pass",
+   "value": 0,
+   "source": "ATRiUM-Bench",
+   "max": 0,
+   "safety": true
+  },
+  {
+   "gate": "close_calls_missed",
+   "status": "pass",
+   "value": 0,
+   "source": "ATRiUM-Bench",
+   "max": 0,
+   "safety": true
+  },
+  {
+   "gate": "shift_dangerous_hours_missed",
+   "status": "pass",
+   "value": 0,
+   "source": "ATRiUM-Bench",
+   "max": 0,
+   "safety": true
+  },
+  {
+   "gate": "real_bodies_missed",
+   "status": "pass",
+   "value": 0,
+   "source": "ATRiUM-Bench",
+   "max": 0,
+   "safety": true
+  },
+  {
+   "gate": "bench_stop_alerts_right_pct",
+   "status": "pass",
+   "value": 93.1,
+   "source": "ATRiUM-Bench",
+   "min": 70.0
+  },
+  {
+   "gate": "close_stop_alerts_right_pct",
+   "status": "pass",
+   "value": 78.6,
+   "source": "ATRiUM-Bench",
+   "min": 70.0
+  },
+  {
+   "gate": "shift_stop_alerts_right_pct",
+   "status": "pass",
+   "value": 76.9,
+   "source": "ATRiUM-Bench",
+   "min": 70.0
+  },
+  {
+   "gate": "real_stop_alerts_right_pct",
+   "status": "FAIL",
+   "value": 46.1,
+   "source": "ATRiUM-Bench",
+   "min": 70.0
+  },
+  {
+   "gate": "bench_mild_messages_right_pct",
+   "status": "FAIL",
+   "value": 35.5,
+   "source": "ATRiUM-Bench",
+   "min": 70.0
+  },
+  {
+   "gate": "close_mild_messages_right_pct",
+   "status": "FAIL",
+   "value": 37.1,
+   "source": "ATRiUM-Bench",
+   "min": 70.0
+  },
+  {
+   "gate": "shift_mild_messages_right_pct",
+   "status": "FAIL",
+   "value": 11.3,
+   "source": "ATRiUM-Bench",
+   "min": 70.0
+  }
+ ]
+}

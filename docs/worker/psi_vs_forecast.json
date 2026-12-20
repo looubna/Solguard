@@ -1,0 +1,173 @@
+{
+ "data": {
+  "minutes": 9214,
+  "people": 22,
+  "trials": 100,
+  "readingsEveryMin": 6,
+  "windowMin": 30,
+  "psiRateAct": 0.09,
+  "psiWatch": 5.0,
+  "forecastThresholdsPerFold": [
+   38.25,
+   38.3,
+   38.35
+  ]
+ },
+ "decisionRule": "Keep PSI rising fast at Act only if it catches earlier (>= 5 min) or catches missed events in >= 10 % of event trials AND adds <= 0.1 false alarms per hour of work; catches but too many false alarms -> Watch; no extra catches -> remove. Same logic for PSI >= 5 at Watch.",
+ "act": {
+  "A forecast": {
+   "eventTrials": 31,
+   "caught": 25,
+   "caughtPct": 80.6,
+   "medianLeadMin": 18.0,
+   "p10LeadMin": 8.2,
+   "falseAlarms": 49,
+   "exposureH": 131.5,
+   "falsePerHour": 0.373,
+   "trialsWithFalseAlarm": 31,
+   "lateOnly": 4
+  },
+  "B forecast + PSI rising fast": {
+   "eventTrials": 31,
+   "caught": 31,
+   "caughtPct": 100.0,
+   "medianLeadMin": 30.0,
+   "p10LeadMin": 22.0,
+   "falseAlarms": 142,
+   "exposureH": 131.5,
+   "falsePerHour": 1.08,
+   "trialsWithFalseAlarm": 71,
+   "lateOnly": 0
+  },
+  "C forecast + ECTemp now": {
+   "eventTrials": 31,
+   "caught": 25,
+   "caughtPct": 80.6,
+   "medianLeadMin": 18.0,
+   "p10LeadMin": 8.2,
+   "falseAlarms": 48,
+   "exposureH": 131.5,
+   "falsePerHour": 0.365,
+   "trialsWithFalseAlarm": 31,
+   "lateOnly": 4
+  },
+  "D all (live system)": {
+   "eventTrials": 31,
+   "caught": 31,
+   "caughtPct": 100.0,
+   "medianLeadMin": 30.0,
+   "p10LeadMin": 22.0,
+   "falseAlarms": 141,
+   "exposureH": 131.5,
+   "falsePerHour": 1.072,
+   "trialsWithFalseAlarm": 71,
+   "lateOnly": 0
+  },
+  "PSI rising fast alone": {
+   "eventTrials": 31,
+   "caught": 31,
+   "caughtPct": 100.0,
+   "medianLeadMin": 30.0,
+   "p10LeadMin": 22.0,
+   "falseAlarms": 139,
+   "exposureH": 131.5,
+   "falsePerHour": 1.057,
+   "trialsWithFalseAlarm": 72,
+   "lateOnly": 0
+  }
+ },
+ "watch": {
+  "W1 forecast >= 38.0": {
+   "eventTrials": 75,
+   "caught": 68,
+   "caughtPct": 90.7,
+   "medianLeadMin": 13.5,
+   "p10LeadMin": 5.0,
+   "falseAlarms": 33,
+   "exposureH": 93.0,
+   "falsePerHour": 0.355,
+   "trialsWithFalseAlarm": 24,
+   "lateOnly": 4
+  },
+  "W2 forecast >= 38.0 + PSI >= 5": {
+   "eventTrials": 75,
+   "caught": 68,
+   "caughtPct": 90.7,
+   "medianLeadMin": 13.5,
+   "p10LeadMin": 5.0,
+   "falseAlarms": 34,
+   "exposureH": 93.0,
+   "falsePerHour": 0.366,
+   "trialsWithFalseAlarm": 24,
+   "lateOnly": 4
+  },
+  "PSI >= 5 alone": {
+   "eventTrials": 75,
+   "caught": 28,
+   "caughtPct": 37.3,
+   "medianLeadMin": 7.0,
+   "p10LeadMin": 1.0,
+   "falseAlarms": 11,
+   "exposureH": 93.0,
+   "falsePerHour": 0.118,
+   "trialsWithFalseAlarm": 8,
+   "lateOnly": 33
+  }
+ },
+ "added": {
+  "PSI rising fast (B vs A)": {
+   "onlyCaughtBy": 6,
+   "caughtEarlier5min": 23,
+   "eventTrials": 31,
+   "addedCatchPct": 93.5,
+   "minutesGainedMedian": 12.0,
+   "extraFalseAlarms": 120,
+   "extraFalsePerHour": 0.912,
+   "caughtPctDiff95": [
+    5.263,
+    35.721
+   ],
+   "falsePerHourDiff95": [
+    0.553,
+    0.852
+   ],
+   "decision": "move to Watch (catches, but too many false alarms)"
+  },
+  "ECTemp now (C vs A)": {
+   "onlyCaughtBy": 0,
+   "caughtEarlier5min": 0,
+   "eventTrials": 31,
+   "addedCatchPct": 0.0,
+   "minutesGainedMedian": null,
+   "extraFalseAlarms": 0,
+   "extraFalsePerHour": 0.0,
+   "caughtPctDiff95": [
+    0.0,
+    0.0
+   ],
+   "falsePerHourDiff95": [
+    -0.024,
+    0.0
+   ],
+   "decision": "remove (no extra catches)"
+  },
+  "PSI >= 5 at Watch (W2 vs W1)": {
+   "onlyCaughtBy": 0,
+   "caughtEarlier5min": 0,
+   "eventTrials": 75,
+   "addedCatchPct": 0.0,
+   "minutesGainedMedian": null,
+   "extraFalseAlarms": 1,
+   "extraFalsePerHour": 0.011,
+   "caughtPctDiff95": [
+    0.0,
+    0.0
+   ],
+   "falsePerHourDiff95": [
+    0.0,
+    0.034
+   ],
+   "decision": "remove (no extra catches)"
+  }
+ }
+}

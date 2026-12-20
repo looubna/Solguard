@@ -1,0 +1,51 @@
+{
+ "seed": 20261112,
+ "situations": 2000,
+ "properties": {
+  "hotter": {
+   "tried": 2000,
+   "broken": 0,
+   "examples": []
+  },
+  "heavier": {
+   "tried": 2000,
+   "broken": 0,
+   "examples": []
+  },
+  "not_used_to_heat": {
+   "tried": 1011,
+   "broken": 0,
+   "examples": []
+  },
+  "input_lost": {
+   "tried": 6000,
+   "broken": 0,
+   "examples": []
+  },
+  "strain_floor": {
+   "tried": 2000,
+   "broken": 0,
+   "examples": []
+  },
+  "one_instruction": {
+   "tried": 2000,
+   "broken": 0,
+   "examples": []
+  },
+  "instruction_matches_level": {
+   "tried": 2000,
+   "broken": 0,
+   "examples": []
+  },
+  "rest_hotter": {
+   "tried": 2000,
+   "broken": 0,
+   "examples": []
+  },
+  "rest_heavier": {
+   "tried": 2000,
+   "broken": 0,
+   "examples": []
+  }
+ }
+}

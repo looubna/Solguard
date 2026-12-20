@@ -1,0 +1,168 @@
+{
+ "per_seed": {
+  "11": {
+   "histories": 60,
+   "days": 1680,
+   "unsafe_rel_days": 0,
+   "budget_below_truth_days": 0,
+   "hr_kept_with_medicine": 0,
+   "oracle_acc_days": 1073,
+   "ac_gap_heat_min": 0,
+   "agree_pct": 98.8,
+   "stuck_pct": 1.9,
+   "stuck_pct_old": 14.8,
+   "trend_improving_detected_pct": 92.6,
+   "trend_false_improving_pct": 0.0,
+   "trend_worsening_flagged_pct": 93.8,
+   "trend_n": {
+    "improving": 27,
+    "false_improving": 25,
+    "worsening": 16
+   }
+  },
+  "23": {
+   "histories": 60,
+   "days": 1680,
+   "unsafe_rel_days": 0,
+   "budget_below_truth_days": 0,
+   "hr_kept_with_medicine": 0,
+   "oracle_acc_days": 1039,
+   "ac_gap_heat_min": 0,
+   "agree_pct": 97.9,
+   "stuck_pct": 3.4,
+   "stuck_pct_old": 15.1,
+   "trend_improving_detected_pct": 80.0,
+   "trend_false_improving_pct": 0.0,
+   "trend_worsening_flagged_pct": 100.0,
+   "trend_n": {
+    "improving": 30,
+    "false_improving": 22,
+    "worsening": 7
+   }
+  },
+  "37": {
+   "histories": 60,
+   "days": 1680,
+   "unsafe_rel_days": 0,
+   "budget_below_truth_days": 0,
+   "hr_kept_with_medicine": 0,
+   "oracle_acc_days": 966,
+   "ac_gap_heat_min": 0,
+   "agree_pct": 97.9,
+   "stuck_pct": 3.6,
+   "stuck_pct_old": 15.4,
+   "trend_improving_detected_pct": 87.0,
+   "trend_false_improving_pct": 0.0,
+   "trend_worsening_flagged_pct": 100.0,
+   "trend_n": {
+    "improving": 23,
+    "false_improving": 22,
+    "worsening": 8
+   }
+  }
+ },
+ "named": [
+  {
+   "name": "new worker, day 1: 20 % of the day, strict limit",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "name": "new worker: used to the heat after 7 heat days (Friday off does not break it)",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "name": "experienced worker: used to the heat after 4 heat days",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "name": "a week of leave: back to the strict limit, starts at 50 %",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "name": "5 days away: partly lost, strict limit",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "name": "return date in the register: strict limit from that day",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "name": "inside the building, GPS lost 90 %: still builds up (estimated; at most 3 working days late, never early)",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "name": "air-conditioned office during GPS gaps: never counted as heat",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "name": "mild season, GPS lost: shade not hot, gaps not counted",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "name": "10 h shift: day 1 allows 120 min",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "name": "medicine flag: no heart-rate values kept, trend not checked",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "name": "\"treat as not used to the heat\": stays on the strict limit",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "name": "pushed too fast: full days from day 1 flagged",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "name": "heart rate falls day by day at comparable work (6-min readings, spikes)",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "name": "heart rate rising day by day: flagged for medical staff",
+   "ok": true,
+   "why": "ok"
+  }
+ ],
+ "total": {
+  "histories": 180,
+  "days": 5040,
+  "unsafe_rel_days": 0,
+  "budget_below_truth_days": 0,
+  "hr_kept_with_medicine": 0,
+  "oracle_acc_days": 3078,
+  "ac_gap_heat_min": 0,
+  "agree_pct": 98.2,
+  "stuck_pct": 2.9,
+  "stuck_pct_old": 15.1,
+  "trend_improving_detected_pct": 86.2,
+  "trend_false_improving_pct": 0.0,
+  "trend_worsening_flagged_pct": 96.8,
+  "trend_n": {
+   "improving": 80,
+   "false_improving": 69,
+   "worsening": 31
+  },
+  "_examples": [],
+  "named_cases_failed": 0,
+  "stress_unsafe_rel_days": 0,
+  "stress_stuck_pct": 2.0,
+  "stress_days": 1680,
+  "indoor_stuck_pct": 4.1,
+  "indoor_stuck_pct_old": 44.9
+ }
+}

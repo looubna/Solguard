@@ -1,0 +1,49 @@
+{
+ "name": "pose_speed",
+ "inputs": [
+  "hip_mean",
+  "hip_rom",
+  "hip_sd",
+  "hip_vel_rms",
+  "knee_mean",
+  "knee_rom",
+  "knee_sd",
+  "knee_vel_rms",
+  "cadence",
+  "speed_mps",
+  "mass",
+  "height"
+ ],
+ "units": {
+  "speed_mps": "m/s",
+  "mass": "kg",
+  "height": "m",
+  "angles": "degrees, unsigned, 10 frames/s, smoothed 3 Hz"
+ },
+ "data": "Slade et al. 2021, Nat Commun 12:4312 (simtk.org/projects/energy-est), 13 people, 11 treadmill tasks (walking/running 0.75-3.25 m/s, sideways, backwards, hopping, +10/20 % body-weight vest)",
+ "licence": "MIT use agreement",
+ "reference": "gas analyser (COSMED Quark CPET), steady state",
+ "windows": 836,
+ "test": "leave one person out",
+ "mae_w": 46.5,
+ "mape_pct": 10.0,
+ "mape_by_task_pct": {
+  "backwards": 12.4,
+  "hop": 13.5,
+  "loaded": 8.4,
+  "run": 8.6,
+  "sideways": 11.0,
+  "walk": 10.3
+ },
+ "valid_for": "walking-type work seen from the side with good keypoints; not trained on lifting, shovelling or tools",
+ "trained": "2026-11-07",
+ "params": {
+  "n_estimators": 400,
+  "max_depth": 3,
+  "learning_rate": 0.05,
+  "subsample": 0.8,
+  "colsample_bytree": 0.8,
+  "min_child_weight": 3,
+  "random_state": 0
+ }
+}

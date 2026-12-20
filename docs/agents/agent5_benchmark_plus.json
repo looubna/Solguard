@@ -1,0 +1,885 @@
+{
+ "generated": "2026-11-17T15:17:59",
+ "toolset": "plus",
+ "model": "deepseek-v4-pro:cloud",
+ "datasets": {
+  "V1": {
+   "place": "open asphalt parking lot, Texas (32\u00b0N), June, clear; total sunlight only",
+   "days": 1,
+   "default": {
+    "n": 31,
+    "rmse": 5.25,
+    "bias": 4.08,
+    "r2": 0.89
+   },
+   "library": {
+    "changes": {
+     "LANDCOVER": true
+    },
+    "n": 31,
+    "rmse": 6.94,
+    "bias": 5.93,
+    "r2": 0.81
+   },
+   "rules": {
+    "changes": {},
+    "n": 31,
+    "rmse": 5.25,
+    "bias": 4.08,
+    "r2": 0.89
+   },
+   "parameters": [
+    {
+     "key": "TRANS_VEG",
+     "library": 3,
+     "libraryNote": "Tree_settings.Transmissivity 0.03",
+     "rules": 3,
+     "rulesSame": true
+    },
+    {
+     "key": "INPUT_THEIGHT",
+     "library": 25.0,
+     "libraryNote": "Tree_settings.Trunk_ratio 0.25",
+     "rules": 25.0,
+     "rulesSame": true
+    },
+    {
+     "key": "LEAF_START",
+     "library": 97,
+     "libraryNote": "Tree_settings.First_day_leaf",
+     "rules": 97,
+     "rulesSame": true
+    },
+    {
+     "key": "LEAF_END",
+     "library": 300,
+     "libraryNote": "Tree_settings.Last_day_leaf",
+     "rules": 300,
+     "rulesSame": true
+    },
+    {
+     "key": "CONIFER_TREES",
+     "library": false,
+     "libraryNote": "deciduous by default",
+     "rules": false,
+     "rulesSame": true
+    },
+    {
+     "key": "LANDCOVER",
+     "library": true,
+     "libraryNote": "albedo/emissivity per land-cover class",
+     "rules": false,
+     "rulesSame": false
+    },
+    {
+     "key": "ALBEDO_WALLS",
+     "library": 0.2,
+     "libraryNote": "Albedo.Walls",
+     "rules": 0.2,
+     "rulesSame": true
+    },
+    {
+     "key": "EMIS_WALLS",
+     "library": 0.9,
+     "libraryNote": "Emissivity.Walls",
+     "rules": 0.9,
+     "rulesSame": true
+    },
+    {
+     "key": "ABS_S",
+     "library": 0.7,
+     "libraryNote": "Tmrt_params.absK",
+     "rules": 0.7,
+     "rulesSame": true
+    },
+    {
+     "key": "ABS_L",
+     "library": 0.97,
+     "libraryNote": "Tmrt_params.absL (0.95 in the authors' Gothenburg site files)",
+     "rules": 0.97,
+     "rulesSame": true
+    },
+    {
+     "key": "POSTURE",
+     "library": 0,
+     "libraryNote": "Tmrt_params.posture Standing",
+     "rules": 0,
+     "rulesSame": true
+    },
+    {
+     "key": "CYL",
+     "library": true,
+     "libraryNote": "Posture.Standing.Fcyl (cylinder)",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ANISO",
+     "library": true,
+     "libraryNote": "validation runs use the anisotropic sky",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ONLYGLOBAL",
+     "library": true,
+     "libraryNote": "estimate from global radiation unless direct/diffuse are measured (then measured: False)",
+     "rules": true,
+     "rulesSame": true
+    }
+   ],
+   "agent": {
+    "changes": {
+     "LANDCOVER": true
+    },
+    "allProposed": {},
+    "summary": "The site is a flat, unshaded open parking lot (sky view factor 1.0 everywhere, no trees, no walls) in Texas in June, with hot ground (~68\u00b0C surface). The only settings that could matter are the ground albedo/emissivity; tree and wall settings are moot because the site has neither. LANDCOVER=true is correct (collapsing to one ground value worsens V2 error), and the UMEP defaults (albedo 0.15, emissivity 0.95) sit within the published asphalt/concrete range (dark asphalt 0.05-0.12, SOLWEIG dark-asphalt class 0.18). A sandbox trial lowering albedo to 0.10 moves Tmrt ~2\u00b0C, but validation on the closest open field sites shows zero improvement in Tmrt error, and the site itself has no black-globe measurement to confirm. Evidence is weak and measured data do not support any change, so I propose keeping all settings as-is.",
+    "searches": 5,
+    "trials": 1,
+    "validations": 1,
+    "turns": 10,
+    "n": 31,
+    "rmse": 6.94,
+    "bias": 5.93,
+    "r2": 0.81
+   }
+  },
+  "V2": {
+   "place": "lawn between campus buildings, Texas (31\u00b0N), September; total sunlight only",
+   "days": 1,
+   "default": {
+    "n": 35,
+    "rmse": 5.12,
+    "bias": -2.61,
+    "r2": -4.06
+   },
+   "library": {
+    "changes": {},
+    "n": 35,
+    "rmse": 5.12,
+    "bias": -2.61,
+    "r2": -4.06
+   },
+   "rules": {
+    "changes": {
+     "ALBEDO_WALLS": 0.3,
+     "EMIS_WALLS": 0.95
+    },
+    "n": 35,
+    "rmse": 4.83,
+    "bias": -2.08,
+    "r2": -3.52
+   },
+   "parameters": [
+    {
+     "key": "TRANS_VEG",
+     "library": 3,
+     "libraryNote": "Tree_settings.Transmissivity 0.03",
+     "rules": 3,
+     "rulesSame": true
+    },
+    {
+     "key": "INPUT_THEIGHT",
+     "library": 25.0,
+     "libraryNote": "Tree_settings.Trunk_ratio 0.25",
+     "rules": 25.0,
+     "rulesSame": true
+    },
+    {
+     "key": "LEAF_START",
+     "library": 97,
+     "libraryNote": "Tree_settings.First_day_leaf",
+     "rules": 97,
+     "rulesSame": true
+    },
+    {
+     "key": "LEAF_END",
+     "library": 300,
+     "libraryNote": "Tree_settings.Last_day_leaf",
+     "rules": 300,
+     "rulesSame": true
+    },
+    {
+     "key": "CONIFER_TREES",
+     "library": false,
+     "libraryNote": "deciduous by default",
+     "rules": false,
+     "rulesSame": true
+    },
+    {
+     "key": "LANDCOVER",
+     "library": true,
+     "libraryNote": "albedo/emissivity per land-cover class",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ALBEDO_WALLS",
+     "library": 0.2,
+     "libraryNote": "Albedo.Walls",
+     "rules": 0.3,
+     "rulesSame": false
+    },
+    {
+     "key": "EMIS_WALLS",
+     "library": 0.9,
+     "libraryNote": "Emissivity.Walls",
+     "rules": 0.95,
+     "rulesSame": false
+    },
+    {
+     "key": "ABS_S",
+     "library": 0.7,
+     "libraryNote": "Tmrt_params.absK",
+     "rules": 0.7,
+     "rulesSame": true
+    },
+    {
+     "key": "ABS_L",
+     "library": 0.97,
+     "libraryNote": "Tmrt_params.absL (0.95 in the authors' Gothenburg site files)",
+     "rules": 0.97,
+     "rulesSame": true
+    },
+    {
+     "key": "POSTURE",
+     "library": 0,
+     "libraryNote": "Tmrt_params.posture Standing",
+     "rules": 0,
+     "rulesSame": true
+    },
+    {
+     "key": "CYL",
+     "library": true,
+     "libraryNote": "Posture.Standing.Fcyl (cylinder)",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ANISO",
+     "library": true,
+     "libraryNote": "validation runs use the anisotropic sky",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ONLYGLOBAL",
+     "library": true,
+     "libraryNote": "estimate from global radiation unless direct/diffuse are measured (then measured: False)",
+     "rules": true,
+     "rulesSame": true
+    }
+   ],
+   "agent": {
+    "changes": {
+     "ALBEDO_WALLS": 0.3,
+     "EMIS_WALLS": 0.95
+    },
+    "allProposed": {
+     "EMIS_WALLS": 0.95
+    },
+    "summary": "The site's ground albedo/emissivity cannot be tuned (LANDCOVER=true routes those to the per-material landcover classes, confirmed by a sandbox trial returning 0.0\u00b0C change). Sunlight splitting (ONLYGLOBAL) and tree/leaf settings are already correct for a Sep-29 field campaign with only total sunlight and deciduous Texas trees. The one defensible change is wall emissivity: the dominant walls are concrete (a 72 m building under construction) plus masonry/painted surfaces, which measure ~0.93\u20130.94, above the UMEP default of 0.90. Raising it to 0.95 is supported by published emissivity tables and by the largest measured field dataset (V3, n=276, bias \u22122.14\u2192\u22121.59, RMSE 8.41\u21928.23). Wall albedo was left at 0.2 because the field evidence is mixed (helps V3 but degrades the wall-dominated V4-KR courtyard) and 0.2 is physically plausible for both concrete and painted steel.",
+    "searches": 5,
+    "trials": 2,
+    "validations": 0,
+    "turns": 9,
+    "n": 35,
+    "rmse": 4.83,
+    "bias": -2.08,
+    "r2": -3.52
+   }
+  },
+  "V3": {
+   "place": "university campus with trees and buildings, Ontario (44\u00b0N), Sep/Nov/Jun, mobile cart at 23 points; total sunlight only",
+   "days": 4,
+   "default": {
+    "n": 276,
+    "rmse": 8.41,
+    "bias": -2.14,
+    "r2": 0.76
+   },
+   "library": {
+    "changes": {},
+    "n": 276,
+    "rmse": 8.41,
+    "bias": -2.14,
+    "r2": 0.76
+   },
+   "rules": {
+    "changes": {},
+    "n": 276,
+    "rmse": 8.41,
+    "bias": -2.14,
+    "r2": 0.76
+   },
+   "parameters": [
+    {
+     "key": "TRANS_VEG",
+     "library": 3,
+     "libraryNote": "Tree_settings.Transmissivity 0.03",
+     "rules": 3,
+     "rulesSame": true
+    },
+    {
+     "key": "INPUT_THEIGHT",
+     "library": 25.0,
+     "libraryNote": "Tree_settings.Trunk_ratio 0.25",
+     "rules": 25.0,
+     "rulesSame": true
+    },
+    {
+     "key": "LEAF_START",
+     "library": 97,
+     "libraryNote": "Tree_settings.First_day_leaf",
+     "rules": 97,
+     "rulesSame": true
+    },
+    {
+     "key": "LEAF_END",
+     "library": 300,
+     "libraryNote": "Tree_settings.Last_day_leaf",
+     "rules": 300,
+     "rulesSame": true
+    },
+    {
+     "key": "CONIFER_TREES",
+     "library": false,
+     "libraryNote": "deciduous by default",
+     "rules": false,
+     "rulesSame": true
+    },
+    {
+     "key": "LANDCOVER",
+     "library": true,
+     "libraryNote": "albedo/emissivity per land-cover class",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ALBEDO_WALLS",
+     "library": 0.2,
+     "libraryNote": "Albedo.Walls",
+     "rules": 0.2,
+     "rulesSame": true
+    },
+    {
+     "key": "EMIS_WALLS",
+     "library": 0.9,
+     "libraryNote": "Emissivity.Walls",
+     "rules": 0.9,
+     "rulesSame": true
+    },
+    {
+     "key": "ABS_S",
+     "library": 0.7,
+     "libraryNote": "Tmrt_params.absK",
+     "rules": 0.7,
+     "rulesSame": true
+    },
+    {
+     "key": "ABS_L",
+     "library": 0.97,
+     "libraryNote": "Tmrt_params.absL (0.95 in the authors' Gothenburg site files)",
+     "rules": 0.97,
+     "rulesSame": true
+    },
+    {
+     "key": "POSTURE",
+     "library": 0,
+     "libraryNote": "Tmrt_params.posture Standing",
+     "rules": 0,
+     "rulesSame": true
+    },
+    {
+     "key": "CYL",
+     "library": true,
+     "libraryNote": "Posture.Standing.Fcyl (cylinder)",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ANISO",
+     "library": true,
+     "libraryNote": "validation runs use the anisotropic sky",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ONLYGLOBAL",
+     "library": true,
+     "libraryNote": "estimate from global radiation unless direct/diffuse are measured (then measured: False)",
+     "rules": true,
+     "rulesSame": true
+    }
+   ],
+   "agent": {
+    "changes": {
+     "ALBEDO_WALLS": 0.3
+    },
+    "allProposed": {
+     "ALBEDO_WALLS": 0.3
+    },
+    "summary": "I checked every setting against the site facts. Most are already correct: LANDCOVER stays on (the 4-material map beats a single ground value in the field tests), ONLYGLOBAL stays true (the field campaign recorded total sunlight only, no direct/diffuse split), and the tree settings (deciduous, leaves on at DOY 259, 3% light-through-crown) fit a temperate site with 20.7% tree cover. The bulk ground albedo/emissivity settings do nothing here because the land-cover map overrides them, so they were left alone. The one defensible change is the wall albedo: the UMEP default 0.20 is for ordinary building walls, but this site's vertical surfaces are concrete and metal site huts/containers, and the most comparable field dataset (V2, a lawn between buildings with total-sunlight-only forcing, like this site) shows the model is too cold (bias \u22122.61 \u00b0C) and warms closer to measurement when wall albedo rises (0.3 \u2192 \u22122.17 \u00b0C; 0.4 \u2192 \u22121.72 \u00b0C). I chose 0.3 as the conservative, physically-plausible value rather than 0.4, because 0.4 also inflated the already-positive bias on the three sun-split (V4) sites. Wall emissivity was left at 0.9: changing it to 0.95 barely moved any field site. Evidence for the wall change is moderate, not strong, because no wall-material survey exists for this site (WALL_SCHEME is off).",
+    "searches": 5,
+    "trials": 3,
+    "validations": 0,
+    "turns": 11,
+    "n": 276,
+    "rmse": 8.24,
+    "bias": -1.53,
+    "r2": 0.77
+   }
+  },
+  "V4-KR": {
+   "place": "enclosed courtyard between 5-storey buildings, Gothenburg (58\u00b0N), October; direct and diffuse measured",
+   "days": 2,
+   "default": {
+    "n": 24,
+    "rmse": 6.61,
+    "bias": 2.65,
+    "r2": 0.33
+   },
+   "library": {
+    "changes": {
+     "ABS_L": 0.95,
+     "ONLYGLOBAL": false
+    },
+    "n": 24,
+    "rmse": 6.45,
+    "bias": 1.89,
+    "r2": 0.36
+   },
+   "rules": {
+    "changes": {
+     "ONLYGLOBAL": false
+    },
+    "n": 24,
+    "rmse": 6.33,
+    "bias": 1.79,
+    "r2": 0.38
+   },
+   "parameters": [
+    {
+     "key": "TRANS_VEG",
+     "library": 3,
+     "libraryNote": "Tree_settings.Transmissivity 0.03",
+     "rules": 3,
+     "rulesSame": true
+    },
+    {
+     "key": "INPUT_THEIGHT",
+     "library": 25.0,
+     "libraryNote": "Tree_settings.Trunk_ratio 0.25",
+     "rules": 25.0,
+     "rulesSame": true
+    },
+    {
+     "key": "LEAF_START",
+     "library": 97,
+     "libraryNote": "Tree_settings.First_day_leaf",
+     "rules": 97,
+     "rulesSame": true
+    },
+    {
+     "key": "LEAF_END",
+     "library": 300,
+     "libraryNote": "Tree_settings.Last_day_leaf",
+     "rules": 300,
+     "rulesSame": true
+    },
+    {
+     "key": "CONIFER_TREES",
+     "library": false,
+     "libraryNote": "deciduous by default",
+     "rules": false,
+     "rulesSame": true
+    },
+    {
+     "key": "LANDCOVER",
+     "library": true,
+     "libraryNote": "albedo/emissivity per land-cover class",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ALBEDO_WALLS",
+     "library": 0.2,
+     "libraryNote": "Albedo.Walls",
+     "rules": 0.2,
+     "rulesSame": true
+    },
+    {
+     "key": "EMIS_WALLS",
+     "library": 0.9,
+     "libraryNote": "Emissivity.Walls",
+     "rules": 0.9,
+     "rulesSame": true
+    },
+    {
+     "key": "ABS_S",
+     "library": 0.7,
+     "libraryNote": "Tmrt_params.absK",
+     "rules": 0.7,
+     "rulesSame": true
+    },
+    {
+     "key": "ABS_L",
+     "library": 0.95,
+     "libraryNote": "Tmrt_params.absL (0.95 in the authors' Gothenburg site files)",
+     "rules": 0.97,
+     "rulesSame": false
+    },
+    {
+     "key": "POSTURE",
+     "library": 0,
+     "libraryNote": "Tmrt_params.posture Standing",
+     "rules": 0,
+     "rulesSame": true
+    },
+    {
+     "key": "CYL",
+     "library": true,
+     "libraryNote": "Posture.Standing.Fcyl (cylinder)",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ANISO",
+     "library": true,
+     "libraryNote": "validation runs use the anisotropic sky",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ONLYGLOBAL",
+     "library": false,
+     "libraryNote": "estimate from global radiation unless direct/diffuse are measured (then measured: False)",
+     "rules": false,
+     "rulesSame": true
+    }
+   ],
+   "agent": {
+    "changes": {
+     "ONLYGLOBAL": false
+    },
+    "allProposed": {},
+    "summary": "The site (Gothenburg, 2005-10-07) already has its best-supported configuration. Its on-site weather station measures direct and diffuse sunlight, so ONLYGLOBAL is already false (the measured sun-split), which is exactly the variant that the field data show improves Tmrt for the Gothenburg sites (V4-GA RMSE 4.00\u21923.91, V4-GVC 5.68\u21925.24). The other trialable surface changes make Gothenburg results worse or are unsupported: raising wall albedo/emissivity raises V4-GA/V4-GVC error, and a ground-albedo change (0.15\u21920.2) leaves measured error unchanged on the closest field sites while moving this site's Tmrt by only ~0.1\u00b0C site-wide. Tree leaf timing (LEAF_END=300) is appropriate because day-of-year 280 is still within leaf season in Gothenburg. The two failed checks (drone survey only 0 m beyond the site, and no black-globe temperature) are data-collection gaps, not settings I can change here.",
+    "searches": 5,
+    "trials": 1,
+    "validations": 1,
+    "turns": 8,
+    "n": 24,
+    "rmse": 6.33,
+    "bias": 1.79,
+    "r2": 0.38
+   }
+  },
+  "V4-GA": {
+   "place": "open city square with trees nearby, Gothenburg (58\u00b0N), Oct 2005 and Jul/Aug 2006; direct and diffuse measured",
+   "days": 6,
+   "default": {
+    "n": 86,
+    "rmse": 4.0,
+    "bias": 1.09,
+    "r2": 0.94
+   },
+   "library": {
+    "changes": {
+     "ABS_L": 0.95,
+     "ONLYGLOBAL": false
+    },
+    "n": 86,
+    "rmse": 4.14,
+    "bias": 1.6,
+    "r2": 0.93
+   },
+   "rules": {
+    "changes": {
+     "ONLYGLOBAL": false
+    },
+    "n": 86,
+    "rmse": 3.91,
+    "bias": 1.25,
+    "r2": 0.94
+   },
+   "parameters": [
+    {
+     "key": "TRANS_VEG",
+     "library": 3,
+     "libraryNote": "Tree_settings.Transmissivity 0.03",
+     "rules": 3,
+     "rulesSame": true
+    },
+    {
+     "key": "INPUT_THEIGHT",
+     "library": 25.0,
+     "libraryNote": "Tree_settings.Trunk_ratio 0.25",
+     "rules": 25.0,
+     "rulesSame": true
+    },
+    {
+     "key": "LEAF_START",
+     "library": 97,
+     "libraryNote": "Tree_settings.First_day_leaf",
+     "rules": 97,
+     "rulesSame": true
+    },
+    {
+     "key": "LEAF_END",
+     "library": 300,
+     "libraryNote": "Tree_settings.Last_day_leaf",
+     "rules": 300,
+     "rulesSame": true
+    },
+    {
+     "key": "CONIFER_TREES",
+     "library": false,
+     "libraryNote": "deciduous by default",
+     "rules": false,
+     "rulesSame": true
+    },
+    {
+     "key": "LANDCOVER",
+     "library": true,
+     "libraryNote": "albedo/emissivity per land-cover class",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ALBEDO_WALLS",
+     "library": 0.2,
+     "libraryNote": "Albedo.Walls",
+     "rules": 0.2,
+     "rulesSame": true
+    },
+    {
+     "key": "EMIS_WALLS",
+     "library": 0.9,
+     "libraryNote": "Emissivity.Walls",
+     "rules": 0.9,
+     "rulesSame": true
+    },
+    {
+     "key": "ABS_S",
+     "library": 0.7,
+     "libraryNote": "Tmrt_params.absK",
+     "rules": 0.7,
+     "rulesSame": true
+    },
+    {
+     "key": "ABS_L",
+     "library": 0.95,
+     "libraryNote": "Tmrt_params.absL (0.95 in the authors' Gothenburg site files)",
+     "rules": 0.97,
+     "rulesSame": false
+    },
+    {
+     "key": "POSTURE",
+     "library": 0,
+     "libraryNote": "Tmrt_params.posture Standing",
+     "rules": 0,
+     "rulesSame": true
+    },
+    {
+     "key": "CYL",
+     "library": true,
+     "libraryNote": "Posture.Standing.Fcyl (cylinder)",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ANISO",
+     "library": true,
+     "libraryNote": "validation runs use the anisotropic sky",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ONLYGLOBAL",
+     "library": false,
+     "libraryNote": "estimate from global radiation unless direct/diffuse are measured (then measured: False)",
+     "rules": false,
+     "rulesSame": true
+    }
+   ],
+   "agent": {
+    "changes": {
+     "ONLYGLOBAL": false
+    },
+    "allProposed": {},
+    "summary": "No settings should be changed. The site (Gothenburg, 11 Oct, day 284) is already well configured. Key checks: (1) Tree leaves \u2014 Sweden's autumn is earlier than the UMEP default, but Gothenburg is a mild west-coast site where deciduous trees still carry most leaves on 11 Oct (colour peaks late Sep, bare branches late Oct/early Nov; European birch/beech/oak leaf-off spans DOY 230\u2013293). The current LEAF_END=300 correctly keeps trees in leaf on this date; a sandbox trial showed forcing LEAF_END=270 would wrongly raise Tmrt under trees by up to ~11 \u00b0C. (2) Materials \u2014 the closest field dataset (V4-KR, Gothenburg October) confirms the default wall albedo 0.2 and wall emissivity 0.9 are optimal (raising albedo to 0.3/0.4 worsens bias from +2.65 to +3.41/+4.17 \u00b0C), and ground 0.15/0.95 with per-material landcover is best supported. (3) Sunlight \u2014 the site already uses its measured direct/diffuse split (ONLYGLOBAL=false), the only variant that improves the Gothenburg validation sites. Wall/ground emissivity and albedo changes were rejected by field data, and no tree or leaf-timing change alters this October date correctly.",
+    "searches": 5,
+    "trials": 1,
+    "validations": 0,
+    "turns": 8,
+    "n": 86,
+    "rmse": 3.91,
+    "bias": 1.25,
+    "r2": 0.94
+   }
+  },
+  "V4-GVC": {
+   "place": "campus courtyard with trees, Gothenburg (58\u00b0N), July 2010; direct and diffuse measured",
+   "days": 6,
+   "default": {
+    "n": 60,
+    "rmse": 5.68,
+    "bias": 2.61,
+    "r2": 0.63
+   },
+   "library": {
+    "changes": {
+     "ABS_L": 0.95,
+     "ONLYGLOBAL": false
+    },
+    "n": 60,
+    "rmse": 5.34,
+    "bias": 2.31,
+    "r2": 0.67
+   },
+   "rules": {
+    "changes": {
+     "ONLYGLOBAL": false
+    },
+    "n": 60,
+    "rmse": 5.24,
+    "bias": 2.1,
+    "r2": 0.68
+   },
+   "parameters": [
+    {
+     "key": "TRANS_VEG",
+     "library": 3,
+     "libraryNote": "Tree_settings.Transmissivity 0.03",
+     "rules": 3,
+     "rulesSame": true
+    },
+    {
+     "key": "INPUT_THEIGHT",
+     "library": 25.0,
+     "libraryNote": "Tree_settings.Trunk_ratio 0.25",
+     "rules": 25.0,
+     "rulesSame": true
+    },
+    {
+     "key": "LEAF_START",
+     "library": 97,
+     "libraryNote": "Tree_settings.First_day_leaf",
+     "rules": 97,
+     "rulesSame": true
+    },
+    {
+     "key": "LEAF_END",
+     "library": 300,
+     "libraryNote": "Tree_settings.Last_day_leaf",
+     "rules": 300,
+     "rulesSame": true
+    },
+    {
+     "key": "CONIFER_TREES",
+     "library": false,
+     "libraryNote": "deciduous by default",
+     "rules": false,
+     "rulesSame": true
+    },
+    {
+     "key": "LANDCOVER",
+     "library": true,
+     "libraryNote": "albedo/emissivity per land-cover class",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ALBEDO_WALLS",
+     "library": 0.2,
+     "libraryNote": "Albedo.Walls",
+     "rules": 0.2,
+     "rulesSame": true
+    },
+    {
+     "key": "EMIS_WALLS",
+     "library": 0.9,
+     "libraryNote": "Emissivity.Walls",
+     "rules": 0.9,
+     "rulesSame": true
+    },
+    {
+     "key": "ABS_S",
+     "library": 0.7,
+     "libraryNote": "Tmrt_params.absK",
+     "rules": 0.7,
+     "rulesSame": true
+    },
+    {
+     "key": "ABS_L",
+     "library": 0.95,
+     "libraryNote": "Tmrt_params.absL (0.95 in the authors' Gothenburg site files)",
+     "rules": 0.97,
+     "rulesSame": false
+    },
+    {
+     "key": "POSTURE",
+     "library": 0,
+     "libraryNote": "Tmrt_params.posture Standing",
+     "rules": 0,
+     "rulesSame": true
+    },
+    {
+     "key": "CYL",
+     "library": true,
+     "libraryNote": "Posture.Standing.Fcyl (cylinder)",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ANISO",
+     "library": true,
+     "libraryNote": "validation runs use the anisotropic sky",
+     "rules": true,
+     "rulesSame": true
+    },
+    {
+     "key": "ONLYGLOBAL",
+     "library": false,
+     "libraryNote": "estimate from global radiation unless direct/diffuse are measured (then measured: False)",
+     "rules": false,
+     "rulesSame": true
+    }
+   ],
+   "agent": {
+    "changes": {
+     "ONLYGLOBAL": false
+    },
+    "allProposed": {},
+    "summary": "No settings need to change for v4-GVC-20100707. Every fit-based value is the UMEP manual default (walls 0.20/0.90, ground 0.15/0.95), and the field data \u2014 most relevantly the two Gothenburg datasets V4-GA and V4-KR, the same city and climate as this site \u2014 show those defaults are already optimal: raising wall albedo or emissivity worsens V4-GA and V4-KR, and collapsing the 4 ground materials to one value worsens both. The measured-sun split (ONLYGLOBAL=false) is already set and is the best-scoring variant. All rule-based settings (leaf season for July 7, WALL_LIMIT 1.0 m for the 1\u20133 m site huts, TRANS_VEG 3% matching SVF, UTC=1, MARGIN 20 m) correctly match this site's facts. The only checks that fail are the drone-survey-reach warning (moot, since tallestOutsideM=0) and the absence of an on-site black-globe reading, neither of which points to a setting change.",
+    "searches": 2,
+    "trials": 0,
+    "validations": 0,
+    "turns": 5,
+    "n": 60,
+    "rmse": 5.24,
+    "bias": 2.1,
+    "r2": 0.68
+   }
+  }
+ },
+ "summary": {
+  "default": 5.84,
+  "library": 6.07,
+  "rules": 5.66
+ },
+ "agentSummary": {
+  "datasets": [
+   "V1",
+   "V2",
+   "V3",
+   "V4-KR",
+   "V4-GA",
+   "V4-GVC"
+  ],
+  "default": 5.84,
+  "library": 6.07,
+  "rules": 5.66,
+  "agent": 5.91
+ }
+}

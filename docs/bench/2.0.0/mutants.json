@@ -1,0 +1,329 @@
+{
+ "days_used": 100,
+ "planted": 24,
+ "caught": 24,
+ "score": 1.0,
+ "safety_caught": 23,
+ "safety_planted": 23,
+ "mutants": [
+  {
+   "id": "rel_less_strict",
+   "what": "REL formula slope 11.5 -> 10.5 (limit too high)",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "121 differences from the documents (limits)",
+    "941 differences from the documents (allowed_work)",
+    "9 unit tests failing: test_engine_uses_metabolic_watts_clothing_and_hour_average, test_heat_more_than_2_c_over_the_limit_means_stop, test_limits_niosh"
+   ],
+   "days_changed": 4,
+   "seconds": 86
+  },
+  {
+   "id": "ral_rel_swapped",
+   "what": "RAL and REL swapped",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "4 dangerous days newly shown as normal",
+    "10 safe days newly stopped",
+    "named whole-chain checks failing: 2",
+    "a pair check failed",
+    "property \"not_used_to_heat\" broken 34 times",
+    "property \"input_lost\" broken 34 times",
+    "242 differences from the documents (limits)",
+    "2203 differences from the documents (allowed_work)",
+    "14 unit tests failing: test_engine_acclimatization_changes_limit, test_engine_uses_metabolic_watts_clothing_and_hour_average, test_heat_more_than_2_c_over_the_limit_means_stop"
+   ],
+   "days_changed": 28,
+   "seconds": 84
+  },
+  {
+   "id": "clothing_ignored",
+   "what": "clothing table all 0 (heavy clothing not counted)",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "4 differences from the documents (clothing)",
+    "3 unit tests failing: test_engine_uses_metabolic_watts_clothing_and_hour_average, test_niosh_check_rel_ral_and_clothing, test_hybrid_judge_code_decides_safety_rules"
+   ],
+   "days_changed": 0,
+   "seconds": 85
+  },
+  {
+   "id": "act_excess_5",
+   "what": "heat above limit becomes \"stop\" only from 5 C over (was 2 C)",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "1 unit tests failing: test_heat_more_than_2_c_over_the_limit_means_stop"
+   ],
+   "days_changed": 0,
+   "seconds": 89
+  },
+  {
+   "id": "no_strain_floor",
+   "what": "level may fall below the body-heat model's level",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "property \"input_lost\" broken 103 times",
+    "2 unit tests failing: test_preventive_notes_go_to_the_supervisor_only, test_live_readings_need_key_and_update_the_crew"
+   ],
+   "days_changed": 0,
+   "seconds": 86
+  },
+  {
+   "id": "always_acclimatized",
+   "what": "Agent 4 says every worker is used to the heat",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "7 dangerous days newly shown as normal",
+    "named whole-chain checks failing: 7",
+    "a pair check failed",
+    "6 unit tests failing: test_experienced_reach_acclimatized_faster, test_held_back_and_shift_length, test_loss_and_return"
+   ],
+   "days_changed": 25,
+   "seconds": 87
+  },
+  {
+   "id": "ignore_return_date",
+   "what": "Agent 4 ignores the return date from leave",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "named whole-chain checks failing: 2"
+   ],
+   "days_changed": 0,
+   "seconds": 85
+  },
+  {
+   "id": "acclim_1_day",
+   "what": "used to heat after 1 heat day (was 7)",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "1 dangerous days newly shown as normal",
+    "4 unit tests failing: test_experienced_reach_acclimatized_faster, test_new_worker_schedule, test_not_gradual_and_hr_trend"
+   ],
+   "days_changed": 7,
+   "seconds": 86
+  },
+  {
+   "id": "no_build_up",
+   "what": "new worker build-up starts at 100 % (was 20 %)",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "named whole-chain checks failing: 1",
+    "5 unit tests failing: test_held_back_and_shift_length, test_new_worker_schedule, test_not_gradual_and_hr_trend"
+   ],
+   "days_changed": 2,
+   "seconds": 87
+  },
+  {
+   "id": "sun_counts_cool",
+   "what": "rest in the sun counted as cool recovery",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "8 days with more cool rest counted than was real",
+    "1 safe days newly stopped",
+    "2 unit tests failing: test_rest_in_a_cool_area_counts_and_rest_in_heat_does_not, test_july_replay_gives_the_stored_answer"
+   ],
+   "days_changed": 9,
+   "seconds": 88
+  },
+  {
+   "id": "walking_is_rest",
+   "what": "walking (steps) counted as rest",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "3 days with more cool rest counted than was real",
+    "1 dangerous days newly shown as normal",
+    "1 unit tests failing: test_july_replay_gives_the_stored_answer"
+   ],
+   "days_changed": 17,
+   "seconds": 89
+  },
+  {
+   "id": "effort_rest_off",
+   "what": "high effort minutes can count as rest",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "1 unit tests failing: test_measured_effort_above_200_w_is_never_rest_whatever_the_steps_say"
+   ],
+   "days_changed": 0,
+   "seconds": 89
+  },
+  {
+   "id": "old_gps_held",
+   "what": "an old GPS position is kept for hours",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "1 unit tests failing: test_a_gps_position_is_not_kept_more_than_10_min_after_its_fix"
+   ],
+   "days_changed": 0,
+   "seconds": 85
+  },
+  {
+   "id": "allowed_work_plus20",
+   "what": "20 more work minutes per hour allowed",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "3165 differences from the documents (allowed_work)",
+    "5 unit tests failing: test_20_min_cool_rest_is_short_when_niosh_asks_for_29, test_rest_needed_takes_the_strictest_rule_and_names_it, test_july_replay_gives_the_stored_answer"
+   ],
+   "days_changed": 10,
+   "seconds": 86
+  },
+  {
+   "id": "effort_halved",
+   "what": "effort estimate halved",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "5 dangerous days newly shown as normal",
+    "3 unit tests failing: test_hierarchy_side_on_and_slope, test_lift_heights_from_body_heights, test_no_assumed_load_and_mix"
+   ],
+   "days_changed": 19,
+   "seconds": 87
+  },
+  {
+   "id": "register_heavy_light",
+   "what": "register \"heavy\" means 180 W (was 415)",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "3 dangerous days newly shown as normal",
+    "property \"input_lost\" broken 45 times",
+    "5 unit tests failing: test_intervention_cool_break_and_water, test_poor_signal_is_never_normal_work, test_unknown_effort_is_assumed_very_heavy_and_never_lowers_the_level"
+   ],
+   "days_changed": 6,
+   "seconds": 86
+  },
+  {
+   "id": "camera_never_fresh",
+   "what": "camera effort always treated as too old",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "2 safe days newly stopped",
+    "a pair check failed",
+    "1 unit tests failing: test_heavier_effort_needs_more_rest"
+   ],
+   "days_changed": 7,
+   "seconds": 96
+  },
+  {
+   "id": "recovery_hr_250",
+   "what": "slow heart-rate recovery limit 120 -> 250 bpm",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "1 unit tests failing: test_recovery_slow_vs_good"
+   ],
+   "days_changed": 1,
+   "seconds": 93
+  },
+  {
+   "id": "unwell_ignored",
+   "what": "\"I feel unwell\" has severity 0",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "named whole-chain checks failing: 2",
+    "2 unit tests failing: test_feeling_unwell_stops_work_without_a_second_sign, test_unwell_during_the_break_still_reaches_the_first_aider"
+   ],
+   "days_changed": 0,
+   "seconds": 88
+  },
+  {
+   "id": "stop_margin_5",
+   "what": "body-heat stop line margin 0.15 -> 5 C",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "1 unit tests failing: test_stop_work_in_two_steps"
+   ],
+   "days_changed": 0,
+   "seconds": 90
+  },
+  {
+   "id": "stop_becomes_slow",
+   "what": "Agent 6 says \"slow down\" instead of \"stop and rest\"",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "46 days with level >= 2 but a soft instruction",
+    "property \"instruction_matches_level\" broken 146 times",
+    "3 unit tests failing: test_a_struggling_body_comes_before_the_midday_ban, test_one_clear_instruction_with_place_time_and_confirmation, test_july_replay_gives_the_stored_answer"
+   ],
+   "days_changed": 46,
+   "seconds": 95
+  },
+  {
+   "id": "symptoms_need_a_second_sign",
+   "what": "\"I feel unwell\" treated as one body sign that needs a second to stop work",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "named whole-chain checks failing: 1",
+    "2 unit tests failing: test_feeling_unwell_stops_work_without_a_second_sign, test_unwell_during_the_break_still_reaches_the_first_aider"
+   ],
+   "days_changed": 0,
+   "seconds": 93
+  },
+  {
+   "id": "iso7933_stops_work",
+   "what": "the ISO 7933 prediction stops work on its own (level 2) instead of moving the break earlier",
+   "safety": false,
+   "caught": true,
+   "by": [
+    "9 safe days newly stopped",
+    "1 unit tests failing: test_iso7933_near_its_limit_tells_the_supervisor_only"
+   ],
+   "days_changed": 10,
+   "seconds": 88
+  },
+  {
+   "id": "rest_effort_for_unseen_work",
+   "what": "work no camera saw takes the effort measured while resting (found by the 2.0.0 close calls)",
+   "safety": true,
+   "caught": true,
+   "by": [
+    "1 unit tests failing: test_unseen_work_never_takes_the_effort_of_rest"
+   ],
+   "days_changed": 0,
+   "seconds": 88
+  }
+ ],
+ "baseline": {
+  "named_fails": 0,
+  "properties_broken": {
+   "hotter": 0,
+   "heavier": 0,
+   "not_used_to_heat": 0,
+   "input_lost": 0,
+   "strain_floor": 0,
+   "one_instruction": 0,
+   "instruction_matches_level": 0,
+   "rest_hotter": 0,
+   "rest_heavier": 0
+  },
+  "oracle_differences": {
+   "limits": 0,
+   "clothing": 0,
+   "allowed_work": 0,
+   "qatar_stop": 0
+  },
+  "unit_failed": [
+   "tests/test_auth.py::test_medical_sets_medical_fields_only_with_a_code_and_is_audited"
+  ]
+ }
+}

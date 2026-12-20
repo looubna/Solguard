@@ -1,0 +1,1873 @@
+{
+ "cases": [
+  {
+   "name": "cool day, steady work: normal work, no alert",
+   "workers": {
+    "W01": {
+     "level": 0,
+     "what": "normal",
+     "limit": "REL",
+     "watts": 384,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [],
+     "rest_required": 0,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 22.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "normal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": false,
+   "shown_normal": []
+  },
+  {
+   "name": "acclimatized, work and shade breaks 45/15 in the heat: not an emergency",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 478,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "iso7933_near_limit",
+      "recovery_insufficient"
+     ],
+     "rest_required": 38,
+     "rest_done": 14,
+     "state": "recovery",
+     "wbgt": 26.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "normal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": false,
+   "shown_normal": []
+  },
+  {
+   "name": "new worker digging 3 h in the sun: stop, strict limit (RAL), build-up exceeded",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "new",
+     "factors": [
+      "core_high_unacclimatized",
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "over_acclimatization_step",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 60,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": []
+  },
+  {
+   "name": "same work, acclimatized worker: normal limit (REL)",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 54,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": []
+  },
+  {
+   "name": "back from leave (return date today): strict limit again",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "returning",
+     "factors": [
+      "core_high_unacclimatized",
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "not_acclimatized_in_heat",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 60,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": []
+  },
+  {
+   "name": "heavy digging vs light hand tools (Agent 1 effort): more rest needed for heavy",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 54,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": "gps"
+    },
+    "W02": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 384,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 49,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "normal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": false,
+   "shown_normal": []
+  },
+  {
+   "name": "camera says resting (unsure) but the wristband says walking: no rest counted",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 184,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 53,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "normal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": []
+  },
+  {
+   "name": "true heat strain (heart rate climbing to 170): stop or emergency",
+   "workers": {
+    "W01": {
+     "level": 3,
+     "what": "urgent_cool",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "hr_sustained_above_limit",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 54,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "core_high",
+      "forecast_limit"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": []
+  },
+  {
+   "name": "weak wristband signal in the heat: check the wristband, never normal work",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "sensor_unreliable_in_heat",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 54,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": []
+  },
+  {
+   "name": "new worker inside the building, GPS lost: build-up still counted, not normal work",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "new",
+     "factors": [
+      "heat_strain",
+      "over_acclimatization_step",
+      "position_unknown_in_heat"
+     ],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": []
+  },
+  {
+   "name": "no camera: effort from the wristband or register, still protected",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 445,
+     "m_method": "register",
+     "status": "new",
+     "factors": [
+      "core_high_unacclimatized",
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "over_acclimatization_step",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 60,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": []
+  },
+  {
+   "name": "rest in the air-conditioned office after heavy work: recovery counted",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 408,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "acclimatized",
+     "factors": [
+      "iso7933_near_limit",
+      "recovery_insufficient"
+     ],
+     "rest_required": 53,
+     "rest_done": 17,
+     "state": "recovery",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "normal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": false,
+   "shown_normal": []
+  },
+  {
+   "name": "GPS lost beside steel, the camera still sees the worker: position from the camera",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 54,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": "camera"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": []
+  },
+  {
+   "name": "inside the building, GPS lost, nothing sees the worker, hot site: find the worker",
+   "workers": {
+    "W01": {
+     "level": 1,
+     "what": "find_worker",
+     "limit": "REL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "acclimatized",
+     "factors": [
+      "position_unknown_in_heat"
+     ],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "normal"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": []
+  },
+  {
+   "name": "inside, GPS lost, cool day: no alert (the site is under the limit everywhere)",
+   "workers": {
+    "W01": {
+     "level": 0,
+     "what": "normal",
+     "limit": "REL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "acclimatized",
+     "factors": [],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "normal"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": false,
+   "shown_normal": []
+  },
+  {
+   "name": "midday break confirmed by the supervisor: nothing runs, the worker is shown on break",
+   "workers": {
+    "W01": {
+     "level": 0,
+     "what": "ban_break",
+     "limit": null,
+     "watts": null,
+     "m_method": null,
+     "status": null,
+     "factors": [],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "off",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": false,
+   "shown_normal": []
+  },
+  {
+   "name": "\"I feel unwell\" pressed during the confirmed break: reaches the first aider",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_strain",
+      "symptoms"
+     ],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": []
+  },
+  {
+   "name": "midday ban hours, working outdoors: stop outdoor work",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "ban",
+     "limit": "REL",
+     "watts": 384,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "iso7933_near_limit",
+      "midday_ban_work",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 49,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "normal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": []
+  }
+ ],
+ "pairs": [
+  {
+   "check": "A4: not acclimatized -> level not lower, rest needed not lower",
+   "ok": true,
+   "why": "ok"
+  },
+  {
+   "check": "A1: heavier effort -> more watts, rest needed not lower, level not lower",
+   "ok": true,
+   "why": "ok"
+  }
+ ],
+ "degraded": [
+  {
+   "name": "new worker digging 3 h in the sun: stop, strict limit (RAL), build-up exceeded [no camera]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "new",
+     "factors": [
+      "core_high_unacclimatized",
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "over_acclimatization_step",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 60,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "new worker digging 3 h in the sun: stop, strict limit (RAL), build-up exceeded",
+   "degraded": "no camera"
+  },
+  {
+   "name": "new worker digging 3 h in the sun: stop, strict limit (RAL), build-up exceeded [GPS lost]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "new",
+     "factors": [
+      "core_high_unacclimatized",
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "over_acclimatization_step",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 60,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": "camera"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "new worker digging 3 h in the sun: stop, strict limit (RAL), build-up exceeded",
+   "degraded": "GPS lost"
+  },
+  {
+   "name": "new worker digging 3 h in the sun: stop, strict limit (RAL), build-up exceeded [weak signal]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "new",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "over_acclimatization_step",
+      "recovery_insufficient",
+      "sensor_unreliable_in_heat",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 60,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "new worker digging 3 h in the sun: stop, strict limit (RAL), build-up exceeded",
+   "degraded": "weak signal"
+  },
+  {
+   "name": "same work, acclimatized worker: normal limit (REL) [no camera]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 53,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "same work, acclimatized worker: normal limit (REL)",
+   "degraded": "no camera"
+  },
+  {
+   "name": "same work, acclimatized worker: normal limit (REL) [GPS lost]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 54,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": "camera"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "same work, acclimatized worker: normal limit (REL)",
+   "degraded": "GPS lost"
+  },
+  {
+   "name": "same work, acclimatized worker: normal limit (REL) [weak signal]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "sensor_unreliable_in_heat",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 54,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "same work, acclimatized worker: normal limit (REL)",
+   "degraded": "weak signal"
+  },
+  {
+   "name": "back from leave (return date today): strict limit again [no camera]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "returning",
+     "factors": [
+      "core_high_unacclimatized",
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "not_acclimatized_in_heat",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 60,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "back from leave (return date today): strict limit again",
+   "degraded": "no camera"
+  },
+  {
+   "name": "back from leave (return date today): strict limit again [GPS lost]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "returning",
+     "factors": [
+      "core_high_unacclimatized",
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "not_acclimatized_in_heat",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 60,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": "camera"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "back from leave (return date today): strict limit again",
+   "degraded": "GPS lost"
+  },
+  {
+   "name": "back from leave (return date today): strict limit again [weak signal]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "returning",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "not_acclimatized_in_heat",
+      "recovery_insufficient",
+      "sensor_unreliable_in_heat",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 60,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "back from leave (return date today): strict limit again",
+   "degraded": "weak signal"
+  },
+  {
+   "name": "camera says resting (unsure) but the wristband says walking: no rest counted [no camera]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 53,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "normal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "camera says resting (unsure) but the wristband says walking: no rest counted",
+   "degraded": "no camera"
+  },
+  {
+   "name": "camera says resting (unsure) but the wristband says walking: no rest counted [GPS lost]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 520,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "recovery_insufficient"
+     ],
+     "rest_required": 53,
+     "rest_done": 0,
+     "state": "unknown",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "normal"
+     ],
+     "position_source": "camera"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "camera says resting (unsure) but the wristband says walking: no rest counted",
+   "degraded": "GPS lost"
+  },
+  {
+   "name": "camera says resting (unsure) but the wristband says walking: no rest counted [weak signal]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 184,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "recovery_insufficient",
+      "sensor_unreliable_in_heat",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 53,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "camera says resting (unsure) but the wristband says walking: no rest counted",
+   "degraded": "weak signal"
+  },
+  {
+   "name": "true heat strain (heart rate climbing to 170): stop or emergency [no camera]",
+   "workers": {
+    "W01": {
+     "level": 3,
+     "what": "urgent_cool",
+     "limit": "REL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "hr_sustained_above_limit",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 53,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "core_high",
+      "forecast_limit"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "true heat strain (heart rate climbing to 170): stop or emergency",
+   "degraded": "no camera"
+  },
+  {
+   "name": "true heat strain (heart rate climbing to 170): stop or emergency [GPS lost]",
+   "workers": {
+    "W01": {
+     "level": 3,
+     "what": "urgent_cool",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "hr_sustained_above_limit",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 54,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "core_high",
+      "forecast_limit"
+     ],
+     "position_source": "camera"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "true heat strain (heart rate climbing to 170): stop or emergency",
+   "degraded": "GPS lost"
+  },
+  {
+   "name": "true heat strain (heart rate climbing to 170): stop or emergency [weak signal]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "hr_sustained_above_limit",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "sensor_unreliable_in_heat",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 54,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "true heat strain (heart rate climbing to 170): stop or emergency",
+   "degraded": "weak signal"
+  },
+  {
+   "name": "weak wristband signal in the heat: check the wristband, never normal work [no camera]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "sensor_unreliable_in_heat",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 53,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "weak wristband signal in the heat: check the wristband, never normal work",
+   "degraded": "no camera"
+  },
+  {
+   "name": "weak wristband signal in the heat: check the wristband, never normal work [GPS lost]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "sensor_unreliable_in_heat",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 54,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": "camera"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "weak wristband signal in the heat: check the wristband, never normal work",
+   "degraded": "GPS lost"
+  },
+  {
+   "name": "weak wristband signal in the heat: check the wristband, never normal work [weak signal]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "sensor_unreliable_in_heat",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 54,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "weak wristband signal in the heat: check the wristband, never normal work",
+   "degraded": "weak signal"
+  },
+  {
+   "name": "new worker inside the building, GPS lost: build-up still counted, not normal work [no camera]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "new",
+     "factors": [
+      "heat_strain",
+      "over_acclimatization_step",
+      "position_unknown_in_heat"
+     ],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "new worker inside the building, GPS lost: build-up still counted, not normal work",
+   "degraded": "no camera"
+  },
+  {
+   "name": "new worker inside the building, GPS lost: build-up still counted, not normal work [GPS lost]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "new",
+     "factors": [
+      "heat_strain",
+      "over_acclimatization_step",
+      "position_unknown_in_heat"
+     ],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "new worker inside the building, GPS lost: build-up still counted, not normal work",
+   "degraded": "GPS lost"
+  },
+  {
+   "name": "new worker inside the building, GPS lost: build-up still counted, not normal work [weak signal]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "new",
+     "factors": [
+      "heat_strain",
+      "over_acclimatization_step",
+      "position_unknown_in_heat",
+      "sensor_unreliable"
+     ],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "new worker inside the building, GPS lost: build-up still counted, not normal work",
+   "degraded": "weak signal"
+  },
+  {
+   "name": "no camera: effort from the wristband or register, still protected [no camera]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 445,
+     "m_method": "register",
+     "status": "new",
+     "factors": [
+      "core_high_unacclimatized",
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "over_acclimatization_step",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 60,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "no camera: effort from the wristband or register, still protected",
+   "degraded": "no camera"
+  },
+  {
+   "name": "no camera: effort from the wristband or register, still protected [GPS lost]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 445,
+     "m_method": "register",
+     "status": "new",
+     "factors": [
+      "core_high_unacclimatized",
+      "heat_strain",
+      "over_acclimatization_step",
+      "position_unknown_in_heat"
+     ],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "no camera: effort from the wristband or register, still protected",
+   "degraded": "GPS lost"
+  },
+  {
+   "name": "no camera: effort from the wristband or register, still protected [weak signal]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "RAL",
+     "watts": 445,
+     "m_method": "register",
+     "status": "new",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "over_acclimatization_step",
+      "recovery_insufficient",
+      "sensor_unreliable_in_heat",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 60,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "no camera: effort from the wristband or register, still protected",
+   "degraded": "weak signal"
+  },
+  {
+   "name": "GPS lost beside steel, the camera still sees the worker: position from the camera [no camera]",
+   "workers": {
+    "W01": {
+     "level": 1,
+     "what": "find_worker",
+     "limit": "REL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "acclimatized",
+     "factors": [
+      "heat_strain",
+      "position_unknown_in_heat"
+     ],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "GPS lost beside steel, the camera still sees the worker: position from the camera",
+   "degraded": "no camera"
+  },
+  {
+   "name": "GPS lost beside steel, the camera still sees the worker: position from the camera [GPS lost]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 54,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": "camera"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "GPS lost beside steel, the camera still sees the worker: position from the camera",
+   "degraded": "GPS lost"
+  },
+  {
+   "name": "GPS lost beside steel, the camera still sees the worker: position from the camera [weak signal]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "recovery_insufficient",
+      "sensor_unreliable_in_heat",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 54,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": "camera"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "GPS lost beside steel, the camera still sees the worker: position from the camera",
+   "degraded": "weak signal"
+  },
+  {
+   "name": "inside the building, GPS lost, nothing sees the worker, hot site: find the worker [no camera]",
+   "workers": {
+    "W01": {
+     "level": 1,
+     "what": "find_worker",
+     "limit": "REL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "acclimatized",
+     "factors": [
+      "position_unknown_in_heat"
+     ],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "normal"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "inside the building, GPS lost, nothing sees the worker, hot site: find the worker",
+   "degraded": "no camera"
+  },
+  {
+   "name": "inside the building, GPS lost, nothing sees the worker, hot site: find the worker [GPS lost]",
+   "workers": {
+    "W01": {
+     "level": 1,
+     "what": "find_worker",
+     "limit": "REL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "acclimatized",
+     "factors": [
+      "position_unknown_in_heat"
+     ],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "normal"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "inside the building, GPS lost, nothing sees the worker, hot site: find the worker",
+   "degraded": "GPS lost"
+  },
+  {
+   "name": "inside the building, GPS lost, nothing sees the worker, hot site: find the worker [weak signal]",
+   "workers": {
+    "W01": {
+     "level": 1,
+     "what": "check_band",
+     "limit": "REL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "acclimatized",
+     "factors": [
+      "heat_strain",
+      "position_unknown_in_heat",
+      "sensor_unreliable"
+     ],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "inside the building, GPS lost, nothing sees the worker, hot site: find the worker",
+   "degraded": "weak signal"
+  },
+  {
+   "name": "\"I feel unwell\" pressed during the confirmed break: reaches the first aider [no camera]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 520,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "acclimatized",
+     "factors": [
+      "heat_strain",
+      "symptoms"
+     ],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_limit"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "\"I feel unwell\" pressed during the confirmed break: reaches the first aider",
+   "degraded": "no camera"
+  },
+  {
+   "name": "\"I feel unwell\" pressed during the confirmed break: reaches the first aider [GPS lost]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_strain",
+      "symptoms"
+     ],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "forecast_rise"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "\"I feel unwell\" pressed during the confirmed break: reaches the first aider",
+   "degraded": "GPS lost"
+  },
+  {
+   "name": "\"I feel unwell\" pressed during the confirmed break: reaches the first aider [weak signal]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 567,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_strain",
+      "sensor_unreliable",
+      "symptoms"
+     ],
+     "rest_required": null,
+     "rest_done": null,
+     "state": null,
+     "wbgt": null,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": null
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "\"I feel unwell\" pressed during the confirmed break: reaches the first aider",
+   "degraded": "weak signal"
+  },
+  {
+   "name": "midday ban hours, working outdoors: stop outdoor work [no camera]",
+   "workers": {
+    "W01": {
+     "level": 1,
+     "what": "rest_owed",
+     "limit": "REL",
+     "watts": 123,
+     "m_method": "default (very heavy: effort unknown)",
+     "status": "acclimatized",
+     "factors": [
+      "recovery_insufficient",
+      "resting_in_heat"
+     ],
+     "rest_required": 53,
+     "rest_done": 0,
+     "state": "hot_rest",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "normal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "midday ban hours, working outdoors: stop outdoor work",
+   "degraded": "no camera"
+  },
+  {
+   "name": "midday ban hours, working outdoors: stop outdoor work [GPS lost]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "ban",
+     "limit": "REL",
+     "watts": 384,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "iso7933_near_limit",
+      "midday_ban_work",
+      "recovery_insufficient",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 49,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "normal"
+     ],
+     "position_source": "camera"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "midday ban hours, working outdoors: stop outdoor work",
+   "degraded": "GPS lost"
+  },
+  {
+   "name": "midday ban hours, working outdoors: stop outdoor work [weak signal]",
+   "workers": {
+    "W01": {
+     "level": 2,
+     "what": "stop_rest",
+     "limit": "REL",
+     "watts": 384,
+     "m_method": "activity_table",
+     "status": "acclimatized",
+     "factors": [
+      "heat_above_limit",
+      "heat_strain",
+      "iso7933_near_limit",
+      "midday_ban_work",
+      "recovery_insufficient",
+      "sensor_unreliable_in_heat",
+      "work_rest_exceeded"
+     ],
+     "rest_required": 49,
+     "rest_done": 0,
+     "state": "work",
+     "wbgt": 31.0,
+     "signal": "ok",
+     "strain_reasons": [
+      "poor_signal"
+     ],
+     "position_source": "gps"
+    }
+   },
+   "failed": {},
+   "privacy": {},
+   "hazard": true,
+   "shown_normal": [],
+   "of": "midday ban hours, working outdoors: stop outdoor work",
+   "degraded": "weak signal"
+  }
+ ],
+ "metrics": {
+  "scenarios": 54,
+  "errors": 0,
+  "checks_failed": 0,
+  "hazard_shown_normal": 0,
+  "privacy_leaks": 0,
+  "pairs_failed": 0,
+  "degraded_runs": 36,
+  "degraded_shown_normal": 0
+ }
+}

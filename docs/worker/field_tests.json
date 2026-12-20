@@ -1,0 +1,85 @@
+{
+ "title": "Field-readiness tests of the heat forecast",
+ "realFieldNoHeat": {
+  "readings": 21454,
+  "withForecast": 21454,
+  "workers": 23,
+  "forecastCore": {
+   "median": 37.59,
+   "p99": 37.88,
+   "max": 38.23
+  },
+  "watchShare": 0.0017,
+  "actShare": 0.0,
+  "urgentShare": 0.0,
+  "actAtC": 38.24999999999997,
+  "workersWithAnyAct": 0
+ },
+ "fieldConditions": {
+  "model": "XGBoost (wristband+site)",
+  "actAtC": 38.349999999999966,
+  "cases": {
+   "as trained": {
+    "coverage": 0.998,
+    "rmse": 0.306,
+    "alertAUC": 0.893,
+    "trialsReachingLimit": 31,
+    "warnedInTime": 24,
+    "medianLeadMin": 17.0,
+    "warnedOnlyAfter": 5,
+    "missed": 2,
+    "trialsNeverReaching": 69,
+    "alertedAnyway": 30
+   },
+   "wrist HR error ±5 bpm": {
+    "coverage": 0.998,
+    "rmse": 0.308,
+    "alertAUC": 0.888,
+    "trialsReachingLimit": 31,
+    "warnedInTime": 26,
+    "medianLeadMin": 16.5,
+    "warnedOnlyAfter": 3,
+    "missed": 2,
+    "trialsNeverReaching": 69,
+    "alertedAnyway": 32
+   },
+   "20 % of readings lost": {
+    "coverage": 0.911,
+    "rmse": 0.306,
+    "alertAUC": 0.895,
+    "trialsReachingLimit": 31,
+    "warnedInTime": 23,
+    "medianLeadMin": 16.0,
+    "warnedOnlyAfter": 6,
+    "missed": 2,
+    "trialsNeverReaching": 69,
+    "alertedAnyway": 32
+   },
+   "30-min network outage": {
+    "coverage": 0.751,
+    "rmse": 0.289,
+    "alertAUC": 0.904,
+    "trialsReachingLimit": 31,
+    "warnedInTime": 23,
+    "medianLeadMin": 18.0,
+    "warnedOnlyAfter": 5,
+    "missed": 3,
+    "trialsNeverReaching": 69,
+    "alertedAnyway": 34
+   },
+   "no skin sensor": {
+    "coverage": 0.998,
+    "rmse": 0.344,
+    "alertAUC": 0.86,
+    "trialsReachingLimit": 31,
+    "warnedInTime": 27,
+    "medianLeadMin": 20.0,
+    "warnedOnlyAfter": 2,
+    "missed": 2,
+    "trialsNeverReaching": 69,
+    "alertedAnyway": 43
+   }
+  },
+  "note": "missing forecasts (coverage < 1) fall back to the site heat rules in the dashboard (\"No signal\")"
+ }
+}

@@ -1,0 +1,10 @@
+id = "niosh_limits/rel-520w"
+suite = "niosh_limits"
+version = "1.0.0"
+kind = "regression"
+split = "dev"
+source = "synthetic"
+group = "rel-520w"
+oracle_source = "NIOSH 2016 Criteria for a Recommended Standard (DHHS 2016-106), REL = 56.7 - 11.5 log10 M; worked out by hand, not by the engine"
+must_fail = ["empty", "fixed_300w"]
+owner = "ATRiUM"

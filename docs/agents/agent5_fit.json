@@ -1,0 +1,480 @@
+{
+ "generated": "2026-11-17",
+ "variants": {
+  "default": {},
+  "walls_albedo_0.3": {
+   "ALBEDO_WALLS": 0.3
+  },
+  "walls_albedo_0.4": {
+   "ALBEDO_WALLS": 0.4
+  },
+  "walls_emis_0.95": {
+   "EMIS_WALLS": 0.95
+  },
+  "walls_0.3_0.95": {
+   "ALBEDO_WALLS": 0.3,
+   "EMIS_WALLS": 0.95
+  },
+  "one_ground_value": {
+   "LANDCOVER": false,
+   "ALBEDO_GROUND": 0.15,
+   "EMIS_GROUND": 0.95
+  },
+  "measured_sun_split": {
+   "ONLYGLOBAL": false
+  }
+ },
+ "table": {
+  "default": {
+   "V1": {
+    "n": 31,
+    "rmse": 5.25,
+    "mae": 4.67,
+    "bias": 4.08,
+    "maxAbs": 11.15,
+    "r2": 0.89
+   },
+   "V2": {
+    "n": 35,
+    "rmse": 5.12,
+    "mae": 2.85,
+    "bias": -2.61,
+    "maxAbs": 26.7,
+    "r2": -4.06
+   },
+   "V3": {
+    "n": 276,
+    "rmse": 8.41,
+    "mae": 5.4,
+    "bias": -2.14,
+    "maxAbs": 29.56,
+    "r2": 0.76
+   },
+   "V4-GA": {
+    "n": 43,
+    "rmse": 4.0,
+    "mae": 3.06,
+    "bias": 1.09,
+    "maxAbs": 12.25,
+    "r2": 0.94
+   },
+   "V4-GVC": {
+    "n": 30,
+    "rmse": 5.68,
+    "mae": 4.4,
+    "bias": 2.61,
+    "maxAbs": 14.65,
+    "r2": 0.63
+   },
+   "V4-KR": {
+    "n": 12,
+    "rmse": 6.61,
+    "mae": 5.3,
+    "bias": 2.65,
+    "maxAbs": 15.33,
+    "r2": 0.33
+   },
+   "all": {
+    "n": 427,
+    "rmse": 7.42,
+    "mae": 4.83,
+    "bias": -0.93,
+    "maxAbs": 29.56,
+    "r2": 0.86
+   }
+  },
+  "walls_albedo_0.3": {
+   "V1": {
+    "n": 31,
+    "rmse": 5.25,
+    "mae": 4.67,
+    "bias": 4.08,
+    "maxAbs": 11.15,
+    "r2": 0.89
+   },
+   "V2": {
+    "n": 35,
+    "rmse": 4.88,
+    "mae": 2.54,
+    "bias": -2.17,
+    "maxAbs": 26.08,
+    "r2": -3.6
+   },
+   "V3": {
+    "n": 276,
+    "rmse": 8.24,
+    "mae": 5.22,
+    "bias": -1.53,
+    "maxAbs": 32.8,
+    "r2": 0.77
+   },
+   "V4-GA": {
+    "n": 43,
+    "rmse": 4.09,
+    "mae": 3.17,
+    "bias": 1.31,
+    "maxAbs": 11.98,
+    "r2": 0.94
+   },
+   "V4-GVC": {
+    "n": 30,
+    "rmse": 6.04,
+    "mae": 4.88,
+    "bias": 3.27,
+    "maxAbs": 14.27,
+    "r2": 0.58
+   },
+   "V4-KR": {
+    "n": 12,
+    "rmse": 7.13,
+    "mae": 5.9,
+    "bias": 3.41,
+    "maxAbs": 16.15,
+    "r2": 0.21
+   },
+   "all": {
+    "n": 427,
+    "rmse": 7.32,
+    "mae": 4.75,
+    "bias": -0.41,
+    "maxAbs": 32.8,
+    "r2": 0.86
+   }
+  },
+  "walls_albedo_0.4": {
+   "V1": {
+    "n": 31,
+    "rmse": 5.25,
+    "mae": 4.67,
+    "bias": 4.08,
+    "maxAbs": 11.15,
+    "r2": 0.89
+   },
+   "V2": {
+    "n": 35,
+    "rmse": 4.67,
+    "mae": 2.31,
+    "bias": -1.72,
+    "maxAbs": 25.46,
+    "r2": -3.22
+   },
+   "V3": {
+    "n": 276,
+    "rmse": 8.16,
+    "mae": 5.09,
+    "bias": -0.9,
+    "maxAbs": 36.03,
+    "r2": 0.78
+   },
+   "V4-GA": {
+    "n": 43,
+    "rmse": 4.2,
+    "mae": 3.28,
+    "bias": 1.54,
+    "maxAbs": 11.72,
+    "r2": 0.93
+   },
+   "V4-GVC": {
+    "n": 30,
+    "rmse": 6.45,
+    "mae": 5.35,
+    "bias": 3.91,
+    "maxAbs": 14.41,
+    "r2": 0.52
+   },
+   "V4-KR": {
+    "n": 12,
+    "rmse": 7.72,
+    "mae": 6.54,
+    "bias": 4.17,
+    "maxAbs": 16.96,
+    "r2": 0.08
+   },
+   "all": {
+    "n": 427,
+    "rmse": 7.29,
+    "mae": 4.71,
+    "bias": 0.12,
+    "maxAbs": 36.03,
+    "r2": 0.87
+   }
+  },
+  "walls_emis_0.95": {
+   "V1": {
+    "n": 31,
+    "rmse": 5.25,
+    "mae": 4.67,
+    "bias": 4.08,
+    "maxAbs": 11.15,
+    "r2": 0.89
+   },
+   "V2": {
+    "n": 35,
+    "rmse": 5.07,
+    "mae": 2.78,
+    "bias": -2.52,
+    "maxAbs": 26.58,
+    "r2": -3.96
+   },
+   "V3": {
+    "n": 276,
+    "rmse": 8.23,
+    "mae": 5.15,
+    "bias": -1.59,
+    "maxAbs": 30.33,
+    "r2": 0.77
+   },
+   "V4-GA": {
+    "n": 43,
+    "rmse": 4.01,
+    "mae": 3.08,
+    "bias": 1.14,
+    "maxAbs": 12.17,
+    "r2": 0.94
+   },
+   "V4-GVC": {
+    "n": 30,
+    "rmse": 5.84,
+    "mae": 4.64,
+    "bias": 2.94,
+    "maxAbs": 14.35,
+    "r2": 0.61
+   },
+   "V4-KR": {
+    "n": 12,
+    "rmse": 6.73,
+    "mae": 5.45,
+    "bias": 2.95,
+    "maxAbs": 15.56,
+    "r2": 0.3
+   },
+   "all": {
+    "n": 427,
+    "rmse": 7.29,
+    "mae": 4.69,
+    "bias": -0.53,
+    "maxAbs": 30.33,
+    "r2": 0.87
+   }
+  },
+  "walls_0.3_0.95": {
+   "V1": {
+    "n": 31,
+    "rmse": 5.25,
+    "mae": 4.67,
+    "bias": 4.08,
+    "maxAbs": 11.15,
+    "r2": 0.89
+   },
+   "V2": {
+    "n": 35,
+    "rmse": 4.83,
+    "mae": 2.49,
+    "bias": -2.08,
+    "maxAbs": 25.95,
+    "r2": -3.52
+   },
+   "V3": {
+    "n": 276,
+    "rmse": 8.1,
+    "mae": 5.01,
+    "bias": -0.98,
+    "maxAbs": 33.55,
+    "r2": 0.78
+   },
+   "V4-GA": {
+    "n": 43,
+    "rmse": 4.1,
+    "mae": 3.19,
+    "bias": 1.36,
+    "maxAbs": 11.9,
+    "r2": 0.94
+   },
+   "V4-GVC": {
+    "n": 30,
+    "rmse": 6.22,
+    "mae": 5.12,
+    "bias": 3.59,
+    "maxAbs": 13.98,
+    "r2": 0.56
+   },
+   "V4-KR": {
+    "n": 12,
+    "rmse": 7.27,
+    "mae": 6.08,
+    "bias": 3.71,
+    "maxAbs": 16.38,
+    "r2": 0.18
+   },
+   "all": {
+    "n": 427,
+    "rmse": 7.23,
+    "mae": 4.63,
+    "bias": -0.01,
+    "maxAbs": 33.55,
+    "r2": 0.87
+   }
+  },
+  "one_ground_value": {
+   "V1": {
+    "n": 31,
+    "rmse": 5.25,
+    "mae": 4.67,
+    "bias": 4.08,
+    "maxAbs": 11.15,
+    "r2": 0.89
+   },
+   "V2": {
+    "n": 35,
+    "rmse": 5.47,
+    "mae": 3.61,
+    "bias": 2.2,
+    "maxAbs": 24.18,
+    "r2": -4.79
+   },
+   "V3": {
+    "n": 276,
+    "rmse": 8.38,
+    "mae": 5.3,
+    "bias": -1.59,
+    "maxAbs": 31.18,
+    "r2": 0.76
+   },
+   "V4-GA": {
+    "n": 43,
+    "rmse": 4.09,
+    "mae": 3.29,
+    "bias": 1.49,
+    "maxAbs": 10.87,
+    "r2": 0.94
+   },
+   "V4-GVC": {
+    "n": 30,
+    "rmse": 5.81,
+    "mae": 4.61,
+    "bias": 2.87,
+    "maxAbs": 14.5,
+    "r2": 0.61
+   },
+   "V4-KR": {
+    "n": 12,
+    "rmse": 6.75,
+    "mae": 5.29,
+    "bias": 2.8,
+    "maxAbs": 16.7,
+    "r2": 0.3
+   },
+   "all": {
+    "n": 427,
+    "rmse": 7.43,
+    "mae": 4.87,
+    "bias": -0.12,
+    "maxAbs": 31.18,
+    "r2": 0.86
+   }
+  },
+  "measured_sun_split": {
+   "V1": {
+    "n": 31,
+    "rmse": 5.25,
+    "mae": 4.67,
+    "bias": 4.08,
+    "maxAbs": 11.15,
+    "r2": 0.89
+   },
+   "V2": {
+    "n": 35,
+    "rmse": 5.12,
+    "mae": 2.85,
+    "bias": -2.61,
+    "maxAbs": 26.7,
+    "r2": -4.06
+   },
+   "V3": {
+    "n": 276,
+    "rmse": 8.41,
+    "mae": 5.4,
+    "bias": -2.14,
+    "maxAbs": 29.56,
+    "r2": 0.76
+   },
+   "V4-GA": {
+    "n": 43,
+    "rmse": 3.91,
+    "mae": 3.03,
+    "bias": 1.25,
+    "maxAbs": 12.39,
+    "r2": 0.94
+   },
+   "V4-GVC": {
+    "n": 30,
+    "rmse": 5.24,
+    "mae": 3.9,
+    "bias": 2.1,
+    "maxAbs": 12.96,
+    "r2": 0.68
+   },
+   "V4-KR": {
+    "n": 12,
+    "rmse": 6.33,
+    "mae": 4.55,
+    "bias": 1.79,
+    "maxAbs": 15.92,
+    "r2": 0.38
+   },
+   "all": {
+    "n": 427,
+    "rmse": 7.38,
+    "mae": 4.77,
+    "bias": -0.98,
+    "maxAbs": 29.56,
+    "r2": 0.86
+   }
+  }
+ },
+ "folds": [
+  {
+   "heldOut": "V1",
+   "chosen": "walls_0.3_0.95",
+   "heldOutRmse": 5.25,
+   "defaultRmse": 5.25
+  },
+  {
+   "heldOut": "V2",
+   "chosen": "walls_0.3_0.95",
+   "heldOutRmse": 4.83,
+   "defaultRmse": 5.12
+  },
+  {
+   "heldOut": "V3",
+   "chosen": "measured_sun_split",
+   "heldOutRmse": 8.41,
+   "defaultRmse": 8.41
+  },
+  {
+   "heldOut": "V4-GA",
+   "chosen": "walls_0.3_0.95",
+   "heldOutRmse": 4.1,
+   "defaultRmse": 4.0
+  },
+  {
+   "heldOut": "V4-GVC",
+   "chosen": "walls_0.3_0.95",
+   "heldOutRmse": 6.22,
+   "defaultRmse": 5.68
+  },
+  {
+   "heldOut": "V4-KR",
+   "chosen": "walls_0.3_0.95",
+   "heldOutRmse": 7.27,
+   "defaultRmse": 6.61
+  }
+ ],
+ "meanHeldOutGain": -0.17,
+ "kept": "default",
+ "values": {},
+ "expected": {
+  "tmrtRmse": 7.42,
+  "basis": "6 field datasets (427 measurements), settings 'default'"
+ }
+}

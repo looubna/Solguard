@@ -1,0 +1,204 @@
+{
+ "title": "Mou et al. (2026) protocols: paper vs. this reproduction",
+ "paper": {
+  "protocol1": {
+   "XGBoost": {
+    "accuracy": 0.6544,
+    "macroF1": 0.6996,
+    "extremeRecall": 0.9514
+   },
+   "Random Forest": {
+    "accuracy": 0.6389,
+    "macroF1": 0.6854,
+    "extremeRecall": 0.9471
+   },
+   "Logistic Regression": {
+    "accuracy": 0.712,
+    "macroF1": 0.7502,
+    "extremeRecall": 0.9524
+   },
+   "SVM (linear)": {
+    "accuracy": 0.6783,
+    "macroF1": 0.7223,
+    "extremeRecall": 0.9524
+   }
+  },
+  "protocol2": {
+   "XGBoost": {
+    "macroF1": "0.538 ± 0.117",
+    "extremeRecall": "0.546 ± 0.258"
+   },
+   "Random Forest": {
+    "macroF1": "0.539 ± 0.117",
+    "extremeRecall": "0.546 ± 0.258"
+   },
+   "Logistic Regression": {
+    "macroF1": "0.537 ± 0.117",
+    "extremeRecall": "0.546 ± 0.258"
+   }
+  }
+ },
+ "data": {
+  "A_as_released": {
+   "rows": 16467,
+   "workers": 23,
+   "tierShare": {
+    "Low": 0.291,
+    "Medium": 0.408,
+    "High": 0.142,
+    "Extreme": 0.159
+   }
+  },
+  "B_corrected": {
+   "rows": 21454,
+   "workers": 23,
+   "tierShare": {
+    "Low": 0.554,
+    "Medium": 0.226,
+    "High": 0.208,
+    "Extreme": 0.013
+   },
+   "swappedFixed": 4342
+  }
+ },
+ "protocol1": {
+  "A_as_released": {
+   "trainUntil": "2023-11-11 19:31",
+   "testFrom": "2023-11-19 18:31",
+   "nTest": 3289,
+   "testTierShare": {
+    "0": 0.133,
+    "1": 0.327,
+    "2": 0.238,
+    "3": 0.302
+   },
+   "models": {
+    "Persistence (baseline)": {
+     "accuracy": 0.6932,
+     "macroF1": 0.6609,
+     "extremeRecall": 0.9627
+    },
+    "XGBoost": {
+     "accuracy": 0.7057,
+     "macroF1": 0.6538,
+     "extremeRecall": 0.9627
+    },
+    "Random Forest": {
+     "accuracy": 0.6744,
+     "macroF1": 0.6395,
+     "extremeRecall": 0.9597
+    },
+    "Logistic Regression": {
+     "accuracy": 0.6944,
+     "macroF1": 0.655,
+     "extremeRecall": 0.9627
+    },
+    "SVM (linear)": {
+     "accuracy": 0.6081,
+     "macroF1": 0.4873,
+     "extremeRecall": 0.9627
+    }
+   }
+  },
+  "B_corrected": {
+   "trainUntil": "2023-11-17 05:37",
+   "testFrom": "2024-01-18 13:30",
+   "nTest": 4287,
+   "testTierShare": {
+    "0": 0.327,
+    "1": 0.3,
+    "2": 0.365,
+    "3": 0.007
+   },
+   "models": {
+    "Persistence (baseline)": {
+     "accuracy": 0.9331,
+     "macroF1": 0.7042,
+     "extremeRecall": 0.0
+    },
+    "XGBoost": {
+     "accuracy": 0.9398,
+     "macroF1": 0.7066,
+     "extremeRecall": 0.0
+    },
+    "Random Forest": {
+     "accuracy": 0.9335,
+     "macroF1": 0.7022,
+     "extremeRecall": 0.0
+    },
+    "Logistic Regression": {
+     "accuracy": 0.9401,
+     "macroF1": 0.7068,
+     "extremeRecall": 0.0
+    },
+    "SVM (linear)": {
+     "accuracy": 0.9359,
+     "macroF1": 0.7034,
+     "extremeRecall": 0.0
+    }
+   }
+  }
+ },
+ "protocol2": {
+  "A_as_released": {
+   "workers": 20,
+   "models": {
+    "Persistence (baseline)": {
+     "macroF1": "0.611 ± 0.115",
+     "extremeRecall": "0.884 ± 0.126",
+     "workersWithExtreme": 18
+    },
+    "XGBoost": {
+     "macroF1": "0.604 ± 0.127",
+     "extremeRecall": "0.884 ± 0.126",
+     "workersWithExtreme": 18
+    },
+    "Random Forest": {
+     "macroF1": "0.581 ± 0.111",
+     "extremeRecall": "0.882 ± 0.125",
+     "workersWithExtreme": 18
+    },
+    "Logistic Regression": {
+     "macroF1": "0.605 ± 0.134",
+     "extremeRecall": "0.884 ± 0.126",
+     "workersWithExtreme": 18
+    },
+    "SVM (linear)": {
+     "macroF1": "0.441 ± 0.082",
+     "extremeRecall": "0.884 ± 0.126",
+     "workersWithExtreme": 18
+    }
+   }
+  },
+  "B_corrected": {
+   "workers": 20,
+   "models": {
+    "Persistence (baseline)": {
+     "macroF1": "0.649 ± 0.136",
+     "extremeRecall": "0.039 ± 0.078",
+     "workersWithExtreme": 20
+    },
+    "XGBoost": {
+     "macroF1": "0.645 ± 0.135",
+     "extremeRecall": "0.000 ± 0.000",
+     "workersWithExtreme": 20
+    },
+    "Random Forest": {
+     "macroF1": "0.640 ± 0.133",
+     "extremeRecall": "0.000 ± 0.000",
+     "workersWithExtreme": 20
+    },
+    "Logistic Regression": {
+     "macroF1": "0.645 ± 0.135",
+     "extremeRecall": "0.000 ± 0.000",
+     "workersWithExtreme": 20
+    },
+    "SVM (linear)": {
+     "macroF1": "0.632 ± 0.132",
+     "extremeRecall": "0.000 ± 0.000",
+     "workersWithExtreme": 20
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,426 @@
+{
+ "test": "B2",
+ "at": "2026-11-18T08:15:19+00:00",
+ "dataset": {
+  "id": "syn-b2-dtm_offset_0p1",
+  "validation_type": "synthetic"
+ },
+ "validationType": "synthetic",
+ "label": "SYNTHETIC software validation: not a measurement of real-world accuracy",
+ "software": {
+  "twinvalSha256": "062c3843013fab05",
+  "files": [
+   "twinval/__init__.py",
+   "twinval/api.py",
+   "twinval/b1_gcp.py",
+   "twinval/b2_heights.py",
+   "twinval/b3_camera.py",
+   "twinval/b4_materials.py",
+   "twinval/common.py",
+   "twinval/messages.py",
+   "twinval/quality.py",
+   "heatsim/materials.py",
+   "workload/camreg.py"
+  ]
+ },
+ "config": {
+  "tolerance_m": 0.5,
+  "min_share_within": 0.9,
+  "min_objects": 10,
+  "top_percentile": 95.0,
+  "alignment_bias_m": 0.15,
+  "dtm_step_m": 0.3,
+  "min_valid_share": 0.5,
+  "max_shift_m": 0.5,
+  "max_edge_m": 1.0
+ },
+ "rules": [
+  {
+   "rule": "B2-N",
+   "text": "at least min_objects objects with valid DSM/DTM data, else INCONCLUSIVE",
+   "status": "PASS",
+   "why": "16 objects with valid data",
+   "numbers": {
+    "n": 16
+   }
+  },
+  {
+   "rule": "B2-A",
+   "text": "|median DSM - DTM on bare ground around the objects| <= alignment_bias_m, else FAIL",
+   "status": "PASS",
+   "why": "DSM - DTM on bare ground: median -0.100 m (within \u00b10.15 m)",
+   "numbers": {
+    "median_m": -0.1000823974609375
+   }
+  },
+  {
+   "rule": "B2-H",
+   "text": "horizontal fit: the DSM matches the surveyed footprints best within max_shift_m of where it is, else FAIL",
+   "status": "PASS",
+   "why": "best DSM fit to the footprints 0.00 m away (within 0.5 m)",
+   "numbers": {
+    "shift_m": 0.0
+   }
+  },
+  {
+   "rule": "B2-T",
+   "text": "share of objects with |height error| <= tolerance_m >= min_share_within, else FAIL",
+   "status": "FAIL",
+   "why": "14 of 16 objects within \u00b10.5 m (88 %, 90 % needed)",
+   "numbers": {
+    "share": 0.875
+   }
+  }
+ ],
+ "verdict": "FAIL",
+ "metrics": {
+  "objects": 16,
+  "usable": 16,
+  "excluded": [],
+  "errors": {
+   "n": 16,
+   "mean": -0.1719,
+   "rmse": 0.2466,
+   "median": -0.0955,
+   "maxAbs": 0.603
+  },
+  "bias_m": -0.1719,
+  "rmse_m": 0.2466,
+  "within_tolerance": 14,
+  "share_within": 0.875,
+  "by_category": {
+   "building": {
+    "n": 3,
+    "mean": -0.0553,
+    "rmse": 0.0606,
+    "median": -0.052,
+    "maxAbs": 0.087
+   },
+   "container": {
+    "n": 4,
+    "mean": -0.0675,
+    "rmse": 0.0711,
+    "median": -0.0605,
+    "maxAbs": 0.104
+   },
+   "tree": {
+    "n": 4,
+    "mean": -0.442,
+    "rmse": 0.4608,
+    "median": -0.4485,
+    "maxAbs": 0.603
+   },
+   "temporary": {
+    "n": 5,
+    "mean": -0.1094,
+    "rmse": 0.1361,
+    "median": -0.149,
+    "maxAbs": 0.218
+   }
+  },
+  "alignment": {
+   "ground_median_dsm_minus_dtm_m": -0.1,
+   "ground_pixels": 29475,
+   "best_dsm_shift_m": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "measurements": [
+  {
+   "id": "BLD1",
+   "category": "building",
+   "measured": 9.486,
+   "method": "laser distance meter (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 12.0,
+   "footprint_px": 5400,
+   "usable": true,
+   "dsm_top": 24.528,
+   "ground_ring": 15.037,
+   "twin_height": 9.459,
+   "height_from_ring": 9.491,
+   "error": -0.027,
+   "edge_m": 0.51,
+   "dtm_step": -0.045,
+   "why": []
+  },
+  {
+   "id": "BLD2",
+   "category": "building",
+   "measured": 6.207,
+   "method": "laser distance meter (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 10.0,
+   "footprint_px": 3500,
+   "usable": true,
+   "dsm_top": 22.045,
+   "ground_ring": 15.823,
+   "twin_height": 6.155,
+   "height_from_ring": 6.222,
+   "error": -0.052,
+   "edge_m": 0.51,
+   "dtm_step": 0.019,
+   "why": []
+  },
+  {
+   "id": "BLD3",
+   "category": "building",
+   "measured": 3.341,
+   "method": "tape (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 8.0,
+   "footprint_px": 2000,
+   "usable": true,
+   "dsm_top": 19.359,
+   "ground_ring": 16.107,
+   "twin_height": 3.254,
+   "height_from_ring": 3.252,
+   "error": -0.087,
+   "edge_m": 0.49,
+   "dtm_step": -0.002,
+   "why": []
+  },
+  {
+   "id": "CON1",
+   "category": "container",
+   "measured": 2.578,
+   "method": "tape (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 2.44,
+   "footprint_px": 360,
+   "usable": true,
+   "dsm_top": 17.627,
+   "ground_ring": 15.086,
+   "twin_height": 2.533,
+   "height_from_ring": 2.541,
+   "error": -0.045,
+   "edge_m": 0.5,
+   "dtm_step": 0.008,
+   "why": []
+  },
+  {
+   "id": "CON2",
+   "category": "container",
+   "measured": 2.599,
+   "method": "tape (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 2.44,
+   "footprint_px": 360,
+   "usable": true,
+   "dsm_top": 17.69,
+   "ground_ring": 15.147,
+   "twin_height": 2.534,
+   "height_from_ring": 2.543,
+   "error": -0.065,
+   "edge_m": 0.26,
+   "dtm_step": 0.012,
+   "why": []
+  },
+  {
+   "id": "CON3",
+   "category": "container",
+   "measured": 5.236,
+   "method": "laser distance meter (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 2.44,
+   "footprint_px": 720,
+   "usable": true,
+   "dsm_top": 20.301,
+   "ground_ring": 15.18,
+   "twin_height": 5.132,
+   "height_from_ring": 5.121,
+   "error": -0.104,
+   "edge_m": 0.5,
+   "dtm_step": -0.002,
+   "why": []
+  },
+  {
+   "id": "CON4",
+   "category": "container",
+   "measured": 2.901,
+   "method": "tape (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 2.44,
+   "footprint_px": 360,
+   "usable": true,
+   "dsm_top": 17.986,
+   "ground_ring": 15.148,
+   "twin_height": 2.845,
+   "height_from_ring": 2.839,
+   "error": -0.056,
+   "edge_m": 0.48,
+   "dtm_step": -0.004,
+   "why": []
+  },
+  {
+   "id": "TRE1",
+   "category": "tree",
+   "measured": 6.547,
+   "method": "laser distance meter (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 6.94,
+   "footprint_px": 952,
+   "usable": true,
+   "dsm_top": 21.473,
+   "ground_ring": 15.47,
+   "twin_height": 6.022,
+   "height_from_ring": 6.003,
+   "error": -0.525,
+   "edge_m": 0.57,
+   "dtm_step": -0.015,
+   "why": [
+    "vegetation: crown top not fully reconstructed (photogrammetry misses thin branches)"
+   ]
+  },
+  {
+   "id": "TRE2",
+   "category": "tree",
+   "measured": 4.223,
+   "method": "laser distance meter (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 4.96,
+   "footprint_px": 484,
+   "usable": true,
+   "dsm_top": 19.467,
+   "ground_ring": 15.615,
+   "twin_height": 3.851,
+   "height_from_ring": 3.852,
+   "error": -0.372,
+   "edge_m": 0.55,
+   "dtm_step": -0.003,
+   "why": []
+  },
+  {
+   "id": "TRE3",
+   "category": "tree",
+   "measured": 8.027,
+   "method": "laser distance meter (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 8.92,
+   "footprint_px": 1568,
+   "usable": true,
+   "dsm_top": 23.504,
+   "ground_ring": 16.057,
+   "twin_height": 7.424,
+   "height_from_ring": 7.447,
+   "error": -0.603,
+   "edge_m": 0.59,
+   "dtm_step": 0.017,
+   "why": [
+    "vegetation: crown top not fully reconstructed (photogrammetry misses thin branches)"
+   ]
+  },
+  {
+   "id": "TRE4",
+   "category": "tree",
+   "measured": 3.083,
+   "method": "tape (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 3.97,
+   "footprint_px": 316,
+   "usable": true,
+   "dsm_top": 18.265,
+   "ground_ring": 15.438,
+   "twin_height": 2.815,
+   "height_from_ring": 2.826,
+   "error": -0.268,
+   "edge_m": 0.54,
+   "dtm_step": 0.011,
+   "why": []
+  },
+  {
+   "id": "TMP1",
+   "category": "temporary",
+   "measured": 2.973,
+   "method": "tape (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 6.0,
+   "footprint_px": 1500,
+   "usable": true,
+   "dsm_top": 17.188,
+   "ground_ring": 14.386,
+   "twin_height": 2.823,
+   "height_from_ring": 2.802,
+   "error": -0.15,
+   "edge_m": 0.51,
+   "dtm_step": -0.019,
+   "why": []
+  },
+  {
+   "id": "TMP2",
+   "category": "temporary",
+   "measured": 2.769,
+   "method": "tape (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 3.0,
+   "footprint_px": 480,
+   "usable": true,
+   "dsm_top": 17.447,
+   "ground_ring": 14.686,
+   "twin_height": 2.754,
+   "height_from_ring": 2.762,
+   "error": -0.015,
+   "edge_m": 0.5,
+   "dtm_step": -0.007,
+   "why": []
+  },
+  {
+   "id": "TMP3",
+   "category": "temporary",
+   "measured": 8.096,
+   "method": "laser distance meter (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 3.0,
+   "footprint_px": 240,
+   "usable": true,
+   "dsm_top": 22.89,
+   "ground_ring": 14.93,
+   "twin_height": 7.947,
+   "height_from_ring": 7.96,
+   "error": -0.149,
+   "edge_m": 0.51,
+   "dtm_step": 0.01,
+   "why": []
+  },
+  {
+   "id": "TMP4",
+   "category": "temporary",
+   "measured": 4.51,
+   "method": "laser distance meter (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 8.0,
+   "footprint_px": 1600,
+   "usable": true,
+   "dsm_top": 19.712,
+   "ground_ring": 15.431,
+   "twin_height": 4.292,
+   "height_from_ring": 4.281,
+   "error": -0.218,
+   "edge_m": 0.52,
+   "dtm_step": -0.009,
+   "why": []
+  },
+  {
+   "id": "TMP5",
+   "category": "temporary",
+   "measured": 2.455,
+   "method": "tape (synthetic)",
+   "valid_share": 1.0,
+   "min_width_m": 2.5,
+   "footprint_px": 240,
+   "usable": true,
+   "dsm_top": 17.976,
+   "ground_ring": 15.549,
+   "twin_height": 2.44,
+   "height_from_ring": 2.428,
+   "error": -0.015,
+   "edge_m": 0.49,
+   "dtm_step": -0.004,
+   "why": []
+  }
+ ],
+ "warnings": [],
+ "errors": []
+}

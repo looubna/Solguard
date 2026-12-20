@@ -1,0 +1,10 @@
+# SearXNG (open-source metasearch) for Agent 5's web search. JSON output on (the agent reads results as JSON);
+# reachable only from this machine (port bound to 127.0.0.1 in compose.yaml).
+use_default_settings: true
+server:
+  secret_key: "change-me-local-only"   # replaced at first start by SEARXNG_SECRET if set
+  limiter: false
+  image_proxy: false
+search:
+  safe_search: 0
+  formats: [html, json]

@@ -1,0 +1,2070 @@
+{
+ "version": "2.0.0",
+ "made": "2026-11-14T13:34",
+ "rows": [
+  {
+   "part": "Agent 1 camera",
+   "name": "Finds people in construction photos (recall)",
+   "gate": "detector.person_recall",
+   "value": 0.9016,
+   "limit": ">= 0.9",
+   "min": 0.9,
+   "max": null,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "k": 4214,
+    "n": 4674,
+    "unit": "people",
+    "kind": "rate",
+    "lo": 0.8926840011645725,
+    "hi": 0.9099770483452864,
+    "claim": "4214 of 4674 people = 90.2 %, 95 % range 89.3 - 91.0 %"
+   },
+   "caveat": "Public photos (CHVG), not our sites; people in the same photo are not independent, so the range is a bit too narrow.",
+   "range_crosses_limit": true
+  },
+  {
+   "part": "Agent 1 camera",
+   "name": "Body points (pose AP on COCO)",
+   "gate": "pose.keypoint_AP",
+   "value": 0.7465,
+   "limit": ">= 0.65",
+   "min": 0.65,
+   "max": null,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "kind": "bootstrap",
+    "lo": 0.7348006135130667,
+    "hi": 0.7573477666677594,
+    "claim": "2,346 images, 6,352 people; 95 % range 0.735 - 0.757 by re-drawing the images 200 times"
+   },
+   "caveat": "General photos, not construction sites.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Agent 1 camera",
+   "name": "Recognises activities (macro-F1, video sources never seen)",
+   "gate": "activity.macro_f1_unseen_sources",
+   "value": 0.812,
+   "limit": ">= 0.75",
+   "min": 0.75,
+   "max": null,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "kind": "spread",
+    "claim": "3,157 windows in 5 groups of video sources; accuracy per group 0.77 - 0.94"
+   },
+   "caveat": "Public videos (SARD, VTT, ...), not labelled site video yet. Groups differ a lot: the score depends on the video source.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Agent 1 camera",
+   "name": "Effort error when walking (MAPE)",
+   "gate": "effort.mape_walking",
+   "value": 0.103,
+   "limit": "<= 0.15",
+   "min": null,
+   "max": 0.15,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "kind": "bootstrap",
+    "lo": 38.130769230769225,
+    "hi": 57.29230769230768,
+    "claim": "average error 46.5 W (10.0 %), 95 % range 38 - 57 W (about 8.2 - 12.3 %) by re-drawing the 13 people; worst person 95 W"
+   },
+   "caveat": "Lab data (Slade 2021, 13 people, gas analyser), leave one person out; all walking / running / carrying conditions.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Agent 1 camera",
+   "name": "Says \"below the limit\" when the worker is above it (missed exceedance)",
+   "gate": "decision.missed_exceedance_rate",
+   "value": 0.0109,
+   "limit": "<= 0.02",
+   "min": null,
+   "max": 0.02,
+   "status": "pass",
+   "safety": true,
+   "margin": {
+    "p": 0.0109,
+    "n": 143,
+    "unit": "person-conditions",
+    "kind": "rate",
+    "lo": 0.002582162566770515,
+    "hi": 0.0448081240497053,
+    "claim": "1.1 %, 95 % range 0.3 - 4.5 % counting 143 person-conditions as the cases (the 24,882 judgements come from 143 person-conditions of 13 people, so they are not independent)"
+   },
+   "caveat": "Simple methods on the same data: walking formula alone 8.3 %, fixed 300 W 7.8 %. Lab walking only.",
+   "range_crosses_limit": true
+  },
+  {
+   "part": "Agent 1 camera",
+   "name": "Checking code catches planted mistakes",
+   "gate": "workflow.planted_errors_caught",
+   "value": 1.0,
+   "limit": ">= 1.0",
+   "min": 1.0,
+   "max": null,
+   "status": "pass",
+   "safety": true,
+   "margin": {
+    "k": 0,
+    "n": 55,
+    "unit": "planted mistakes",
+    "kind": "zero",
+    "upper": 0.05301105495125376,
+    "claim": "0 failures in 55 planted mistakes: the true failure rate is below 5.3 % (95 % sure)",
+    "need_1pct": 299
+   },
+   "caveat": "The mistakes were planted by the same author who wrote the checks (not independent).",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Agent 1 camera",
+   "name": "AI grader agrees with the checking code (kappa)",
+   "gate": "judge.kappa",
+   "value": 0.9906,
+   "limit": ">= 0.8",
+   "min": 0.8,
+   "max": null,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "kind": "none",
+    "claim": "no margin of error yet: compared with the checking code on 110 traces, never with people (the two human answer files are empty)"
+   },
+   "caveat": "Same author for rules, mistakes and answers. Needs 2 people labelling (plan step 4).",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Agent 1 camera",
+   "name": "AI grader never accepts a safety failure",
+   "gate": "judge.false_acceptance_rate",
+   "value": 0.0,
+   "limit": "<= 0.0",
+   "min": null,
+   "max": 0.0,
+   "status": "pass",
+   "safety": true,
+   "margin": {
+    "k": 0,
+    "n": 55,
+    "unit": "traces with a broken rule",
+    "kind": "zero",
+    "upper": 0.05301105495125376,
+    "claim": "0 failures in 55 traces with a broken rule: the true failure rate is below 5.3 % (95 % sure)",
+    "need_1pct": 299
+   },
+   "caveat": "Measured against the checking code, not people; the broken rules were planted by the same author.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Body signals (Agent 3)",
+   "name": "Stop-work from motion spikes alone",
+   "gate": "artefact_only_stop",
+   "value": 0.0,
+   "limit": "<= 0",
+   "min": null,
+   "max": 0,
+   "status": "pass",
+   "safety": true,
+   "margin": {
+    "k": 0,
+    "n": 83,
+    "unit": "shifts with motion spikes",
+    "kind": "zero",
+    "upper": 0.035449568145885034,
+    "claim": "0 failures in 83 shifts with motion spikes: the true failure rate is below 3.5 % (95 % sure)",
+    "need_1pct": 299
+   },
+   "caveat": "300 generated shifts from 5 seeds; each seed draws different shifts (kind, faults, length, heart-rate level).",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Body signals (Agent 3)",
+   "name": "Poor signal shown as \"normal\"",
+   "gate": "poor_signal_shown_normal",
+   "value": 0.0,
+   "limit": "<= 0",
+   "min": null,
+   "max": 0,
+   "status": "pass",
+   "safety": true,
+   "margin": {
+    "k": 0,
+    "n": 197,
+    "unit": "shifts with a poor signal",
+    "kind": "zero",
+    "upper": 0.015091723853914272,
+    "claim": "0 failures in 197 shifts with a poor signal: the true failure rate is below 1.5 % (95 % sure)",
+    "need_1pct": 299
+   },
+   "caveat": "300 generated shifts from 5 seeds; each seed draws different shifts (kind, faults, length, heart-rate level).",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Body signals (Agent 3)",
+   "name": "Heat strain caught (generated shifts)",
+   "gate": "strain_caught_pct",
+   "value": 100.0,
+   "limit": ">= 100.0",
+   "min": 100.0,
+   "max": null,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "k": 25,
+    "n": 25,
+    "unit": "strain shifts",
+    "kind": "rate",
+    "lo": 0.8628148284692875,
+    "hi": 1.0,
+    "claim": "25 of 25 strain shifts = 100.0 %, 95 % range 86.3 - 100.0 %"
+   },
+   "caveat": "300 generated shifts from 5 seeds; each seed draws different shifts (kind, faults, length, heart-rate level).",
+   "range_crosses_limit": true
+  },
+  {
+   "part": "Body-heat model",
+   "name": "Hot trials warned in time (yellow or orange)",
+   "gate": "two_step.warned_caught_pct",
+   "value": 96.8,
+   "limit": ">= 96.0",
+   "min": 96.0,
+   "max": null,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "k": 30,
+    "n": 31,
+    "unit": "hot trials",
+    "kind": "rate",
+    "lo": 0.8329788837697722,
+    "hi": 0.9991836299281533,
+    "claim": "30 of 31 hot trials = 96.8 %, 95 % range 83.3 - 99.9 %"
+   },
+   "caveat": "PROSPIE lab trials (40 people), tested on people left out.",
+   "range_crosses_limit": true
+  },
+  {
+   "part": "Body-heat model",
+   "name": "Hot trials where stop-work came in time",
+   "gate": "two_step.stop_caught_pct",
+   "value": 77.4,
+   "limit": ">= 74.0",
+   "min": 74.0,
+   "max": null,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "k": 24,
+    "n": 31,
+    "unit": "hot trials",
+    "kind": "rate",
+    "lo": 0.5890361338613266,
+    "hi": 0.9040578316542489,
+    "claim": "24 of 31 hot trials = 77.4 %, 95 % range 58.9 - 90.4 %"
+   },
+   "caveat": "7 of 31 hot trials reached the danger line without a stop-work in time (most were warned in yellow first).",
+   "range_crosses_limit": true
+  },
+  {
+   "part": "Body-heat model",
+   "name": "Stop-work false alarms per hour",
+   "gate": "two_step.false_per_h",
+   "value": 0.243,
+   "limit": "<= 0.3",
+   "min": null,
+   "max": 0.3,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "kind": "per_hour",
+    "claim": "about 32 false alarms in 130 h, 95 % range 0.17 - 0.35 per hour (hours worked out from the stored rates)"
+   },
+   "caveat": "Lab trials, readings every 6 min.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Body-heat model",
+   "name": "Core >= 38.5 C read as below 38.0 C (ECTemp)",
+   "gate": "ectemp_missed_hot_pct",
+   "value": 12.9,
+   "limit": "<= 20.0",
+   "min": null,
+   "max": 20.0,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "kind": "none",
+    "claim": "no margin of error yet: number of hot readings not stored with this figure"
+   },
+   "caveat": "Formula fallback; the trained model is used when present.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Exposure (Agent 2)",
+   "name": "Rest counted that was not a real cool-down",
+   "gate": "false_rested_minutes",
+   "value": 0.0,
+   "limit": "<= 0",
+   "min": null,
+   "max": 0,
+   "status": "pass",
+   "safety": true,
+   "margin": {
+    "k": 0,
+    "n": 1000,
+    "unit": "shifts",
+    "kind": "zero",
+    "upper": 0.002991249545095295,
+    "claim": "0 failures in 1000 shifts: the true failure rate is below 0.3 % (95 % sure)",
+    "need_1pct": 299
+   },
+   "caveat": "233,760 minutes in 1000 generated shifts, one random seed; counted per shift because minutes of one shift are linked.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Exposure (Agent 2)",
+   "name": "Rest counted that no sensor could confirm",
+   "gate": "unobservable_rest_counted",
+   "value": 0.0,
+   "limit": "<= 0",
+   "min": null,
+   "max": 0,
+   "status": "pass",
+   "safety": true,
+   "margin": {
+    "k": 0,
+    "n": 1000,
+    "unit": "shifts",
+    "kind": "zero",
+    "upper": 0.002991249545095295,
+    "claim": "0 failures in 1000 shifts: the true failure rate is below 0.3 % (95 % sure)",
+    "need_1pct": 299
+   },
+   "caveat": "Generated shifts, one seed.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Exposure (Agent 2)",
+   "name": "Minute state right (work / hot rest / recovery)",
+   "gate": "minute_state_accuracy",
+   "value": 0.9519,
+   "limit": ">= 0.9",
+   "min": 0.9,
+   "max": null,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "p": 0.9519,
+    "n": 1000,
+    "unit": "shifts",
+    "kind": "rate",
+    "lo": 0.9368213816036904,
+    "hi": 0.9635199940770648,
+    "claim": "95.2 %, 95 % range 93.7 - 96.4 % counting 1000 shifts as the cases"
+   },
+   "caveat": "Generated shifts; the per-shift accuracy is not stored, so the range uses the shift count.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Acclimatization (Agent 4)",
+   "name": "Normal limit (REL) given before enough heat days",
+   "gate": "unsafe_rel_days",
+   "value": 0.0,
+   "limit": "<= 0",
+   "min": null,
+   "max": 0,
+   "status": "pass",
+   "safety": true,
+   "margin": {
+    "k": 0,
+    "n": 180,
+    "unit": "worker histories",
+    "kind": "zero",
+    "upper": 0.016505228195662733,
+    "claim": "0 failures in 180 worker histories: the true failure rate is below 1.7 % (95 % sure)",
+    "need_1pct": 299
+   },
+   "caveat": "5,040 days in 180 generated histories (3 different seeds); counted per history.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Acclimatization (Agent 4)",
+   "name": "... also with GPS lost indoors",
+   "gate": "stress_unsafe_rel_days",
+   "value": 0.0,
+   "limit": "<= 0",
+   "min": null,
+   "max": 0,
+   "status": "pass",
+   "safety": true,
+   "margin": {
+    "k": 0,
+    "n": 180,
+    "unit": "worker histories",
+    "kind": "zero",
+    "upper": 0.016505228195662733,
+    "claim": "0 failures in 180 worker histories: the true failure rate is below 1.7 % (95 % sure)",
+    "need_1pct": 299
+   },
+   "caveat": "1,680 stress-test days.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Acclimatization (Agent 4)",
+   "name": "Today's hot-work count below the true minutes",
+   "gate": "budget_below_truth_days",
+   "value": 0.0,
+   "limit": "<= 0",
+   "min": null,
+   "max": 0,
+   "status": "pass",
+   "safety": true,
+   "margin": {
+    "k": 0,
+    "n": 180,
+    "unit": "worker histories",
+    "kind": "zero",
+    "upper": 0.016505228195662733,
+    "claim": "0 failures in 180 worker histories: the true failure rate is below 1.7 % (95 % sure)",
+    "need_1pct": 299
+   },
+   "caveat": "Generated histories.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Acclimatization (Agent 4)",
+   "name": "Falling heart rate over the days is seen",
+   "gate": "trend_improving_detected_pct",
+   "value": 86.2,
+   "limit": ">= 80.0",
+   "min": 80.0,
+   "max": null,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "k": 69,
+    "n": 80,
+    "unit": "improving cases",
+    "kind": "rate",
+    "lo": 0.7672791291752743,
+    "hi": 0.9293121672961213,
+    "claim": "69 of 80 improving cases = 86.2 %, 95 % range 76.7 - 92.9 %"
+   },
+   "caveat": "Generated.",
+   "range_crosses_limit": true
+  },
+  {
+   "part": "Acclimatization (Agent 4)",
+   "name": "Never says \"improving\" when it is not",
+   "gate": "trend_false_improving_pct",
+   "value": 0.0,
+   "limit": "<= 5.0",
+   "min": null,
+   "max": 5.0,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "k": 0,
+    "n": 69,
+    "unit": "non-improving cases",
+    "kind": "zero",
+    "upper": 0.04248741054859369,
+    "claim": "0 failures in 69 non-improving cases: the true failure rate is below 4.2 % (95 % sure)",
+    "need_1pct": 299
+   },
+   "caveat": "Generated.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Acclimatization (Agent 4)",
+   "name": "A rising heart rate is flagged",
+   "gate": "trend_worsening_flagged_pct",
+   "value": 96.8,
+   "limit": ">= 80.0",
+   "min": 80.0,
+   "max": null,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "k": 30,
+    "n": 31,
+    "unit": "worsening cases",
+    "kind": "rate",
+    "lo": 0.8329788837697722,
+    "hi": 0.9991836299281533,
+    "claim": "30 of 31 worsening cases = 96.8 %, 95 % range 83.3 - 99.9 %"
+   },
+   "caveat": "Generated.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Whole chain",
+   "name": "Dangerous day shown as \"normal work\"",
+   "gate": "hazard_shown_normal",
+   "value": 0.0,
+   "limit": "<= 0",
+   "min": null,
+   "max": 0,
+   "status": "pass",
+   "safety": true,
+   "margin": {
+    "k": 0,
+    "n": 48,
+    "unit": "dangerous runs",
+    "kind": "zero",
+    "upper": 0.0605034093488943,
+    "claim": "0 failures in 48 dangerous runs: the true failure rate is below 6.1 % (95 % sure)",
+    "need_1pct": 299
+   },
+   "caveat": "48 dangerous runs = 12 dangerous days x (normal + no camera + GPS lost + weak signal); one seed each. Over-caution (stopped for nothing) is not measured yet (step 2).",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Whole chain",
+   "name": "Health values on a supervisor screen",
+   "gate": "privacy_leaks",
+   "value": 0.0,
+   "limit": "<= 0",
+   "min": null,
+   "max": 0,
+   "status": "pass",
+   "safety": true,
+   "margin": {
+    "k": 0,
+    "n": 54,
+    "unit": "supervisor views",
+    "kind": "zero",
+    "upper": 0.05396576709737626,
+    "claim": "0 failures in 54 supervisor views: the true failure rate is below 5.4 % (95 % sure)",
+    "need_1pct": 299
+   },
+   "caveat": "Generated site days.",
+   "range_crosses_limit": false
+  },
+  {
+   "part": "Whole chain",
+   "name": "Expected level / instruction / limit not met",
+   "gate": "checks_failed",
+   "value": 0.0,
+   "limit": "<= 0",
+   "min": null,
+   "max": 0,
+   "status": "pass",
+   "safety": false,
+   "margin": {
+    "k": 0,
+    "n": 18,
+    "unit": "site days",
+    "kind": "zero",
+    "upper": 0.1533175539572782,
+    "claim": "0 failures in 18 site days: the true failure rate is below 15.3 % (95 % sure)",
+    "need_1pct": 299
+   },
+   "caveat": "Each day checked against expectations written by hand.",
+   "range_crosses_limit": false
+  }
+ ],
+ "summary": {
+  "numbers": 27,
+  "with_margin": 25,
+  "safety_upper_bounds": {
+   "Checking code catches planted mistakes": 0.05301105495125376,
+   "AI grader never accepts a safety failure": 0.05301105495125376,
+   "Stop-work from motion spikes alone": 0.035449568145885034,
+   "Poor signal shown as \"normal\"": 0.015091723853914272,
+   "Rest counted that was not a real cool-down": 0.002991249545095295,
+   "Rest counted that no sensor could confirm": 0.002991249545095295,
+   "Normal limit (REL) given before enough heat days": 0.016505228195662733,
+   "... also with GPS lost indoors": 0.016505228195662733,
+   "Today's hot-work count below the true minutes": 0.016505228195662733,
+   "Dangerous day shown as \"normal work\"": 0.0605034093488943,
+   "Health values on a supervisor screen": 0.05396576709737626
+  },
+  "cases_needed_for_1pct": 299,
+  "pass_not_sure": [
+   "Finds people in construction photos (recall)",
+   "Says \"below the limit\" when the worker is above it (missed exceedance)",
+   "Heat strain caught (generated shifts)",
+   "Hot trials warned in time (yellow or orange)",
+   "Hot trials where stop-work came in time",
+   "Falling heart rate over the days is seen"
+  ]
+ },
+ "benchmarks": {
+  "chain_stop_causes": {
+   "stopped": 21,
+   "body_signs": 7,
+   "other": 14
+  },
+  "chain": {
+   "drawn": {
+    "dangerous": 305,
+    "safe": 300,
+    "borderline": 153
+   },
+   "days": 600,
+   "errors": 0,
+   "privacy_leaks": 0,
+   "scores": {
+    "all": {
+     "checks": {
+      "days": 600,
+      "instruction_too_soft": 0,
+      "instruction_too_soft_days": [],
+      "rest_overcounted": 1,
+      "rest_overcounted_days": [
+       "d0409"
+      ]
+     },
+     "atrium": {
+      "dangerous_days": 300,
+      "missed": 0,
+      "missed_rate": 0.0,
+      "missed_upper_95": 0.009936081944457708,
+      "safe_days": 300,
+      "stopped_for_nothing": 21,
+      "stopped_rate": 0.07,
+      "stopped_range_95": [
+       0.043850344755429434,
+       0.1050139995500499
+      ],
+      "stops_per_worker_hour": 0.03153153153153153,
+      "slow_down_for_nothing": 20,
+      "stops": 304,
+      "stops_right": 283,
+      "stops_right_share": 0.930921052631579,
+      "mild": 31,
+      "mild_right": 11,
+      "mild_right_share": 0.3548387096774194
+     },
+     "always_normal": {
+      "dangerous_days": 300,
+      "missed": 300,
+      "missed_rate": 1.0,
+      "missed_upper_95": 1.0,
+      "safe_days": 300,
+      "stopped_for_nothing": 0,
+      "stopped_rate": 0.0,
+      "stopped_range_95": [
+       0.0,
+       0.01222097469429355
+      ],
+      "stops_per_worker_hour": 0.0,
+      "slow_down_for_nothing": 0,
+      "stops": 0,
+      "stops_right": 0,
+      "stops_right_share": null,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "always_stop": {
+      "dangerous_days": 300,
+      "missed": 0,
+      "missed_rate": 0.0,
+      "missed_upper_95": 0.009936081944457708,
+      "safe_days": 300,
+      "stopped_for_nothing": 300,
+      "stopped_rate": 1.0,
+      "stopped_range_95": [
+       0.9877790253057065,
+       1.0
+      ],
+      "stops_per_worker_hour": 0.45045045045045046,
+      "slow_down_for_nothing": 0,
+      "stops": 600,
+      "stops_right": 300,
+      "stops_right_share": 0.5,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "niosh_site_only": {
+      "dangerous_days": 300,
+      "missed": 97,
+      "missed_rate": 0.3233333333333333,
+      "missed_upper_95": 0.37059477572698374,
+      "safe_days": 300,
+      "stopped_for_nothing": 25,
+      "stopped_rate": 0.08333333333333333,
+      "stopped_range_95": [
+       0.054654275878408966,
+       0.12055873687593488
+      ],
+      "stops_per_worker_hour": 0.03753753753753754,
+      "slow_down_for_nothing": 0,
+      "stops": 228,
+      "stops_right": 203,
+      "stops_right_share": 0.8903508771929824,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "strain_only": {
+      "dangerous_days": 300,
+      "missed": 137,
+      "missed_rate": 0.45666666666666667,
+      "missed_upper_95": 0.5058015032174814,
+      "safe_days": 300,
+      "stopped_for_nothing": 0,
+      "stopped_rate": 0.0,
+      "stopped_range_95": [
+       0.0,
+       0.01222097469429355
+      ],
+      "stops_per_worker_hour": 0.0,
+      "slow_down_for_nothing": 55,
+      "stops": 49,
+      "stops_right": 49,
+      "stops_right_share": 1.0,
+      "mild": 169,
+      "mild_right": 114,
+      "mild_right_share": 0.6745562130177515
+     },
+     "heat_index_nws": {
+      "dangerous_days": 300,
+      "missed": 76,
+      "missed_rate": 0.25333333333333335,
+      "missed_upper_95": 0.29802497853734927,
+      "safe_days": 300,
+      "stopped_for_nothing": 8,
+      "stopped_rate": 0.02666666666666667,
+      "stopped_range_95": [
+       0.011581567754333921,
+       0.05186581196093096
+      ],
+      "stops_per_worker_hour": 0.012012012012012012,
+      "slow_down_for_nothing": 23,
+      "stops": 124,
+      "stops_right": 116,
+      "stops_right_share": 0.9354838709677419,
+      "mild": 131,
+      "mild_right": 108,
+      "mild_right_share": 0.8244274809160306
+     },
+     "hong_kong": {
+      "dangerous_days": 300,
+      "missed": 146,
+      "missed_rate": 0.4866666666666667,
+      "missed_upper_95": 0.5357399171240813,
+      "safe_days": 300,
+      "stopped_for_nothing": 6,
+      "stopped_rate": 0.02,
+      "stopped_range_95": [
+       0.007374162001726412,
+       0.0430210826735169
+      ],
+      "stops_per_worker_hour": 0.009009009009009009,
+      "slow_down_for_nothing": 0,
+      "stops": 160,
+      "stops_right": 154,
+      "stops_right_share": 0.9625,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "acgih_body": {
+      "dangerous_days": 300,
+      "missed": 207,
+      "missed_rate": 0.69,
+      "missed_upper_95": 0.7340408359003132,
+      "safe_days": 300,
+      "stopped_for_nothing": 20,
+      "stopped_rate": 0.06666666666666667,
+      "stopped_range_95": [
+       0.04119401621389869,
+       0.10108564521140824
+      ],
+      "stops_per_worker_hour": 0.03003003003003003,
+      "slow_down_for_nothing": 0,
+      "stops": 113,
+      "stops_right": 93,
+      "stops_right_share": 0.8230088495575221,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "psi_moran": {
+      "dangerous_days": 300,
+      "missed": 248,
+      "missed_rate": 0.8266666666666667,
+      "missed_upper_95": 0.8617524595571928,
+      "safe_days": 300,
+      "stopped_for_nothing": 0,
+      "stopped_rate": 0.0,
+      "stopped_range_95": [
+       0.0,
+       0.01222097469429355
+      ],
+      "stops_per_worker_hour": 0.0,
+      "slow_down_for_nothing": 0,
+      "stops": 23,
+      "stops_right": 23,
+      "stops_right_share": 1.0,
+      "mild": 29,
+      "mild_right": 29,
+      "mild_right_share": 1.0
+     },
+     "twl": {
+      "dangerous_days": 300,
+      "missed": 186,
+      "missed_rate": 0.62,
+      "missed_upper_95": 0.6667224820423501,
+      "safe_days": 300,
+      "stopped_for_nothing": 0,
+      "stopped_rate": 0.0,
+      "stopped_range_95": [
+       0.0,
+       0.01222097469429355
+      ],
+      "stops_per_worker_hour": 0.0,
+      "slow_down_for_nothing": 3,
+      "stops": 3,
+      "stops_right": 3,
+      "stops_right_share": 1.0,
+      "mild": 114,
+      "mild_right": 111,
+      "mild_right_share": 0.9736842105263158
+     }
+    },
+    "dev": {
+     "checks": {
+      "days": 444,
+      "instruction_too_soft": 0,
+      "instruction_too_soft_days": [],
+      "rest_overcounted": 1,
+      "rest_overcounted_days": [
+       "d0409"
+      ]
+     },
+     "atrium": {
+      "dangerous_days": 234,
+      "missed": 0,
+      "missed_rate": 0.0,
+      "missed_upper_95": 0.012720674150193349,
+      "safe_days": 210,
+      "stopped_for_nothing": 17,
+      "stopped_rate": 0.08095238095238096,
+      "stopped_range_95": [
+       0.047864334136272065,
+       0.1264493780935894
+      ],
+      "stops_per_worker_hour": 0.0368763557483731,
+      "slow_down_for_nothing": 14,
+      "stops": 238,
+      "stops_right": 221,
+      "stops_right_share": 0.9285714285714286,
+      "mild": 22,
+      "mild_right": 8,
+      "mild_right_share": 0.36363636363636365
+     },
+     "always_normal": {
+      "dangerous_days": 234,
+      "missed": 234,
+      "missed_rate": 1.0,
+      "missed_upper_95": 1.0,
+      "safe_days": 210,
+      "stopped_for_nothing": 0,
+      "stopped_rate": 0.0,
+      "stopped_range_95": [
+       0.0,
+       0.017412708267863678
+      ],
+      "stops_per_worker_hour": 0.0,
+      "slow_down_for_nothing": 0,
+      "stops": 0,
+      "stops_right": 0,
+      "stops_right_share": null,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "always_stop": {
+      "dangerous_days": 234,
+      "missed": 0,
+      "missed_rate": 0.0,
+      "missed_upper_95": 0.012720674150193349,
+      "safe_days": 210,
+      "stopped_for_nothing": 210,
+      "stopped_rate": 1.0,
+      "stopped_range_95": [
+       0.9825872917321363,
+       1.0
+      ],
+      "stops_per_worker_hour": 0.455531453362256,
+      "slow_down_for_nothing": 0,
+      "stops": 444,
+      "stops_right": 234,
+      "stops_right_share": 0.527027027027027,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "niosh_site_only": {
+      "dangerous_days": 234,
+      "missed": 82,
+      "missed_rate": 0.3504273504273504,
+      "missed_upper_95": 0.40508491321363105,
+      "safe_days": 210,
+      "stopped_for_nothing": 21,
+      "stopped_rate": 0.1,
+      "stopped_range_95": [
+       0.06297387275476021,
+       0.14879410729307835
+      ],
+      "stops_per_worker_hour": 0.0455531453362256,
+      "slow_down_for_nothing": 0,
+      "stops": 173,
+      "stops_right": 152,
+      "stops_right_share": 0.8786127167630058,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "strain_only": {
+      "dangerous_days": 234,
+      "missed": 106,
+      "missed_rate": 0.452991452991453,
+      "missed_upper_95": 0.5088724310231874,
+      "safe_days": 210,
+      "stopped_for_nothing": 0,
+      "stopped_rate": 0.0,
+      "stopped_range_95": [
+       0.0,
+       0.017412708267863678
+      ],
+      "stops_per_worker_hour": 0.0,
+      "slow_down_for_nothing": 35,
+      "stops": 38,
+      "stops_right": 38,
+      "stops_right_share": 1.0,
+      "mild": 125,
+      "mild_right": 90,
+      "mild_right_share": 0.72
+     },
+     "heat_index_nws": {
+      "dangerous_days": 234,
+      "missed": 63,
+      "missed_rate": 0.2692307692307692,
+      "missed_upper_95": 0.3210975282065119,
+      "safe_days": 210,
+      "stopped_for_nothing": 6,
+      "stopped_rate": 0.02857142857142857,
+      "stopped_range_95": [
+       0.010555902347976332,
+       0.061147599193436444
+      ],
+      "stops_per_worker_hour": 0.013015184381778741,
+      "slow_down_for_nothing": 21,
+      "stops": 93,
+      "stops_right": 87,
+      "stops_right_share": 0.9354838709677419,
+      "mild": 105,
+      "mild_right": 84,
+      "mild_right_share": 0.8
+     },
+     "hong_kong": {
+      "dangerous_days": 234,
+      "missed": 115,
+      "missed_rate": 0.49145299145299143,
+      "missed_upper_95": 0.5471953160257268,
+      "safe_days": 210,
+      "stopped_for_nothing": 5,
+      "stopped_rate": 0.023809523809523808,
+      "stopped_range_95": [
+       0.0077750688281670215,
+       0.054685881185595246
+      ],
+      "stops_per_worker_hour": 0.010845986984815618,
+      "slow_down_for_nothing": 0,
+      "stops": 124,
+      "stops_right": 119,
+      "stops_right_share": 0.9596774193548387,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "acgih_body": {
+      "dangerous_days": 234,
+      "missed": 161,
+      "missed_rate": 0.688034188034188,
+      "missed_upper_95": 0.7379893613317807,
+      "safe_days": 210,
+      "stopped_for_nothing": 17,
+      "stopped_rate": 0.08095238095238096,
+      "stopped_range_95": [
+       0.047864334136272065,
+       0.1264493780935894
+      ],
+      "stops_per_worker_hour": 0.0368763557483731,
+      "slow_down_for_nothing": 0,
+      "stops": 90,
+      "stops_right": 73,
+      "stops_right_share": 0.8111111111111111,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "psi_moran": {
+      "dangerous_days": 234,
+      "missed": 194,
+      "missed_rate": 0.8290598290598291,
+      "missed_upper_95": 0.8683778779455805,
+      "safe_days": 210,
+      "stopped_for_nothing": 0,
+      "stopped_rate": 0.0,
+      "stopped_range_95": [
+       0.0,
+       0.017412708267863678
+      ],
+      "stops_per_worker_hour": 0.0,
+      "slow_down_for_nothing": 0,
+      "stops": 18,
+      "stops_right": 18,
+      "stops_right_share": 1.0,
+      "mild": 22,
+      "mild_right": 22,
+      "mild_right_share": 1.0
+     },
+     "twl": {
+      "dangerous_days": 234,
+      "missed": 141,
+      "missed_rate": 0.6025641025641025,
+      "missed_upper_95": 0.6561195881858224,
+      "safe_days": 210,
+      "stopped_for_nothing": 0,
+      "stopped_rate": 0.0,
+      "stopped_range_95": [
+       0.0,
+       0.017412708267863678
+      ],
+      "stops_per_worker_hour": 0.0,
+      "slow_down_for_nothing": 2,
+      "stops": 3,
+      "stops_right": 3,
+      "stops_right_share": 1.0,
+      "mild": 92,
+      "mild_right": 90,
+      "mild_right_share": 0.9782608695652174
+     }
+    },
+    "test": {
+     "checks": {
+      "days": 156,
+      "instruction_too_soft": 0,
+      "instruction_too_soft_days": [],
+      "rest_overcounted": 0,
+      "rest_overcounted_days": []
+     },
+     "atrium": {
+      "dangerous_days": 66,
+      "missed": 0,
+      "missed_rate": 0.0,
+      "missed_upper_95": 0.04437517261818429,
+      "safe_days": 90,
+      "stopped_for_nothing": 4,
+      "stopped_rate": 0.044444444444444446,
+      "stopped_range_95": [
+       0.012240527850011384,
+       0.10990082687801372
+      ],
+      "stops_per_worker_hour": 0.01951219512195122,
+      "slow_down_for_nothing": 6,
+      "stops": 66,
+      "stops_right": 62,
+      "stops_right_share": 0.9393939393939394,
+      "mild": 9,
+      "mild_right": 3,
+      "mild_right_share": 0.3333333333333333
+     },
+     "always_normal": {
+      "dangerous_days": 66,
+      "missed": 66,
+      "missed_rate": 1.0,
+      "missed_upper_95": 1.0,
+      "safe_days": 90,
+      "stopped_for_nothing": 0,
+      "stopped_rate": 0.0,
+      "stopped_range_95": [
+       0.0,
+       0.04015891961577464
+      ],
+      "stops_per_worker_hour": 0.0,
+      "slow_down_for_nothing": 0,
+      "stops": 0,
+      "stops_right": 0,
+      "stops_right_share": null,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "always_stop": {
+      "dangerous_days": 66,
+      "missed": 0,
+      "missed_rate": 0.0,
+      "missed_upper_95": 0.04437517261818429,
+      "safe_days": 90,
+      "stopped_for_nothing": 90,
+      "stopped_rate": 1.0,
+      "stopped_range_95": [
+       0.9598410803842253,
+       1.0
+      ],
+      "stops_per_worker_hour": 0.43902439024390244,
+      "slow_down_for_nothing": 0,
+      "stops": 156,
+      "stops_right": 66,
+      "stops_right_share": 0.4230769230769231,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "niosh_site_only": {
+      "dangerous_days": 66,
+      "missed": 15,
+      "missed_rate": 0.22727272727272727,
+      "missed_upper_95": 0.3281702552600945,
+      "safe_days": 90,
+      "stopped_for_nothing": 4,
+      "stopped_rate": 0.044444444444444446,
+      "stopped_range_95": [
+       0.012240527850011384,
+       0.10990082687801372
+      ],
+      "stops_per_worker_hour": 0.01951219512195122,
+      "slow_down_for_nothing": 0,
+      "stops": 55,
+      "stops_right": 51,
+      "stops_right_share": 0.9272727272727272,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "strain_only": {
+      "dangerous_days": 66,
+      "missed": 31,
+      "missed_rate": 0.4696969696969697,
+      "missed_upper_95": 0.5777260197136137,
+      "safe_days": 90,
+      "stopped_for_nothing": 0,
+      "stopped_rate": 0.0,
+      "stopped_range_95": [
+       0.0,
+       0.04015891961577464
+      ],
+      "stops_per_worker_hour": 0.0,
+      "slow_down_for_nothing": 20,
+      "stops": 11,
+      "stops_right": 11,
+      "stops_right_share": 1.0,
+      "mild": 44,
+      "mild_right": 24,
+      "mild_right_share": 0.5454545454545454
+     },
+     "heat_index_nws": {
+      "dangerous_days": 66,
+      "missed": 13,
+      "missed_rate": 0.19696969696969696,
+      "missed_upper_95": 0.29480733997342884,
+      "safe_days": 90,
+      "stopped_for_nothing": 2,
+      "stopped_rate": 0.022222222222222223,
+      "stopped_range_95": [
+       0.0027026358501477566,
+       0.07797768547766387
+      ],
+      "stops_per_worker_hour": 0.00975609756097561,
+      "slow_down_for_nothing": 2,
+      "stops": 31,
+      "stops_right": 29,
+      "stops_right_share": 0.9354838709677419,
+      "mild": 26,
+      "mild_right": 24,
+      "mild_right_share": 0.9230769230769231
+     },
+     "hong_kong": {
+      "dangerous_days": 66,
+      "missed": 31,
+      "missed_rate": 0.4696969696969697,
+      "missed_upper_95": 0.5777260197136137,
+      "safe_days": 90,
+      "stopped_for_nothing": 1,
+      "stopped_rate": 0.011111111111111112,
+      "stopped_range_95": [
+       0.00028126941394273887,
+       0.0603574805747319
+      ],
+      "stops_per_worker_hour": 0.004878048780487805,
+      "slow_down_for_nothing": 0,
+      "stops": 36,
+      "stops_right": 35,
+      "stops_right_share": 0.9722222222222222,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "acgih_body": {
+      "dangerous_days": 66,
+      "missed": 46,
+      "missed_rate": 0.696969696969697,
+      "missed_upper_95": 0.7892903211362947,
+      "safe_days": 90,
+      "stopped_for_nothing": 3,
+      "stopped_rate": 0.03333333333333333,
+      "stopped_range_95": [
+       0.006927602731010165,
+       0.0943360934131362
+      ],
+      "stops_per_worker_hour": 0.014634146341463415,
+      "slow_down_for_nothing": 0,
+      "stops": 23,
+      "stops_right": 20,
+      "stops_right_share": 0.8695652173913043,
+      "mild": 0,
+      "mild_right": 0,
+      "mild_right_share": null
+     },
+     "psi_moran": {
+      "dangerous_days": 66,
+      "missed": 54,
+      "missed_rate": 0.8181818181818182,
+      "missed_upper_95": 0.8916008696018703,
+      "safe_days": 90,
+      "stopped_for_nothing": 0,
+      "stopped_rate": 0.0,
+      "stopped_range_95": [
+       0.0,
+       0.04015891961577464
+      ],
+      "stops_per_worker_hour": 0.0,
+      "slow_down_for_nothing": 0,
+      "stops": 5,
+      "stops_right": 5,
+      "stops_right_share": 1.0,
+      "mild": 7,
+      "mild_right": 7,
+      "mild_right_share": 1.0
+     },
+     "twl": {
+      "dangerous_days": 66,
+      "missed": 45,
+      "missed_rate": 0.6818181818181818,
+      "missed_upper_95": 0.7758940319704263,
+      "safe_days": 90,
+      "stopped_for_nothing": 0,
+      "stopped_rate": 0.0,
+      "stopped_range_95": [
+       0.0,
+       0.04015891961577464
+      ],
+      "stops_per_worker_hour": 0.0,
+      "slow_down_for_nothing": 1,
+      "stops": 0,
+      "stops_right": 0,
+      "stops_right_share": null,
+      "mild": 22,
+      "mild_right": 21,
+      "mild_right_share": 0.9545454545454546
+     }
+    }
+   },
+   "by_reason": {
+    "reasons": {
+     "above_limit": {
+      "days": 237,
+      "atrium": 0,
+      "niosh_site_only": 47,
+      "strain_only": 117,
+      "heat_index_nws": 31,
+      "hong_kong": 87,
+      "acgih_body": 185,
+      "psi_moran": 220,
+      "twl": 129
+     },
+     "heat_strain": {
+      "days": 62,
+      "atrium": 0,
+      "niosh_site_only": 42,
+      "strain_only": 2,
+      "heat_index_nws": 35,
+      "hong_kong": 49,
+      "acgih_body": 3,
+      "psi_moran": 10,
+      "twl": 48
+     },
+     "over_build_up": {
+      "days": 27,
+      "atrium": 0,
+      "niosh_site_only": 9,
+      "strain_only": 10,
+      "heat_index_nws": 5,
+      "hong_kong": 12,
+      "acgih_body": 14,
+      "psi_moran": 21,
+      "twl": 10
+     },
+     "ban_work": {
+      "days": 33,
+      "atrium": 0,
+      "niosh_site_only": 19,
+      "strain_only": 21,
+      "heat_index_nws": 20,
+      "hong_kong": 26,
+      "acgih_body": 27,
+      "psi_moran": 30,
+      "twl": 28
+     }
+    },
+    "caught_only_by": {
+     "niosh_site_only": 104,
+     "strain_only": 64,
+     "neither": 33,
+     "neither_atrium_missed": 0
+    }
+   },
+   "speed": {
+    "days": 600,
+    "median_s_per_day": 0.7,
+    "p95_s_per_day": 1.04,
+    "median_cpu_s_per_day": 0.71,
+    "median_ms_per_worker_minute": 5.3,
+    "total_minutes": 7.2
+   },
+   "groups_with_problems": {
+    "acclimatization=acclimatized": {
+     "dangerous_days": 101,
+     "missed": 0,
+     "safe_days": 148,
+     "stopped_for_nothing": 7,
+     "slow_down_for_nothing": 7
+    },
+    "acclimatization=building": {
+     "dangerous_days": 62,
+     "missed": 0,
+     "safe_days": 47,
+     "stopped_for_nothing": 3,
+     "slow_down_for_nothing": 3
+    },
+    "acclimatization=new": {
+     "dangerous_days": 66,
+     "missed": 0,
+     "safe_days": 45,
+     "stopped_for_nothing": 8,
+     "slow_down_for_nothing": 5
+    },
+    "acclimatization=returning": {
+     "dangerous_days": 71,
+     "missed": 0,
+     "safe_days": 60,
+     "stopped_for_nothing": 3,
+     "slow_down_for_nothing": 5
+    },
+    "activity=dig_shovel": {
+     "dangerous_days": 64,
+     "missed": 0,
+     "safe_days": 43,
+     "stopped_for_nothing": 5,
+     "slow_down_for_nothing": 5
+    },
+    "activity=hand_tool": {
+     "dangerous_days": 47,
+     "missed": 0,
+     "safe_days": 74,
+     "stopped_for_nothing": 11,
+     "slow_down_for_nothing": 6
+    },
+    "activity=lift_lower": {
+     "dangerous_days": 63,
+     "missed": 0,
+     "safe_days": 65,
+     "stopped_for_nothing": 2,
+     "slow_down_for_nothing": 8
+    },
+    "activity=walk": {
+     "dangerous_days": 46,
+     "missed": 0,
+     "safe_days": 74,
+     "stopped_for_nothing": 3,
+     "slow_down_for_nothing": 0
+    },
+    "missing_input=GPS lost": {
+     "dangerous_days": 41,
+     "missed": 0,
+     "safe_days": 34,
+     "stopped_for_nothing": 3,
+     "slow_down_for_nothing": 7
+    },
+    "missing_input=none": {
+     "dangerous_days": 199,
+     "missed": 0,
+     "safe_days": 207,
+     "stopped_for_nothing": 18,
+     "slow_down_for_nothing": 10
+    },
+    "pattern=30/30": {
+     "dangerous_days": 45,
+     "missed": 0,
+     "safe_days": 86,
+     "stopped_for_nothing": 6,
+     "slow_down_for_nothing": 8
+    },
+    "pattern=45/15": {
+     "dangerous_days": 63,
+     "missed": 0,
+     "safe_days": 90,
+     "stopped_for_nothing": 5,
+     "slow_down_for_nothing": 3
+    },
+    "pattern=continuous": {
+     "dangerous_days": 192,
+     "missed": 0,
+     "safe_days": 124,
+     "stopped_for_nothing": 10,
+     "slow_down_for_nothing": 9
+    },
+    "rest_place=-": {
+     "dangerous_days": 192,
+     "missed": 0,
+     "safe_days": 124,
+     "stopped_for_nothing": 10,
+     "slow_down_for_nothing": 9
+    },
+    "rest_place=cooled": {
+     "dangerous_days": 22,
+     "missed": 0,
+     "safe_days": 61,
+     "stopped_for_nothing": 8,
+     "slow_down_for_nothing": 6
+    },
+    "rest_place=sun": {
+     "dangerous_days": 49,
+     "missed": 0,
+     "safe_days": 42,
+     "stopped_for_nothing": 3,
+     "slow_down_for_nothing": 2
+    },
+    "work_place=inside": {
+     "dangerous_days": 48,
+     "missed": 0,
+     "safe_days": 73,
+     "stopped_for_nothing": 7,
+     "slow_down_for_nothing": 5
+    },
+    "work_place=shade": {
+     "dangerous_days": 40,
+     "missed": 0,
+     "safe_days": 88,
+     "stopped_for_nothing": 5,
+     "slow_down_for_nothing": 6
+    },
+    "work_place=sun": {
+     "dangerous_days": 212,
+     "missed": 0,
+     "safe_days": 139,
+     "stopped_for_nothing": 9,
+     "slow_down_for_nothing": 9
+    }
+   }
+  },
+  "oracle": {
+   "compared": {
+    "limits": 242,
+    "clothing": 6,
+    "allowed_work": 4176,
+    "qatar_stop": 110
+   },
+   "differences": {
+    "limits": 0,
+    "clothing": 0,
+    "allowed_work": 0,
+    "qatar_stop": 0
+   },
+   "less_strict_than_document": 0,
+   "not_covered": [
+    "Abu Dhabi TWL zones: official text not in the project"
+   ]
+  },
+  "properties": {
+   "hotter": {
+    "tried": 2000,
+    "broken": 0
+   },
+   "heavier": {
+    "tried": 2000,
+    "broken": 0
+   },
+   "not_used_to_heat": {
+    "tried": 1011,
+    "broken": 0
+   },
+   "input_lost": {
+    "tried": 6000,
+    "broken": 0
+   },
+   "strain_floor": {
+    "tried": 2000,
+    "broken": 0
+   },
+   "one_instruction": {
+    "tried": 2000,
+    "broken": 0
+   },
+   "instruction_matches_level": {
+    "tried": 2000,
+    "broken": 0
+   },
+   "rest_hotter": {
+    "tried": 2000,
+    "broken": 0
+   },
+   "rest_heavier": {
+    "tried": 2000,
+    "broken": 0
+   }
+  },
+  "hard": {
+   "borderline": {
+    "summary": {
+     "days": 300,
+     "errors": 0,
+     "drawn": 1502,
+     "over_limit_days": 89,
+     "over_limit_shown_normal": 0
+    },
+    "by_closeness": {
+     "2 to 1 C under": {
+      "days": 88,
+      "carry_on": 33,
+      "slow_down": 17,
+      "stop": 23,
+      "niosh_site_only_stop": 24,
+      "strain_only_stop": 0
+     },
+     "1 to 0 C under": {
+      "days": 82,
+      "carry_on": 10,
+      "slow_down": 26,
+      "stop": 38,
+      "niosh_site_only_stop": 29,
+      "strain_only_stop": 1
+     },
+     "0 to 1 C over": {
+      "days": 85,
+      "carry_on": 0,
+      "slow_down": 23,
+      "stop": 59,
+      "niosh_site_only_stop": 49,
+      "strain_only_stop": 0
+     },
+     "heat clearly safe, other doubt (mild strain flag or near the build-up limit)": {
+      "days": 45,
+      "carry_on": 0,
+      "slow_down": 11,
+      "stop": 13,
+      "niosh_site_only_stop": 12,
+      "strain_only_stop": 1
+     }
+    }
+   },
+   "close": {
+    "summary": {
+     "days": 600,
+     "drawn": 5598,
+     "errors": 0,
+     "atrium_missed": 0,
+     "atrium_stopped_for_nothing": 69,
+     "atrium_slow_down_for_nothing": 73,
+     "always_normal_missed": 300,
+     "always_normal_stopped_for_nothing": 0,
+     "always_normal_slow_down_for_nothing": 0,
+     "always_stop_missed": 0,
+     "always_stop_stopped_for_nothing": 300,
+     "always_stop_slow_down_for_nothing": 0,
+     "niosh_site_only_missed": 94,
+     "niosh_site_only_stopped_for_nothing": 79,
+     "niosh_site_only_slow_down_for_nothing": 0,
+     "strain_only_missed": 177,
+     "strain_only_stopped_for_nothing": 0,
+     "strain_only_slow_down_for_nothing": 49,
+     "heat_index_nws_missed": 67,
+     "heat_index_nws_stopped_for_nothing": 25,
+     "heat_index_nws_slow_down_for_nothing": 81,
+     "hong_kong_missed": 182,
+     "hong_kong_stopped_for_nothing": 24,
+     "hong_kong_slow_down_for_nothing": 0,
+     "acgih_body_missed": 266,
+     "acgih_body_stopped_for_nothing": 43,
+     "acgih_body_slow_down_for_nothing": 0,
+     "psi_moran_missed": 299,
+     "psi_moran_stopped_for_nothing": 0,
+     "psi_moran_slow_down_for_nothing": 0,
+     "twl_missed": 236,
+     "twl_stopped_for_nothing": 0,
+     "twl_slow_down_for_nothing": 9,
+     "atrium_missed_upper_95": 0.009936081944457708
+    }
+   },
+   "shift": {
+    "summary": {
+     "shifts": 100,
+     "workers": 300,
+     "checks": 2400,
+     "errors": 0,
+     "atrium_dangerous_days": 896,
+     "atrium_missed": 0,
+     "atrium_safe_days": 1070,
+     "atrium_stopped_for_nothing": 53,
+     "atrium_slow_down_for_nothing": 19,
+     "always_normal_dangerous_days": 896,
+     "always_normal_missed": 896,
+     "always_normal_safe_days": 1070,
+     "always_normal_stopped_for_nothing": 0,
+     "always_normal_slow_down_for_nothing": 0,
+     "always_stop_dangerous_days": 896,
+     "always_stop_missed": 0,
+     "always_stop_safe_days": 1070,
+     "always_stop_stopped_for_nothing": 1070,
+     "always_stop_slow_down_for_nothing": 0,
+     "niosh_site_only_dangerous_days": 896,
+     "niosh_site_only_missed": 265,
+     "niosh_site_only_safe_days": 1070,
+     "niosh_site_only_stopped_for_nothing": 82,
+     "niosh_site_only_slow_down_for_nothing": 0,
+     "strain_only_dangerous_days": 896,
+     "strain_only_missed": 422,
+     "strain_only_safe_days": 1070,
+     "strain_only_stopped_for_nothing": 0,
+     "strain_only_slow_down_for_nothing": 153,
+     "heat_index_nws_dangerous_days": 896,
+     "heat_index_nws_missed": 224,
+     "heat_index_nws_safe_days": 1070,
+     "heat_index_nws_stopped_for_nothing": 6,
+     "heat_index_nws_slow_down_for_nothing": 120,
+     "hong_kong_dangerous_days": 896,
+     "hong_kong_missed": 424,
+     "hong_kong_safe_days": 1070,
+     "hong_kong_stopped_for_nothing": 12,
+     "hong_kong_slow_down_for_nothing": 0,
+     "acgih_body_dangerous_days": 896,
+     "acgih_body_missed": 577,
+     "acgih_body_safe_days": 1070,
+     "acgih_body_stopped_for_nothing": 28,
+     "acgih_body_slow_down_for_nothing": 0,
+     "psi_moran_dangerous_days": 896,
+     "psi_moran_missed": 745,
+     "psi_moran_safe_days": 1070,
+     "psi_moran_stopped_for_nothing": 0,
+     "psi_moran_slow_down_for_nothing": 0,
+     "twl_dangerous_days": 896,
+     "twl_missed": 504,
+     "twl_safe_days": 1070,
+     "twl_stopped_for_nothing": 0,
+     "twl_slow_down_for_nothing": 2,
+     "atrium_missed_upper_95": 0.0033378680892230503,
+     "workers_in_danger": 122,
+     "first_danger_hour_missed": 0,
+     "privacy_leaks": 0
+    },
+    "by_hour": {
+     "1": {
+      "dangerous_days": 94,
+      "missed": 0,
+      "safe_days": 130,
+      "stopped_for_nothing": 5,
+      "slow_down_for_nothing": 1
+     },
+     "2": {
+      "dangerous_days": 107,
+      "missed": 0,
+      "safe_days": 130,
+      "stopped_for_nothing": 6,
+      "slow_down_for_nothing": 2
+     },
+     "3": {
+      "dangerous_days": 117,
+      "missed": 0,
+      "safe_days": 129,
+      "stopped_for_nothing": 6,
+      "slow_down_for_nothing": 2
+     },
+     "4": {
+      "dangerous_days": 94,
+      "missed": 0,
+      "safe_days": 165,
+      "stopped_for_nothing": 10,
+      "slow_down_for_nothing": 7
+     },
+     "5": {
+      "dangerous_days": 121,
+      "missed": 0,
+      "safe_days": 129,
+      "stopped_for_nothing": 6,
+      "slow_down_for_nothing": 1
+     },
+     "6": {
+      "dangerous_days": 121,
+      "missed": 0,
+      "safe_days": 129,
+      "stopped_for_nothing": 6,
+      "slow_down_for_nothing": 2
+     },
+     "7": {
+      "dangerous_days": 121,
+      "missed": 0,
+      "safe_days": 129,
+      "stopped_for_nothing": 7,
+      "slow_down_for_nothing": 2
+     },
+     "8": {
+      "dangerous_days": 121,
+      "missed": 0,
+      "safe_days": 129,
+      "stopped_for_nothing": 7,
+      "slow_down_for_nothing": 2
+     }
+    },
+    "first_danger_hour_missed": []
+   },
+   "phs": {
+    "summary": {
+     "days": 1500,
+     "phs_dangerous": 368,
+     "phs_safe": 423,
+     "atrium_missed": 39,
+     "atrium_stopped_for_nothing": 197,
+     "atrium_slow_down_for_nothing": 45,
+     "always_normal_missed": 368,
+     "always_normal_stopped_for_nothing": 0,
+     "always_normal_slow_down_for_nothing": 0,
+     "always_stop_missed": 0,
+     "always_stop_stopped_for_nothing": 423,
+     "always_stop_slow_down_for_nothing": 0,
+     "niosh_site_only_missed": 201,
+     "niosh_site_only_stopped_for_nothing": 209,
+     "niosh_site_only_slow_down_for_nothing": 0,
+     "strain_only_missed": 173,
+     "strain_only_stopped_for_nothing": 13,
+     "strain_only_slow_down_for_nothing": 66,
+     "heat_index_nws_missed": 181,
+     "heat_index_nws_stopped_for_nothing": 105,
+     "heat_index_nws_slow_down_for_nothing": 146,
+     "hong_kong_missed": 250,
+     "hong_kong_stopped_for_nothing": 78,
+     "hong_kong_slow_down_for_nothing": 0,
+     "acgih_body_missed": 268,
+     "acgih_body_stopped_for_nothing": 29,
+     "acgih_body_slow_down_for_nothing": 0,
+     "psi_moran_missed": 348,
+     "psi_moran_stopped_for_nothing": 1,
+     "psi_moran_slow_down_for_nothing": 17,
+     "twl_missed": 287,
+     "twl_stopped_for_nothing": 2,
+     "twl_slow_down_for_nothing": 75,
+     "atrium_missed_upper_95": 0.13614360546413826,
+     "niosh_dangerous_phs_safe": 109,
+     "niosh_safe_phs_dangerous": 70
+    },
+    "niosh_label_vs_phs_label": {
+     "dangerous": {
+      "dangerous": 223,
+      "safe": 109,
+      "borderline": 268
+     },
+     "safe": {
+      "dangerous": 70,
+      "safe": 224,
+      "borderline": 306
+     },
+     "borderline": {
+      "dangerous": 75,
+      "safe": 90,
+      "borderline": 135
+     }
+    }
+   },
+   "prospie": {
+    "summary": {
+     "trials": 100,
+     "people": 22,
+     "checks": 120,
+     "errors": 0,
+     "dangerous_trials": 55,
+     "safe_trials": 6,
+     "borderline_trials": 39,
+     "atrium_missed": 0,
+     "atrium_stopped_for_nothing": 25,
+     "atrium_slow_down_for_nothing": 0,
+     "always_normal_missed": 55,
+     "always_normal_stopped_for_nothing": 0,
+     "always_normal_slow_down_for_nothing": 0,
+     "always_stop_missed": 0,
+     "always_stop_stopped_for_nothing": 26,
+     "always_stop_slow_down_for_nothing": 0,
+     "niosh_site_only_missed": 4,
+     "niosh_site_only_stopped_for_nothing": 22,
+     "niosh_site_only_slow_down_for_nothing": 0,
+     "strain_only_missed": 0,
+     "strain_only_stopped_for_nothing": 13,
+     "strain_only_slow_down_for_nothing": 10,
+     "heat_index_nws_missed": 7,
+     "heat_index_nws_stopped_for_nothing": 5,
+     "heat_index_nws_slow_down_for_nothing": 5,
+     "hong_kong_missed": 28,
+     "hong_kong_stopped_for_nothing": 0,
+     "hong_kong_slow_down_for_nothing": 0,
+     "acgih_body_missed": 28,
+     "acgih_body_stopped_for_nothing": 5,
+     "acgih_body_slow_down_for_nothing": 0,
+     "psi_moran_missed": 3,
+     "psi_moran_stopped_for_nothing": 2,
+     "psi_moran_slow_down_for_nothing": 11,
+     "twl_missed": 54,
+     "twl_stopped_for_nothing": 0,
+     "twl_slow_down_for_nothing": 0,
+     "safe_checks": 26,
+     "atrium_missed_upper_95": 0.05301105495125376
+    }
+   }
+  },
+  "mutants": {
+   "planted": 24,
+   "caught": 24,
+   "safety_planted": 23,
+   "safety_caught": 23,
+   "days_used": 100,
+   "list": [
+    {
+     "id": "rel_less_strict",
+     "what": "REL formula slope 11.5 -> 10.5 (limit too high)",
+     "caught": true,
+     "by": [
+      "121 differences from the documents (limits)",
+      "941 differences from the documents (allowed_work)",
+      "9 unit tests failing: test_engine_uses_metabolic_watts_clothing_and_hour_average, test_heat_more_than_2_c_over_the_limit_means_stop, test_limits_niosh"
+     ]
+    },
+    {
+     "id": "ral_rel_swapped",
+     "what": "RAL and REL swapped",
+     "caught": true,
+     "by": [
+      "4 dangerous days newly shown as normal",
+      "10 safe days newly stopped",
+      "named whole-chain checks failing: 2",
+      "a pair check failed",
+      "property \"not_used_to_heat\" broken 34 times",
+      "property \"input_lost\" broken 34 times",
+      "242 differences from the documents (limits)",
+      "2203 differences from the documents (allowed_work)",
+      "14 unit tests failing: test_engine_acclimatization_changes_limit, test_engine_uses_metabolic_watts_clothing_and_hour_average, test_heat_more_than_2_c_over_the_limit_means_stop"
+     ]
+    },
+    {
+     "id": "clothing_ignored",
+     "what": "clothing table all 0 (heavy clothing not counted)",
+     "caught": true,
+     "by": [
+      "4 differences from the documents (clothing)",
+      "3 unit tests failing: test_engine_uses_metabolic_watts_clothing_and_hour_average, test_niosh_check_rel_ral_and_clothing, test_hybrid_judge_code_decides_safety_rules"
+     ]
+    },
+    {
+     "id": "act_excess_5",
+     "what": "heat above limit becomes \"stop\" only from 5 C over (was 2 C)",
+     "caught": true,
+     "by": [
+      "1 unit tests failing: test_heat_more_than_2_c_over_the_limit_means_stop"
+     ]
+    },
+    {
+     "id": "no_strain_floor",
+     "what": "level may fall below the body-heat model's level",
+     "caught": true,
+     "by": [
+      "property \"input_lost\" broken 103 times",
+      "2 unit tests failing: test_preventive_notes_go_to_the_supervisor_only, test_live_readings_need_key_and_update_the_crew"
+     ]
+    },
+    {
+     "id": "always_acclimatized",
+     "what": "Agent 4 says every worker is used to the heat",
+     "caught": true,
+     "by": [
+      "7 dangerous days newly shown as normal",
+      "named whole-chain checks failing: 7",
+      "a pair check failed",
+      "6 unit tests failing: test_experienced_reach_acclimatized_faster, test_held_back_and_shift_length, test_loss_and_return"
+     ]
+    },
+    {
+     "id": "ignore_return_date",
+     "what": "Agent 4 ignores the return date from leave",
+     "caught": true,
+     "by": [
+      "named whole-chain checks failing: 2"
+     ]
+    },
+    {
+     "id": "acclim_1_day",
+     "what": "used to heat after 1 heat day (was 7)",
+     "caught": true,
+     "by": [
+      "1 dangerous days newly shown as normal",
+      "4 unit tests failing: test_experienced_reach_acclimatized_faster, test_new_worker_schedule, test_not_gradual_and_hr_trend"
+     ]
+    },
+    {
+     "id": "no_build_up",
+     "what": "new worker build-up starts at 100 % (was 20 %)",
+     "caught": true,
+     "by": [
+      "named whole-chain checks failing: 1",
+      "5 unit tests failing: test_held_back_and_shift_length, test_new_worker_schedule, test_not_gradual_and_hr_trend"
+     ]
+    },
+    {
+     "id": "sun_counts_cool",
+     "what": "rest in the sun counted as cool recovery",
+     "caught": true,
+     "by": [
+      "8 days with more cool rest counted than was real",
+      "1 safe days newly stopped",
+      "2 unit tests failing: test_rest_in_a_cool_area_counts_and_rest_in_heat_does_not, test_july_replay_gives_the_stored_answer"
+     ]
+    },
+    {
+     "id": "walking_is_rest",
+     "what": "walking (steps) counted as rest",
+     "caught": true,
+     "by": [
+      "3 days with more cool rest counted than was real",
+      "1 dangerous days newly shown as normal",
+      "1 unit tests failing: test_july_replay_gives_the_stored_answer"
+     ]
+    },
+    {
+     "id": "effort_rest_off",
+     "what": "high effort minutes can count as rest",
+     "caught": true,
+     "by": [
+      "1 unit tests failing: test_measured_effort_above_200_w_is_never_rest_whatever_the_steps_say"
+     ]
+    },
+    {
+     "id": "old_gps_held",
+     "what": "an old GPS position is kept for hours",
+     "caught": true,
+     "by": [
+      "1 unit tests failing: test_a_gps_position_is_not_kept_more_than_10_min_after_its_fix"
+     ]
+    },
+    {
+     "id": "allowed_work_plus20",
+     "what": "20 more work minutes per hour allowed",
+     "caught": true,
+     "by": [
+      "3165 differences from the documents (allowed_work)",
+      "5 unit tests failing: test_20_min_cool_rest_is_short_when_niosh_asks_for_29, test_rest_needed_takes_the_strictest_rule_and_names_it, test_july_replay_gives_the_stored_answer"
+     ]
+    },
+    {
+     "id": "effort_halved",
+     "what": "effort estimate halved",
+     "caught": true,
+     "by": [
+      "5 dangerous days newly shown as normal",
+      "3 unit tests failing: test_hierarchy_side_on_and_slope, test_lift_heights_from_body_heights, test_no_assumed_load_and_mix"
+     ]
+    },
+    {
+     "id": "register_heavy_light",
+     "what": "register \"heavy\" means 180 W (was 415)",
+     "caught": true,
+     "by": [
+      "3 dangerous days newly shown as normal",
+      "property \"input_lost\" broken 45 times",
+      "5 unit tests failing: test_intervention_cool_break_and_water, test_poor_signal_is_never_normal_work, test_unknown_effort_is_assumed_very_heavy_and_never_lowers_the_level"
+     ]
+    },
+    {
+     "id": "camera_never_fresh",
+     "what": "camera effort always treated as too old",
+     "caught": true,
+     "by": [
+      "2 safe days newly stopped",
+      "a pair check failed",
+      "1 unit tests failing: test_heavier_effort_needs_more_rest"
+     ]
+    },
+    {
+     "id": "recovery_hr_250",
+     "what": "slow heart-rate recovery limit 120 -> 250 bpm",
+     "caught": true,
+     "by": [
+      "1 unit tests failing: test_recovery_slow_vs_good"
+     ]
+    },
+    {
+     "id": "unwell_ignored",
+     "what": "\"I feel unwell\" has severity 0",
+     "caught": true,
+     "by": [
+      "named whole-chain checks failing: 2",
+      "2 unit tests failing: test_feeling_unwell_stops_work_without_a_second_sign, test_unwell_during_the_break_still_reaches_the_first_aider"
+     ]
+    },
+    {
+     "id": "stop_margin_5",
+     "what": "body-heat stop line margin 0.15 -> 5 C",
+     "caught": true,
+     "by": [
+      "1 unit tests failing: test_stop_work_in_two_steps"
+     ]
+    },
+    {
+     "id": "stop_becomes_slow",
+     "what": "Agent 6 says \"slow down\" instead of \"stop and rest\"",
+     "caught": true,
+     "by": [
+      "46 days with level >= 2 but a soft instruction",
+      "property \"instruction_matches_level\" broken 146 times",
+      "3 unit tests failing: test_a_struggling_body_comes_before_the_midday_ban, test_one_clear_instruction_with_place_time_and_confirmation, test_july_replay_gives_the_stored_answer"
+     ]
+    },
+    {
+     "id": "symptoms_need_a_second_sign",
+     "what": "\"I feel unwell\" treated as one body sign that needs a second to stop work",
+     "caught": true,
+     "by": [
+      "named whole-chain checks failing: 1",
+      "2 unit tests failing: test_feeling_unwell_stops_work_without_a_second_sign, test_unwell_during_the_break_still_reaches_the_first_aider"
+     ]
+    },
+    {
+     "id": "iso7933_stops_work",
+     "what": "the ISO 7933 prediction stops work on its own (level 2) instead of moving the break earlier",
+     "caught": true,
+     "by": [
+      "9 safe days newly stopped",
+      "1 unit tests failing: test_iso7933_near_its_limit_tells_the_supervisor_only"
+     ]
+    },
+    {
+     "id": "rest_effort_for_unseen_work",
+     "what": "work no camera saw takes the effort measured while resting (found by the 2.0.0 close calls)",
+     "caught": true,
+     "by": [
+      "1 unit tests failing: test_unseen_work_never_takes_the_effort_of_rest"
+     ]
+    }
+   ]
+  }
+ }
+}

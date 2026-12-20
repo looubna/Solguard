@@ -1,0 +1,83 @@
+{
+  "test": "A1",
+  "name": "Simulator Flight & Mission Execution",
+  "site": {
+    "description": "Synthetic L-shaped construction site (170 m x 125 m, 60 m x 75 m corner cut out), flat ground at 10 m above sea level. Not a real site.",
+    "groundM": 10.0,
+    "boundary": {
+      "type": "Feature",
+      "properties": {
+        "name": "A1 synthetic site"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              55.161,
+              25.0905
+            ],
+            [
+              55.1626862,
+              25.0905
+            ],
+            [
+              55.1626862,
+              25.0910426
+            ],
+            [
+              55.1619423,
+              25.0910426
+            ],
+            [
+              55.1619423,
+              25.0916305
+            ],
+            [
+              55.161,
+              25.0916305
+            ],
+            [
+              55.161,
+              25.0905
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "plan": {
+    "objective": "heat",
+    "drone": "custom",
+    "app": "mavlink",
+    "name": "Heat Exposure Survey simulator mission",
+    "note": "SOLGUARD's own Heat Exposure Survey recommendation (no 3D model: straight-down + tilted cross pass)."
+  },
+  "drone": {
+    "name": "A1 simulated quadcopter, 1-inch 20 MP camera",
+    "width_px": 5472,
+    "height_px": 3648,
+    "sensor_w_mm": 13.2,
+    "focal_mm": 8.8,
+    "mechanical": true,
+    "min_interval_s": 2.0,
+    "max_speed": 10.0,
+    "max_wind": 10.0,
+    "flight_min": 25.0,
+    "temp_min": 0.0,
+    "temp_max": 45.0,
+    "apps": [
+      "mavlink"
+    ]
+  },
+  "simulator": {
+    "vehicle": "ArduCopter SITL, frame quad",
+    "speedup": 5,
+    "port": 5770,
+    "container": "solguard-sitl-a1",
+    "params": "tools/a1/sitl_a1.parm on top of ArduPilot's default copter.parm"
+  },
+  "criteria": {
+    "triggerDevM": 2.0
+  }
+}

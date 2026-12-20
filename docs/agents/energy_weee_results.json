@@ -1,0 +1,480 @@
+{
+ "dataset": "WEEE (Gashi et al. 2022, Scientific Data 9:537, CC BY 4.0)",
+ "people": 17,
+ "windows": 602,
+ "window_s": 30,
+ "reference": "VO2 Master oxygen uptake x 20.1 J/mL",
+ "test": "leave one person out (17 rounds)",
+ "models": {
+  "1_movement_wrist": {
+   "features": [
+    "enmo",
+    "mag_sd",
+    "mag_p10",
+    "mag_p90",
+    "sd_x",
+    "sd_y",
+    "sd_z",
+    "cadence",
+    "cadence_power",
+    "age",
+    "male",
+    "weight",
+    "height"
+   ],
+   "n_windows": 602,
+   "mae_w": 79.2,
+   "rmse_w": 114.1,
+   "bias_w": -0.8,
+   "mape_pct": 37.6,
+   "r": 0.783,
+   "mae_by_activity_w": {
+    "Sit": 20.6,
+    "Stand": 28.4,
+    "Cycle1": 78.9,
+    "Cycle2": 114.5,
+    "Run1": 116.9,
+    "Run2": 170.2
+   },
+   "without_cycling": {
+    "n_windows": 361,
+    "mae_w": 67.4,
+    "rmse_w": 103.3,
+    "bias_w": 1.5,
+    "mape_pct": 35.6,
+    "r": 0.859,
+    "mae_by_activity_w": {
+     "Sit": 20.6,
+     "Stand": 28.4,
+     "Run1": 116.9,
+     "Run2": 170.2
+    }
+   }
+  },
+  "1b_movement_wrist_chest": {
+   "features": [
+    "enmo",
+    "mag_sd",
+    "mag_p10",
+    "mag_p90",
+    "sd_x",
+    "sd_y",
+    "sd_z",
+    "cadence",
+    "cadence_power",
+    "chest_act",
+    "chest_peak",
+    "age",
+    "male",
+    "weight",
+    "height"
+   ],
+   "n_windows": 602,
+   "mae_w": 70.4,
+   "rmse_w": 108.9,
+   "bias_w": -8.6,
+   "mape_pct": 28.2,
+   "r": 0.804,
+   "mae_by_activity_w": {
+    "Sit": 11.0,
+    "Stand": 14.3,
+    "Cycle1": 58.6,
+    "Cycle2": 113.8,
+    "Run1": 116.4,
+    "Run2": 168.6
+   },
+   "without_cycling": {
+    "n_windows": 361,
+    "mae_w": 59.9,
+    "rmse_w": 97.3,
+    "bias_w": -7.6,
+    "mape_pct": 25.1,
+    "r": 0.875,
+    "mae_by_activity_w": {
+     "Sit": 11.0,
+     "Stand": 14.3,
+     "Run1": 116.4,
+     "Run2": 168.6
+    }
+   }
+  },
+  "2_heart_rate_wrist": {
+   "features": [
+    "hr",
+    "hr_rest",
+    "hr_minus_rest",
+    "hrr",
+    "age",
+    "male",
+    "weight",
+    "height"
+   ],
+   "n_windows": 575,
+   "mae_w": 109.1,
+   "rmse_w": 142.9,
+   "bias_w": 6.8,
+   "mape_pct": 66.6,
+   "r": 0.664,
+   "mae_by_activity_w": {
+    "Sit": 57.8,
+    "Stand": 86.3,
+    "Cycle1": 81.8,
+    "Cycle2": 122.8,
+    "Run1": 175.3,
+    "Run2": 193.3
+   }
+  },
+  "2b_heart_rate_chest": {
+   "features": [
+    "hr_chest",
+    "hr_rest_chest",
+    "hr_c_minus_rest",
+    "hrr_c",
+    "age",
+    "male",
+    "weight",
+    "height"
+   ],
+   "n_windows": 575,
+   "mae_w": 83.8,
+   "rmse_w": 118.4,
+   "bias_w": 8.3,
+   "mape_pct": 45.9,
+   "r": 0.774,
+   "mae_by_activity_w": {
+    "Sit": 24.9,
+    "Stand": 58.9,
+    "Cycle1": 76.7,
+    "Cycle2": 108.2,
+    "Run1": 125.1,
+    "Run2": 164.3
+   }
+  },
+  "3_movement_and_heart_rate_wrist": {
+   "features": [
+    "enmo",
+    "mag_sd",
+    "mag_p10",
+    "mag_p90",
+    "sd_x",
+    "sd_y",
+    "sd_z",
+    "cadence",
+    "cadence_power",
+    "hr",
+    "hr_rest",
+    "hr_minus_rest",
+    "hrr",
+    "age",
+    "male",
+    "weight",
+    "height"
+   ],
+   "n_windows": 575,
+   "mae_w": 69.3,
+   "rmse_w": 100.8,
+   "bias_w": 2.1,
+   "mape_pct": 34.7,
+   "r": 0.833,
+   "mae_by_activity_w": {
+    "Sit": 17.5,
+    "Stand": 31.2,
+    "Cycle1": 68.7,
+    "Cycle2": 99.8,
+    "Run1": 112.5,
+    "Run2": 129.3
+   },
+   "without_cycling": {
+    "n_windows": 350,
+    "mae_w": 59.7,
+    "rmse_w": 94.6,
+    "bias_w": 11.5,
+    "mape_pct": 35.2,
+    "r": 0.883,
+    "mae_by_activity_w": {
+     "Sit": 17.5,
+     "Stand": 31.2,
+     "Run1": 112.5,
+     "Run2": 129.3
+    }
+   }
+  },
+  "3b_movement_and_heart_rate_chest": {
+   "features": [
+    "enmo",
+    "mag_sd",
+    "mag_p10",
+    "mag_p90",
+    "sd_x",
+    "sd_y",
+    "sd_z",
+    "cadence",
+    "cadence_power",
+    "chest_act",
+    "chest_peak",
+    "hr_chest",
+    "hr_rest_chest",
+    "hr_c_minus_rest",
+    "hrr_c",
+    "age",
+    "male",
+    "weight",
+    "height"
+   ],
+   "n_windows": 575,
+   "mae_w": 62.2,
+   "rmse_w": 100.0,
+   "bias_w": -0.3,
+   "mape_pct": 26.5,
+   "r": 0.838,
+   "mae_by_activity_w": {
+    "Sit": 9.6,
+    "Stand": 15.0,
+    "Cycle1": 61.6,
+    "Cycle2": 96.1,
+    "Run1": 99.5,
+    "Run2": 154.4
+   },
+   "without_cycling": {
+    "n_windows": 350,
+    "mae_w": 51.4,
+    "rmse_w": 92.9,
+    "bias_w": 5.5,
+    "mape_pct": 23.8,
+    "r": 0.887,
+    "mae_by_activity_w": {
+     "Sit": 9.6,
+     "Stand": 15.0,
+     "Run1": 99.5,
+     "Run2": 154.4
+    }
+   }
+  }
+ },
+ "formulas": {
+  "iso8996_heart_rate_wrist": {
+   "n_windows": 575,
+   "mae_w": 96.4,
+   "rmse_w": 132.1,
+   "bias_w": 12.5,
+   "mape_pct": 60.0,
+   "r": 0.735,
+   "mae_by_activity_w": {
+    "Sit": 46.9,
+    "Stand": 87.3,
+    "Cycle1": 64.8,
+    "Cycle2": 95.5,
+    "Run1": 163.9,
+    "Run2": 186.3
+   }
+  },
+  "iso8996_heart_rate_chest": {
+   "n_windows": 575,
+   "mae_w": 101.5,
+   "rmse_w": 140.2,
+   "bias_w": 70.2,
+   "mape_pct": 63.4,
+   "r": 0.826,
+   "mae_by_activity_w": {
+    "Sit": 44.6,
+    "Stand": 94.3,
+    "Cycle1": 64.8,
+    "Cycle2": 110.7,
+    "Run1": 149.5,
+    "Run2": 237.8
+   }
+  },
+  "compendium_known_activity": {
+   "n_windows": 602,
+   "mae_w": 467.3,
+   "rmse_w": 643.4,
+   "bias_w": 465.4,
+   "mape_pct": 201.2,
+   "r": 0.628,
+   "mae_by_activity_w": {
+    "Sit": 13.0,
+    "Stand": 25.8,
+    "Cycle1": 773.4,
+    "Cycle2": 987.5,
+    "Run1": 358.5,
+    "Run2": 679.5
+   }
+  }
+ },
+ "reference_m_by_activity_w": {
+  "Cycle1": 205.0,
+  "Cycle2": 342.0,
+  "Run1": 420.0,
+  "Run2": 487.0,
+  "Sit": 71.0,
+  "Stand": 76.0
+ },
+ "speed_formulas": {
+  "note": "treadmill windows only; gait inferred from speed (< 7.2 km/h walking); level, no load",
+  "windows": 143,
+  "walk_windows": 113,
+  "run_windows": 30,
+  "all": {
+   "acsm": {
+    "n_windows": 143,
+    "mae_w": 152.4,
+    "rmse_w": 190.4,
+    "bias_w": -8.9,
+    "mape_pct": 40.4,
+    "r": 0.548,
+    "mae_by_activity_w": {
+     "Run1": 115.8,
+     "Run2": 240.5
+    }
+   },
+   "1_movement_wrist": {
+    "n_windows": 143,
+    "mae_w": 132.5,
+    "rmse_w": 156.0,
+    "bias_w": -17.2,
+    "mape_pct": 38.8,
+    "r": 0.339,
+    "mae_by_activity_w": {
+     "Run1": 116.9,
+     "Run2": 170.2
+    }
+   },
+   "1b_movement_wrist_chest": {
+    "n_windows": 143,
+    "mae_w": 131.7,
+    "rmse_w": 152.5,
+    "bias_w": -23.0,
+    "mape_pct": 38.7,
+    "r": 0.317,
+    "mae_by_activity_w": {
+     "Run1": 116.4,
+     "Run2": 168.6
+    }
+   },
+   "3b_movement_and_heart_rate_chest": {
+    "n_windows": 132,
+    "mae_w": 115.8,
+    "rmse_w": 149.1,
+    "bias_w": 7.0,
+    "mape_pct": 36.1,
+    "r": 0.283,
+    "mae_by_activity_w": {
+     "Run1": 99.5,
+     "Run2": 154.4
+    }
+   }
+  },
+  "walk": {
+   "acsm": {
+    "n_windows": 113,
+    "mae_w": 130.4,
+    "rmse_w": 157.6,
+    "bias_w": -73.8,
+    "mape_pct": 39.7,
+    "r": -0.213,
+    "mae_by_activity_w": {
+     "Run1": 117.3,
+     "Run2": 191.0
+    }
+   },
+   "pandolf": {
+    "n_windows": 113,
+    "mae_w": 128.7,
+    "rmse_w": 169.5,
+    "bias_w": -8.4,
+    "mape_pct": 46.2,
+    "r": -0.219,
+    "mae_by_activity_w": {
+     "Run1": 108.6,
+     "Run2": 222.6
+    }
+   },
+   "1_movement_wrist": {
+    "n_windows": 113,
+    "mae_w": 130.3,
+    "rmse_w": 157.0,
+    "bias_w": -5.4,
+    "mape_pct": 42.5,
+    "r": 0.03,
+    "mae_by_activity_w": {
+     "Run1": 119.9,
+     "Run2": 178.6
+    }
+   },
+   "1b_movement_wrist_chest": {
+    "n_windows": 113,
+    "mae_w": 126.2,
+    "rmse_w": 149.9,
+    "bias_w": -4.8,
+    "mape_pct": 42.1,
+    "r": 0.068,
+    "mae_by_activity_w": {
+     "Run1": 117.3,
+     "Run2": 167.4
+    }
+   },
+   "3b_movement_and_heart_rate_chest": {
+    "n_windows": 102,
+    "mae_w": 108.9,
+    "rmse_w": 146.9,
+    "bias_w": 32.7,
+    "mape_pct": 39.9,
+    "r": -0.003,
+    "mae_by_activity_w": {
+     "Run1": 101.2,
+     "Run2": 147.5
+    }
+   }
+  },
+  "run": {
+   "acsm": {
+    "n_windows": 30,
+    "mae_w": 235.5,
+    "rmse_w": 281.7,
+    "bias_w": 235.5,
+    "mape_pct": 43.2,
+    "r": 0.091,
+    "mae_by_activity_w": {
+     "Run1": 98.1,
+     "Run2": 285.4
+    }
+   },
+   "1_movement_wrist": {
+    "n_windows": 30,
+    "mae_w": 141.1,
+    "rmse_w": 152.0,
+    "bias_w": -61.6,
+    "mape_pct": 24.9,
+    "r": 0.172,
+    "mae_by_activity_w": {
+     "Run1": 81.9,
+     "Run2": 162.6
+    }
+   },
+   "1b_movement_wrist_chest": {
+    "n_windows": 30,
+    "mae_w": 152.6,
+    "rmse_w": 162.1,
+    "bias_w": -91.7,
+    "mape_pct": 26.0,
+    "r": 0.079,
+    "mae_by_activity_w": {
+     "Run1": 105.8,
+     "Run2": 169.6
+    }
+   },
+   "3b_movement_and_heart_rate_chest": {
+    "n_windows": 30,
+    "mae_w": 138.9,
+    "rmse_w": 156.3,
+    "bias_w": -80.2,
+    "mape_pct": 23.4,
+    "r": 0.015,
+    "mae_by_activity_w": {
+     "Run1": 81.7,
+     "Run2": 159.7
+    }
+   }
+  }
+ }
+}

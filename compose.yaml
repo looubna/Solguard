@@ -1,0 +1,104 @@
+# Whole stack in one command: dashboard, engine (QGIS + UMEP SOLWEIG), WebODM and its processing node.
+#   docker compose up -d --build      then open http://localhost:8090
+# The same file runs on a cloud server; only engine/.env (WebODM login) and the published ports change.
+name: heat-dashboard
+
+services:
+  web:
+    build: { context: ., dockerfile: docker/web/Dockerfile }
+    ports: ["${WEB_PORT:-8090}:80"]
+    depends_on: [engine]
+    restart: unless-stopped
+
+  engine:
+    build: { context: ., dockerfile: docker/engine/Dockerfile }
+    env_file:
+      - path: engine/.env          # WEBODM_USERNAME / WEBODM_PASSWORD (WebODM admin)
+        required: false
+    environment:
+      WEBODM_URL: http://webapp:8000
+      SEARXNG_URL: http://searxng:8080
+      HEATSIM_LOOPS: "0"           # timed work runs once, in the scheduler below
+      HEATSIM_WORKERS: ""          # heavy work runs in the worker containers below
+    volumes:
+      - ./engine/data:/data        # analyses, uploads, job queue: shared by engine, workers and scheduler (Azure Files in the cloud)
+    depends_on: [webapp]
+    restart: unless-stopped
+
+  # ---- heavy work (heatsim/jobs.py): photo sets (WebODM), heat simulations (SOLWEIG), AI settings assistant.
+  # More users: docker compose up -d --scale jobs-worker=4   (each container runs one SOLWEIG at a time)
+  jobs-worker:
+    build: { context: ., dockerfile: docker/engine/Dockerfile }
+    command: ["micromamba", "run", "-n", "engine", "python", "-m", "heatsim.worker", "--pools", "photos=2,heat=1,assistant=1"]
+    env_file:
+      - path: engine/.env
+        required: false
+    environment:
+      WEBODM_URL: http://webapp:8000
+      SEARXNG_URL: http://searxng:8080
+      SOLWEIG_SLOTS: "1"
+    volumes:
+      - ./engine/data:/data
+    depends_on: [webapp]
+    restart: unless-stopped
+
+  # ---- the one process for timed work: morning runs, live stations and cameras, worker lifecycle, old uploads
+  scheduler:
+    build: { context: ., dockerfile: docker/engine/Dockerfile }
+    command: ["micromamba", "run", "-n", "engine", "python", "-m", "heatsim.scheduler"]
+    env_file:
+      - path: engine/.env
+        required: false
+    environment:
+      WEBODM_URL: http://webapp:8000
+    volumes:
+      - ./engine/data:/data
+    depends_on: [engine]
+    restart: unless-stopped
+
+  # ---- SearXNG: open-source web search for Agent 5 (simulation settings); only this machine can reach it
+  searxng:
+    image: searxng/searxng:2026.11.15-2d500cb6b
+    ports: ["127.0.0.1:${SEARXNG_PORT:-8888}:8080"]
+    volumes: ["./deploy/searxng/settings.yml:/etc/searxng/settings.yml:ro"]
+    environment:
+      SEARXNG_SECRET: ${SEARXNG_SECRET:-}
+    restart: unless-stopped
+
+  # ---- WebODM (photos -> orthophoto, DSM/DTM, point cloud, 3D model); same images and data volumes as tools/WebODM
+  webapp:
+    image: webodm/webodm_webapp
+    entrypoint: /bin/bash -c "service cron start && chmod +x /webodm/*.sh && /bin/bash -c \"/webodm/wait-for-postgres.sh db /webodm/wait-for-it.sh -t 0 broker:6379 -- /webodm/start.sh\""
+    ports: ["${WEBODM_PORT:-8080}:8000"]   # admin page; users do not need it
+    volumes: [wo_media:/webodm/app/media]
+    environment: &wo
+      WO_HOST: localhost
+      WO_PORT: 8000
+      WO_BROKER: redis://broker
+      WO_DEFAULT_NODES: 1                   # registers node-odx-1 below
+      WO_DEBUG: "NO"
+      WO_DEV: "NO"
+      WO_SECRET_KEY: ${WO_SECRET_KEY:-}
+    depends_on: [db, broker, node-odx-1]
+    restart: unless-stopped
+  worker:
+    image: webodm/webodm_webapp
+    entrypoint: /bin/bash -c "/webodm/wait-for-postgres.sh db /webodm/wait-for-it.sh -t 0 broker:6379 -- /webodm/wait-for-it.sh -t 0 webapp:8000 -- /webodm/worker.sh start"
+    volumes: [wo_media:/webodm/app/media]
+    environment: *wo
+    depends_on: [db, broker]
+    restart: unless-stopped
+  db:
+    image: webodm/webodm_db
+    volumes: [wo_db:/var/lib/postgresql/data]
+    restart: unless-stopped
+  broker:
+    image: redis:7.0.10
+    restart: unless-stopped
+  node-odx-1:
+    image: opendronemap/nodeodm
+    restart: unless-stopped
+
+volumes:
+  wo_db: { name: webodm_dbdata }      # existing WebODM data is reused; created empty on a new machine
+  wo_media: { name: webodm_appmedia }

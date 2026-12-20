@@ -1,0 +1,28 @@
+# MaRTy measurement sites, University of Guelph (Krayenhoff & Aiello 2024, doi 10.5683/SP3/YY1GCU; Aiello 2022 MSc thesis, CC BY 4.0).
+# lat/lon: thesis Fig. 2.2 site markers, matched to their fisheye photos by tracing the leader lines, map registered to Esri
+# World Imagery by edge correlation (rotation 45°, scale 1.08 m/px; positional uncertainty about 5 m).
+# surface and svf (sky view factor from upward fisheye photos): thesis Table A4.1.
+site,lat,lon,surface,svf
+1,43.5312478,-80.2252089,concrete,0.329
+2,43.5314331,-80.2248777,concrete,0.502
+3,43.5315517,-80.2250792,concrete,0.265
+4,43.5320731,-80.2250225,brick,0.189
+5,43.5328147,-80.225048,asphalt,0.568
+6,43.5325307,-80.225224,asphalt,0.409
+7,43.5326364,-80.2252808,grass,0.492
+8,43.5324504,-80.2255808,asphalt,0.277
+9,43.5314653,-80.2262469,concrete,0.126
+10,43.5314612,-80.226404,grass,0.4
+11,43.5315545,-80.2264381,grass,0.19
+12,43.5314859,-80.2269112,brick,0.54
+13,43.5313898,-80.2271572,brick,0.143
+14,43.5312094,-80.2274894,asphalt,0.108
+15,43.530994,-80.2274515,concrete,0.026
+16,43.5307607,-80.2267702,brick,0.283
+17,43.53083,-80.225893,brick,0.493
+18,43.5308794,-80.2255334,concrete,0.406
+19,43.5300314,-80.2243506,concrete,0.785
+20,43.5308616,-80.2239948,concrete,0.422
+21,43.5310948,-80.2246496,asphalt,0.796
+22,43.5311449,-80.2247698,grass,0.734
+23,43.5311861,-80.2249345,grass,0.567

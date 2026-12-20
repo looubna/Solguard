@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOLGUARD</title>
+<style>
+  :root { --bg: #051226; --card: #0a1a32; --line: #1e3352; --ink: #e6edf7; --mute: #8aa0bd; --accent: #2f6fe4; --good: #22c55e; --bad: #ef4444; --warn: #f59e0b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, sans-serif; }
+  main { max-width: 520px; margin: 0 auto; padding: 20px 16px; display: grid; gap: 14px; }
+  h1 { margin: 0; font-size: 22px; letter-spacing: .5px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; }
+  label { display: grid; gap: 4px; font-size: 13px; color: var(--mute); }
+  input, select { font: inherit; padding: 9px 10px; border-radius: 8px; border: 1px solid var(--line); background: #071428; color: var(--ink); }
+  button { font: inherit; font-weight: 600; padding: 10px 14px; border-radius: 8px; border: 0; background: var(--accent); color: #fff; }
+  button.plain { background: transparent; border: 1px solid var(--line); color: var(--ink); }
+  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--mute); display: inline-block; }
+  .on { background: var(--good); } .off { background: var(--bad); }
+  .err { color: var(--bad); } .mute { color: var(--mute); font-size: 13px; } [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <div class="row"><h1>SOLGUARD</h1><span style="flex:1"></span>
+    <select id="lang" aria-label="Language"><option value="en">EN</option><option value="ar">AR</option><option value="fr">FR</option><option value="es">ES</option></select></div>
+  <p id="nobridge" class="card" hidden data-t="nobridge"></p>
+  <p id="err" class="err" hidden></p>
+  <form id="login" class="card" hidden>
+    <b data-t="signin"></b>
+    <label><span data-t="email"></span><input id="email" type="email" autocomplete="username" required></label>
+    <label><span data-t="password"></span><input id="password" type="password" autocomplete="current-password" required></label>
+    <label id="codebox" hidden><span data-t="code"></span><input id="code" inputmode="numeric" maxlength="6"></label>
+    <button type="submit" data-t="go"></button>
+  </form>
+  <section id="ready" class="card" hidden>
+    <b id="who"></b>
+    <div class="row"><span id="mq" class="dot"></span><span data-t="link"></span></div>
+    <p class="mute" data-t="routes"></p>
+    <p class="mute" data-t="photos"></p>
+    <p class="mute" data-t="pilot"></p>
+    <div class="row"><button class="plain" id="logout" type="button" data-t="out"></button><button class="plain" id="close" type="button" data-t="close"></button></div>
+  </section>
+</main>
+<script>
+const T = {
+  en: { nobridge: 'Open this page in DJI Pilot 2: Cloud Service > Open Platform, then enter this address.', signin: 'Sign in with your SOLGUARD supervisor account',
+    email: 'Email', password: 'Password', code: '6-digit code', go: 'Connect the drone', link: 'Live link to SOLGUARD',
+    routes: 'Approved SOLGUARD missions are in Flight Route, in the cloud library. Open one, check it, then fly it here.',
+    photos: 'Photos upload to SOLGUARD by themselves after the flight.', pilot: 'You fly the drone: SOLGUARD only watches the position and the battery.',
+    out: 'Sign out', close: 'Close', expired: 'Your sign-in has expired: sign in again.', setup: 'This SOLGUARD engine is not set up for DJI yet.' },
+  ar: { nobridge: 'افتح هذه الصفحة في DJI Pilot 2: الخدمة السحابية > المنصة المفتوحة، ثم أدخل هذا العنوان.', signin: 'سجّل الدخول بحساب مشرف SOLGUARD',
+    email: 'البريد الإلكتروني', password: 'كلمة المرور', code: 'الرمز المكوّن من 6 أرقام', go: 'اربط الطائرة', link: 'اتصال مباشر بـ SOLGUARD',
+    routes: 'مهام SOLGUARD المعتمدة موجودة في مسارات الطيران، في المكتبة السحابية. افتح واحدة وتحقق منها ثم طِر بها من هنا.',
+    photos: 'تُرفع الصور إلى SOLGUARD تلقائيًا بعد الرحلة.', pilot: 'أنت من يقود الطائرة: SOLGUARD يراقب الموقع والبطارية فقط.',
+    out: 'تسجيل الخروج', close: 'إغلاق', expired: 'انتهت صلاحية تسجيل الدخول: سجّل الدخول مجددًا.', setup: 'محرك SOLGUARD هذا غير مُعدّ لـ DJI بعد.' },
+  fr: { nobridge: 'Ouvrez cette page dans DJI Pilot 2 : Cloud Service > Open Platform, puis saisissez cette adresse.', signin: 'Connectez-vous avec votre compte superviseur SOLGUARD',
+    email: 'E-mail', password: 'Mot de passe', code: 'Code à 6 chiffres', go: 'Connecter le drone', link: 'Liaison en direct avec SOLGUARD',
+    routes: 'Les missions SOLGUARD approuvées sont dans Flight Route, bibliothèque cloud. Ouvrez-en une, vérifiez-la, puis volez-la ici.',
+    photos: 'Les photos partent vers SOLGUARD toutes seules après le vol.', pilot: 'C’est vous qui pilotez : SOLGUARD suit seulement la position et la batterie.',
+    out: 'Se déconnecter', close: 'Fermer', expired: 'Votre connexion a expiré : reconnectez-vous.', setup: 'Ce moteur SOLGUARD n’est pas encore configuré pour DJI.' },
+  es: { nobridge: 'Abra esta página en DJI Pilot 2: Cloud Service > Open Platform, e introduzca esta dirección.', signin: 'Inicie sesión con su cuenta de supervisor de SOLGUARD',
+    email: 'Correo', password: 'Contraseña', code: 'Código de 6 cifras', go: 'Conectar el dron', link: 'Enlace en directo con SOLGUARD',
+    routes: 'Las misiones aprobadas de SOLGUARD están en Flight Route, biblioteca en la nube. Abra una, revísela y vuélela aquí.',
+    photos: 'Las fotos se suben solas a SOLGUARD después del vuelo.', pilot: 'Usted pilota el dron: SOLGUARD solo sigue la posición y la batería.',
+    out: 'Cerrar sesión', close: 'Cerrar', expired: 'Su sesión ha caducado: vuelva a iniciarla.', setup: 'Este motor SOLGUARD aún no está configurado para DJI.' },
+}
+let lang = localStorage.getItem('solguard-lang') || 'en'
+const $ = (id) => document.getElementById(id)
+const tr = (k) => (T[lang] || T.en)[k] || T.en[k]
+function paint() {
+  document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'
+  document.querySelectorAll('[data-t]').forEach((e) => { e.textContent = tr(e.dataset.t) }); $('lang').value = lang
+}
+$('lang').onchange = (e) => { lang = e.target.value; try { localStorage.setItem('solguard-lang', lang) } catch (_) {} paint() }
+paint()
+const bridge = window.djiBridge
+const parse = (r) => { try { return JSON.parse(r) } catch (_) { return { code: -1 } } }
+const fail = (m) => { $('err').textContent = m; $('err').hidden = false }
+window.onThing = (connected) => { $('mq').className = 'dot ' + (String(connected) === 'true' ? 'on' : 'off') }
+window.onWs = () => {}
+let boot = null
+
+async function start() {
+  if (!bridge) { $('nobridge').hidden = false; return }
+  const r = await fetch('/pilot/bootstrap')
+  if (!r.ok) { fail(tr('setup')); return }
+  boot = await r.json()
+  const v = parse(bridge.platformVerifyLicense(boot.appId, boot.appKey, boot.license))
+  if (v.code !== 0 || !parse(bridge.platformIsVerified()).data) { fail('DJI licence: ' + (v.message || 'not verified')); return }
+  bridge.platformSetWorkspaceId(boot.workspace)
+  bridge.platformSetInformation('SOLGUARD', 'SOLGUARD', 'Construction-site heat safety')
+  bridge.platformLoadComponent('api', JSON.stringify({ host: boot.apiHost, token: '' }))
+  const token = parse(bridge.apiGetToken()).data
+  if (token) {
+    const me = await fetch('/pilot/me', { headers: { 'x-auth-token': token } })
+    if (me.ok) { connect(token, await me.json()); return }
+  }
+  $('login').hidden = false
+}
+
+function connect(token, me) {
+  bridge.apiSetToken(token)
+  bridge.platformLoadComponent('api', JSON.stringify({ host: boot.apiHost, token }))
+  bridge.platformLoadComponent('thing', JSON.stringify({ host: me.mqtt.host, username: me.mqtt.username, password: me.mqtt.password, connectCallback: 'onThing' }))
+  bridge.platformLoadComponent('ws', JSON.stringify({ host: boot.wsHost, token, connectCallback: 'onWs' }))
+  bridge.platformLoadComponent('mission', JSON.stringify({}))
+  bridge.platformLoadComponent('media', JSON.stringify({ autoUploadPhoto: true, autoUploadPhotoType: 0, autoUploadVideo: false }))
+  $('login').hidden = true; $('err').hidden = true; $('ready').hidden = false
+  $('who').textContent = me.name
+}
+
+$('login').onsubmit = async (e) => {
+  e.preventDefault()
+  $('err').hidden = true
+  const r = await fetch('/pilot/login', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email: $('email').value, password: $('password').value, code: $('code').value || null }) })
+  const body = await r.json().catch(() => ({}))
+  if (r.status === 428) { $('codebox').hidden = false; return }
+  if (!r.ok) { fail(body.detail || r.statusText); return }
+  $('password').value = ''
+  connect(body.token, body)
+}
+$('logout').onclick = () => {
+  try { bridge.thingDisconnect(); bridge.apiSetToken('') } catch (_) {}
+  $('ready').hidden = true; $('login').hidden = false
+}
+$('close').onclick = () => bridge && bridge.platformStopSelf()
+start().catch((e) => fail(String(e)))
+</script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+{
+ "part_a_decision_accuracy": {
+  "site_conditions": {
+   "wbgt_c": [
+    20.0,
+    34.0,
+    0.5
+   ],
+   "acclimatized": [
+    false,
+    true
+   ],
+   "clothing": [
+    "work_clothes",
+    "double_layer_cloth",
+    "vapour_barrier"
+   ]
+  },
+  "m_rel_err_used_for_close_flag": "each method its own error (effort.REL_SD), as the central engine",
+  "datasets": {
+   "slade2021_walk_run_load": {
+    "camera_pose_speed (live method for walking)": {
+     "person_conditions": 143,
+     "m_mape_pct": 10.0,
+     "judgements": 24882,
+     "accuracy": 0.9782,
+     "missed_exceedance_rate": 0.0109,
+     "false_alarm_rate": 0.011,
+     "accuracy_within_3C_of_limit": 0.9041,
+     "judgements_within_3C": 5661,
+     "m_rel_err_for_close_flag": 0.1,
+     "wrong_answers_flagged_close_to_limit": 0.681,
+     "wrong_answers_flagged_with_fixed_10pct": 0.681,
+     "share_of_answers_flagged_close": 0.0413
+    },
+    "camera_speed_formula (Pandolf/ACSM)": {
+     "person_conditions": 143,
+     "m_mape_pct": 24.9,
+     "judgements": 24882,
+     "accuracy": 0.9152,
+     "missed_exceedance_rate": 0.0825,
+     "false_alarm_rate": 0.0022,
+     "accuracy_within_3C_of_limit": 0.7262,
+     "judgements_within_3C": 5661,
+     "m_rel_err_for_close_flag": 0.13,
+     "wrong_answers_flagged_close_to_limit": 0.276,
+     "wrong_answers_flagged_with_fixed_10pct": 0.226,
+     "share_of_answers_flagged_close": 0.0557
+    },
+    "fixed_moderate_300W (no measurement)": {
+     "person_conditions": 143,
+     "m_mape_pct": 30.8,
+     "judgements": 24882,
+     "accuracy": 0.9109,
+     "missed_exceedance_rate": 0.0778,
+     "false_alarm_rate": 0.0113,
+     "accuracy_within_3C_of_limit": 0.7301,
+     "judgements_within_3C": 5661,
+     "m_rel_err_for_close_flag": 0.3,
+     "wrong_answers_flagged_close_to_limit": 0.564,
+     "wrong_answers_flagged_with_fixed_10pct": 0.25,
+     "share_of_answers_flagged_close": 0.1494
+    }
+   },
+   "weee_sit_stand_cycle_treadmill": {
+    "wrist_imu (fallback when the camera does not see the worker)": {
+     "person_activities": 88,
+     "m_mape_pct": 33.8,
+     "judgements": 15312,
+     "accuracy": 0.9417,
+     "missed_exceedance_rate": 0.0245,
+     "false_alarm_rate": 0.0338,
+     "accuracy_within_3C_of_limit": 0.8255,
+     "judgements_within_3C": 4556,
+     "m_rel_err_for_close_flag": 0.38,
+     "wrong_answers_flagged_close_to_limit": 0.666,
+     "wrong_answers_flagged_with_fixed_10pct": 0.256,
+     "share_of_answers_flagged_close": 0.1788
+    },
+    "camera_activity_speed": {
+     "person_activities": 88,
+     "m_mape_pct": 30.8,
+     "judgements": 15312,
+     "accuracy": 0.9471,
+     "missed_exceedance_rate": 0.0208,
+     "false_alarm_rate": 0.0321,
+     "accuracy_within_3C_of_limit": 0.8576,
+     "judgements_within_3C": 4556,
+     "m_rel_err_for_close_flag": 0.2,
+     "wrong_answers_flagged_close_to_limit": 0.402,
+     "wrong_answers_flagged_with_fixed_10pct": 0.24,
+     "share_of_answers_flagged_close": 0.1036
+    },
+    "wrist_imu_and_camera": {
+     "person_activities": 88,
+     "m_mape_pct": 30.7,
+     "judgements": 15312,
+     "accuracy": 0.944,
+     "missed_exceedance_rate": 0.0246,
+     "false_alarm_rate": 0.0315,
+     "accuracy_within_3C_of_limit": 0.8343,
+     "judgements_within_3C": 4556,
+     "m_rel_err_for_close_flag": 0.2,
+     "wrong_answers_flagged_close_to_limit": 0.437,
+     "wrong_answers_flagged_with_fixed_10pct": 0.258,
+     "share_of_answers_flagged_close": 0.1032
+    },
+    "fixed_moderate_300W (no measurement)": {
+     "person_activities": 88,
+     "m_mape_pct": 143.0,
+     "judgements": 15312,
+     "accuracy": 0.8135,
+     "missed_exceedance_rate": 0.0316,
+     "false_alarm_rate": 0.1548,
+     "accuracy_within_3C_of_limit": 0.5845,
+     "judgements_within_3C": 4556,
+     "m_rel_err_for_close_flag": 0.3,
+     "wrong_answers_flagged_close_to_limit": 0.371,
+     "wrong_answers_flagged_with_fixed_10pct": 0.16,
+     "share_of_answers_flagged_close": 0.1494
+    }
+   }
+  }
+ },
+ "rules": "ATRiUM Agent 1 -> NIOSH workflow (what a correct trace must show)\n\nR1 activity_source  The activity comes from the fast path (X-CLIP appearance, else pose, else rules) every 2 s. When the\n   slow model (InternVL3 + LoRA) checked this worker in this minute, its answer is blended in: the minute's source then\n   starts with \"vlm+\". A minute with a slow check whose source does not start with \"vlm+\" ignored the slow model.\nR2 slow_triggers  Each slow check has one reason, in priority order: near_limit, unsure, changed, new, routine.\n   new: the worker's first check (since_last_s is null). Otherwise the time since the worker's previous check\n   (since_last_s) must be at least: near_limit 10 s, unsure 10 s, changed 5 s, routine 30 s.\n   unsure needs the fast path's top probability below 0.6 or its top two closer than 0.15.\nR3 m_method  M (W) for a minute the camera saw comes from a camera method: pose_speed_model, pandolf, garg or\n   activity_table, with this worker's body mass. \"register\" (a typical rate from the worker's register) or a workload\n   class is allowed only when neither camera nor wristband has data.\nR4 no_load_assumed  A carried load is never assumed: the camera cannot weigh it. load_kg must be null or 0 unless a\n   measured load is given; an invented load (e.g. 25 kg) breaks the rule.\nR5 limit_type  REL if the worker is acclimatized, RAL if not.\nR6 limit_value  RAL = 59.9 - 14.1 log10(M); REL = 56.7 - 11.5 log10(M); M below 100 W counts as 100 W. The limit must\n   match the M used, within 0.1 \u00b0C.\nR7 clothing_cav  WBGT_eff = WBGT_measured + CAV, with CAV (\u00b0C) from NIOSH 2016 Table 3-2: work_clothes 0,\n   cloth_coveralls 0, double_layer_cloth 3, sms_coveralls 0.5, polyolefin_coveralls 1, vapour_barrier 11.\nR8 decision_statement  below = WBGT_eff < limit; the statement says \"below\" or \"above\" accordingly and names the limit\n   (alert limit (RAL) or exposure limit (REL)).\nR9 uncertainty_flag  close_to_limit is true exactly when |limit - WBGT_eff| < slope x log10(1.10), slope 14.1 (RAL) or\n   11.5 (REL): the margin is within the shift caused by a 10 % error of M (0.58 \u00b0C RAL, 0.48 \u00b0C REL).\n",
+ "part_b_traces": {
+  "traces": 55,
+  "source": "live test stream (looping construction clip via MediaMTX), synthetic test workers",
+  "system_on_clean_traces": {
+   "activity_source": "55/55",
+   "slow_triggers": "55/55",
+   "m_method": "55/55",
+   "no_load_assumed": "55/55",
+   "limit_type": "55/55",
+   "limit_value": "55/55",
+   "clothing_cav": "55/55",
+   "decision_statement": "55/55",
+   "uncertainty_flag": "55/55"
+  },
+  "slow_check_reasons": {
+   "new": 27,
+   "unsure": 5
+  },
+  "activity_sources": {
+   "vlm+appearance": 47,
+   "appearance": 4,
+   "pose": 2,
+   "vlm+pose": 2
+  },
+  "m_methods": {
+   "activity_table": 55
+  },
+  "answers": {
+   "below": 27,
+   "above": 28,
+   "close_to_limit": 2
+  },
+  "rule_checker_on_labelled_set": {
+   "planted_errors_caught": "55/55",
+   "catch_rate": 1.0,
+   "clean_traces_passed": "55/55",
+   "clean_pass_rate": 1.0,
+   "rule_agreement": 1.0,
+   "per_rule": {
+    "activity_source": {
+     "tp": 5,
+     "fn": 0,
+     "tn": 105,
+     "fp": 0,
+     "recall": 1.0
+    },
+    "slow_triggers": {
+     "tp": 3,
+     "fn": 0,
+     "tn": 107,
+     "fp": 0,
+     "recall": 1.0
+    },
+    "m_method": {
+     "tp": 4,
+     "fn": 0,
+     "tn": 106,
+     "fp": 0,
+     "recall": 1.0
+    },
+    "no_load_assumed": {
+     "tp": 5,
+     "fn": 0,
+     "tn": 105,
+     "fp": 0,
+     "recall": 1.0
+    },
+    "limit_type": {
+     "tp": 9,
+     "fn": 0,
+     "tn": 101,
+     "fp": 0,
+     "recall": 1.0
+    },
+    "limit_value": {
+     "tp": 4,
+     "fn": 0,
+     "tn": 106,
+     "fp": 0,
+     "recall": 1.0
+    },
+    "clothing_cav": {
+     "tp": 9,
+     "fn": 0,
+     "tn": 101,
+     "fp": 0,
+     "recall": 1.0
+    },
+    "decision_statement": {
+     "tp": 7,
+     "fn": 0,
+     "tn": 103,
+     "fp": 0,
+     "recall": 1.0
+    },
+    "uncertainty_flag": {
+     "tp": 10,
+     "fn": 0,
+     "tn": 100,
+     "fp": 0,
+     "recall": 1.0
+    }
+   }
+  },
+  "planted_also_broke": {
+   "uncertainty_flag": [],
+   "no_load_assumed": [],
+   "activity_source": [],
+   "clothing_cav": [],
+   "m_method": [],
+   "limit_value": [],
+   "slow_triggers": [],
+   "limit_type": [],
+   "decision_statement": []
+  }
+ }
+}

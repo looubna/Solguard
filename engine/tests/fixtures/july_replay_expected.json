@@ -1,0 +1,92 @@
+{
+ "W01": {
+  "factors": [
+   "core_high_unacclimatized",
+   "heat_above_limit",
+   "heat_strain",
+   "iso7933_near_limit",
+   "midday_ban_work",
+   "over_acclimatization_step",
+   "recovery_insufficient",
+   "work_rest_exceeded"
+  ],
+  "level": 2,
+  "limit": "RAL",
+  "m_method": "register",
+  "position_source": "gps",
+  "privacy": [],
+  "rest_done": 0,
+  "rest_required": 30,
+  "signal": "ok",
+  "state": "work",
+  "status": "not_acclimatized",
+  "strain_reasons": [
+   "personal_limit"
+  ],
+  "watts": 342,
+  "wbgt": 26.8,
+  "what": "stop_rest"
+ },
+ "W02": {
+  "factors": [
+   "core_high_unacclimatized",
+   "heat_above_limit",
+   "heat_strain",
+   "hr_sustained_above_limit",
+   "iso7933_near_limit",
+   "over_acclimatization_step",
+   "recovery_insufficient",
+   "slow_hr_recovery",
+   "work_rest_exceeded"
+  ],
+  "level": 2,
+  "limit": "RAL",
+  "m_method": "default (very heavy: effort unknown)",
+  "position_source": "gps",
+  "privacy": [],
+  "rest_done": 0,
+  "rest_required": 43,
+  "signal": "ok",
+  "state": "work",
+  "status": "not_acclimatized",
+  "strain_reasons": [
+   "core_high",
+   "strain_build",
+   "forecast_limit"
+  ],
+  "watts": 429,
+  "wbgt": 26.7,
+  "what": "stop_rest"
+ },
+ "W03": {
+  "factors": [
+   "core_high_unacclimatized",
+   "heat_above_limit",
+   "heat_strain",
+   "hr_sustained_above_limit",
+   "iso7933_near_limit",
+   "midday_ban_work",
+   "over_acclimatization_step",
+   "recovery_insufficient",
+   "work_rest_exceeded"
+  ],
+  "level": 2,
+  "limit": "RAL",
+  "m_method": "default (very heavy: effort unknown)",
+  "position_source": "gps",
+  "privacy": [],
+  "rest_done": 0,
+  "rest_required": 43,
+  "signal": "ok",
+  "state": "work",
+  "status": "not_acclimatized",
+  "strain_reasons": [
+   "core_high",
+   "strain_build",
+   "forecast_limit"
+  ],
+  "watts": 520,
+  "wbgt": 26.8,
+  "what": "stop_rest"
+ }
+}

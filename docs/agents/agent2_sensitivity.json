@@ -1,0 +1,398 @@
+{
+ "baseline": {
+  "minute_state_accuracy": 0.9521,
+  "false_rested_rate": 0.0,
+  "false_rested_minutes": 0,
+  "rest_done_mae": 1.88,
+  "cool_rest_unconfirmed_min_per_hour": 3.85,
+  "unknown_share": 0.1605,
+  "unobservable_rest_counted": 0,
+  "shifts": 120,
+  "minutes": 27653
+ },
+ "runs": [
+  {
+   "threshold": "ACTIVE_STEPS_PER_MIN",
+   "factor": 0.5,
+   "value": "10",
+   "minute_state_accuracy": 0.9567,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.88,
+   "unknown_share": 0.1601,
+   "d_minute_state_accuracy": 0.0046,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.0,
+   "d_unknown_share": -0.0004
+  },
+  {
+   "threshold": "ACTIVE_STEPS_PER_MIN",
+   "factor": 1.5,
+   "value": "30",
+   "minute_state_accuracy": 0.9479,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.87,
+   "unknown_share": 0.161,
+   "d_minute_state_accuracy": -0.0042,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": -0.01,
+   "d_unknown_share": 0.0005
+  },
+  {
+   "threshold": "ACTIVE_SPEED_MPS",
+   "factor": 0.5,
+   "value": "0.25",
+   "minute_state_accuracy": 0.9521,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.88,
+   "unknown_share": 0.1352,
+   "d_minute_state_accuracy": 0.0,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.0,
+   "d_unknown_share": -0.0253
+  },
+  {
+   "threshold": "ACTIVE_SPEED_MPS",
+   "factor": 1.5,
+   "value": "0.75",
+   "minute_state_accuracy": 0.9521,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.88,
+   "unknown_share": 0.1607,
+   "d_minute_state_accuracy": 0.0,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.0,
+   "d_unknown_share": 0.0002
+  },
+  {
+   "threshold": "REST_MIN_CONF",
+   "factor": 0.5,
+   "value": "0.3",
+   "minute_state_accuracy": 0.9523,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 2.21,
+   "unknown_share": 0.142,
+   "d_minute_state_accuracy": 0.0002,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.33,
+   "d_unknown_share": -0.0185
+  },
+  {
+   "threshold": "REST_MIN_CONF",
+   "factor": 1.5,
+   "value": "0.9",
+   "minute_state_accuracy": 0.8989,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 4.4,
+   "unknown_share": 0.2016,
+   "d_minute_state_accuracy": -0.0532,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 2.52,
+   "d_unknown_share": 0.0411
+  },
+  {
+   "threshold": "SHADE_COOL",
+   "factor": 0.5,
+   "value": "0.25",
+   "minute_state_accuracy": 0.9521,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.88,
+   "unknown_share": 0.1605,
+   "d_minute_state_accuracy": 0.0,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.0,
+   "d_unknown_share": 0.0
+  },
+  {
+   "threshold": "SHADE_COOL",
+   "factor": 1.5,
+   "value": "0.75",
+   "minute_state_accuracy": 0.9521,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.88,
+   "unknown_share": 0.1605,
+   "d_minute_state_accuracy": 0.0,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.0,
+   "d_unknown_share": 0.0
+  },
+  {
+   "threshold": "HOLD_FIX",
+   "factor": 0.5,
+   "value": "0 days 00:05:00",
+   "minute_state_accuracy": 0.9521,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.88,
+   "unknown_share": 0.1605,
+   "d_minute_state_accuracy": 0.0,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.0,
+   "d_unknown_share": 0.0
+  },
+  {
+   "threshold": "HOLD_FIX",
+   "factor": 1.5,
+   "value": "0 days 00:15:00",
+   "minute_state_accuracy": 0.9521,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.88,
+   "unknown_share": 0.1605,
+   "d_minute_state_accuracy": 0.0,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.0,
+   "d_unknown_share": 0.0
+  },
+  {
+   "threshold": "ADEQUATE_MIN_FLOOR",
+   "factor": 0.5,
+   "value": "2",
+   "minute_state_accuracy": 0.9521,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.88,
+   "unknown_share": 0.1605,
+   "d_minute_state_accuracy": 0.0,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.0,
+   "d_unknown_share": 0.0
+  },
+  {
+   "threshold": "ADEQUATE_MIN_FLOOR",
+   "factor": 1.5,
+   "value": "8",
+   "minute_state_accuracy": 0.9521,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.88,
+   "unknown_share": 0.1605,
+   "d_minute_state_accuracy": 0.0,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.0,
+   "d_unknown_share": 0.0
+  },
+  {
+   "threshold": "REST_MAX_W",
+   "factor": 0.5,
+   "value": "100.0",
+   "minute_state_accuracy": 0.7592,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 8.02,
+   "unknown_share": 0.1511,
+   "d_minute_state_accuracy": -0.1929,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 6.14,
+   "d_unknown_share": -0.0094
+  },
+  {
+   "threshold": "REST_MAX_W",
+   "factor": 1.5,
+   "value": "300.0",
+   "minute_state_accuracy": 0.9425,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.68,
+   "unknown_share": 0.1606,
+   "d_minute_state_accuracy": -0.0096,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": -0.2,
+   "d_unknown_share": 0.0001
+  },
+  {
+   "threshold": "MIN_RECOVERY_RUN",
+   "factor": 0.5,
+   "value": "2",
+   "minute_state_accuracy": 0.9523,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.86,
+   "unknown_share": 0.1603,
+   "d_minute_state_accuracy": 0.0002,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": -0.02,
+   "d_unknown_share": -0.0002
+  },
+  {
+   "threshold": "MIN_RECOVERY_RUN",
+   "factor": 1.5,
+   "value": "4",
+   "minute_state_accuracy": 0.9508,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.96,
+   "unknown_share": 0.1616,
+   "d_minute_state_accuracy": -0.0013,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.08,
+   "d_unknown_share": 0.0011
+  },
+  {
+   "threshold": "FRESH_FIX",
+   "factor": 0.5,
+   "value": "0 days 00:01:00",
+   "minute_state_accuracy": 0.9521,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.88,
+   "unknown_share": 0.1605,
+   "d_minute_state_accuracy": 0.0,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.0,
+   "d_unknown_share": 0.0
+  },
+  {
+   "threshold": "FRESH_FIX",
+   "factor": 1.5,
+   "value": "0 days 00:03:00",
+   "minute_state_accuracy": 0.9521,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.88,
+   "unknown_share": 0.1605,
+   "d_minute_state_accuracy": 0.0,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.0,
+   "d_unknown_share": 0.0
+  },
+  {
+   "threshold": "TOLERANCE",
+   "factor": 0.5,
+   "value": "0.45",
+   "minute_state_accuracy": 0.9521,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.88,
+   "unknown_share": 0.1605,
+   "d_minute_state_accuracy": 0.0,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.0,
+   "d_unknown_share": 0.0
+  },
+  {
+   "threshold": "TOLERANCE",
+   "factor": 1.5,
+   "value": "1.35",
+   "minute_state_accuracy": 0.9521,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.88,
+   "unknown_share": 0.1605,
+   "d_minute_state_accuracy": 0.0,
+   "d_false_rested_minutes": 0,
+   "d_rest_done_mae": 0.0,
+   "d_unknown_share": 0.0
+  }
+ ],
+ "by_threshold": {
+  "ACTIVE_STEPS_PER_MIN": {
+   "source": "Tudor-Locke et al. 2018 (Br J Sports Med 52:776) cadence bands: 0 no movement, 1-19 incidental, 20-39 sporadic movement: 20 steps/min = the start of real movement",
+   "value": "20",
+   "max_change_rest_min": 0.01,
+   "max_change_accuracy": 0.0046,
+   "false_rested_minutes_max": 0,
+   "max_change_unknown_share": 0.0005
+  },
+  "ACTIVE_SPEED_MPS": {
+   "source": "no published source: set above the drift of a still wrist GPS and below slow walking (about 0.8 m/s)",
+   "value": "0.5",
+   "max_change_rest_min": 0.0,
+   "max_change_accuracy": 0.0,
+   "false_rested_minutes_max": 0,
+   "max_change_unknown_share": 0.0253
+  },
+  "REST_MIN_CONF": {
+   "source": "no published source: the same 0.6 the live cameras use for \"the fast model is unsure\" (workload/live.py)",
+   "value": "0.6",
+   "max_change_rest_min": 2.52,
+   "max_change_accuracy": 0.0532,
+   "false_rested_minutes_max": 0,
+   "max_change_unknown_share": 0.0411
+  },
+  "SHADE_COOL": {
+   "source": "no published source: half of the place in shadow (SOLWEIG shadow fraction)",
+   "value": "0.5",
+   "max_change_rest_min": 0.0,
+   "max_change_accuracy": 0.0,
+   "false_rested_minutes_max": 0,
+   "max_change_unknown_share": 0.0
+  },
+  "HOLD_FIX": {
+   "source": "no published source: a wrist GPS fix is trusted for 10 min (longer gaps: position unknown)",
+   "value": "0 days 00:10:00",
+   "max_change_rest_min": 0.0,
+   "max_change_accuracy": 0.0,
+   "false_rested_minutes_max": 0,
+   "max_change_unknown_share": 0.0
+  },
+  "ADEQUATE_MIN_FLOOR": {
+   "source": "Br\u00f6de & Kampmann 2019 (Ind Health 57:615): rest pauses of at least 5 min",
+   "value": "5",
+   "max_change_rest_min": 0.0,
+   "max_change_accuracy": 0.0,
+   "false_rested_minutes_max": 0,
+   "max_change_unknown_share": 0.0
+  },
+  "REST_MAX_W": {
+   "source": "ACGIH TLV metabolic classes: rest about 115 W, light about 180 W (70 kg); above 200 W a minute is work. Wrist effort has about 38 % error, so the line sits above \"light\"",
+   "value": "200.0",
+   "max_change_rest_min": 6.14,
+   "max_change_accuracy": 0.1929,
+   "false_rested_minutes_max": 0,
+   "max_change_unknown_share": 0.0094
+  },
+  "MIN_RECOVERY_RUN": {
+   "source": "Br\u00f6de & Kampmann 2019: rest pauses of at least 5 min; 3 min is the shortest stretch counted",
+   "value": "3",
+   "max_change_rest_min": 0.08,
+   "max_change_accuracy": 0.0013,
+   "false_rested_minutes_max": 0,
+   "max_change_unknown_share": 0.0011
+  },
+  "FRESH_FIX": {
+   "source": "no published source: a cool spot is proven by a GPS fix at most 2 min old",
+   "value": "0 days 00:02:00",
+   "max_change_rest_min": 0.0,
+   "max_change_accuracy": 0.0,
+   "false_rested_minutes_max": 0,
+   "max_change_unknown_share": 0.0
+  },
+  "TOLERANCE": {
+   "source": "no published source: 90 % of the rest needed counts as done (minute steps at work/rest changes)",
+   "value": "0.9",
+   "max_change_rest_min": 0.0,
+   "max_change_accuracy": 0.0,
+   "false_rested_minutes_max": 0,
+   "max_change_unknown_share": 0.0
+  }
+ },
+ "priority": [
+  "REST_MAX_W",
+  "REST_MIN_CONF",
+  "MIN_RECOVERY_RUN",
+  "ACTIVE_STEPS_PER_MIN",
+  "ACTIVE_SPEED_MPS",
+  "SHADE_COOL",
+  "HOLD_FIX",
+  "ADEQUATE_MIN_FLOOR",
+  "FRESH_FIX",
+  "TOLERANCE"
+ ],
+ "other_thresholds": {
+  "NIOSH category 1 (25.6 \u00b0C WBGT)": "NIOSH 2016 Criteria document, Table 8-1 / ACGIH TLV: below it no work/rest is needed",
+  "EXPOSURE_RADIUS_M = 4 m (analysis_api)": "GPS.gov: a phone GPS is usually within 4.9 m under open sky; a wrist GPS is no better. Not varied here (the generated heat has no edges finer than 40 m)",
+  "COOLED_RADIUS_M = 8 m (analysis_api)": "no published source: one marked point covers about a room or a container"
+ },
+ "before_after": {
+  "before": {
+   "minute_state_accuracy": 0.8707,
+   "false_rested_rate": 0.0632,
+   "false_rested_minutes": 2431,
+   "rest_done_mae": 6.79,
+   "cool_rest_unconfirmed_min_per_hour": 3.91,
+   "unknown_share": 0.118,
+   "unobservable_rest_counted": 1190,
+   "shifts": 200,
+   "minutes": 46929
+  },
+  "after": {
+   "minute_state_accuracy": 0.9563,
+   "false_rested_rate": 0.0,
+   "false_rested_minutes": 0,
+   "rest_done_mae": 1.87,
+   "cool_rest_unconfirmed_min_per_hour": 3.91,
+   "unknown_share": 0.1647,
+   "unobservable_rest_counted": 0,
+   "shifts": 200,
+   "minutes": 46929
+  }
+ }
+}

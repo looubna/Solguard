@@ -1,0 +1,263 @@
+{
+ "site": "site-8f0a",
+ "pictures": "6 rendered camera views, 1280x720, degraded (light, colour, blur, noise, JPEG, lens bend)",
+ "matcher": "ALIKED + LightGlue (kornia)",
+ "rows": [
+  {
+   "camera": 0,
+   "mode": "pin",
+   "true": {
+    "height_m": 9.0,
+    "fov": 87.5,
+    "pitch": -39.6,
+    "k1": -0.013
+   },
+   "status": "weak",
+   "reason": "zoom uncertain (matched points at similar distances)",
+   "seconds": 67.2,
+   "tried": 144,
+   "position_error_m": 0.09,
+   "rotation_error_deg": 0.21,
+   "fov_error_deg": 0.4,
+   "inliers": 292,
+   "reported_ground_error_m": 0.21,
+   "ground_error_m": 0.07
+  },
+  {
+   "camera": 0,
+   "mode": "no_pin",
+   "true": {
+    "height_m": 9.0,
+    "fov": 87.5,
+    "pitch": -39.6,
+    "k1": -0.013
+   },
+   "status": "weak",
+   "reason": "zoom uncertain (matched points at similar distances)",
+   "seconds": 213.7,
+   "tried": 384,
+   "position_error_m": 0.27,
+   "rotation_error_deg": 0.15,
+   "fov_error_deg": 0.5,
+   "inliers": 272,
+   "reported_ground_error_m": 0.21,
+   "ground_error_m": 0.13
+  },
+  {
+   "camera": 1,
+   "mode": "pin",
+   "true": {
+    "height_m": 15.9,
+    "fov": 87.6,
+    "pitch": -16.6,
+    "k1": -0.15
+   },
+   "status": "weak",
+   "reason": "another camera position 18 m away fits almost as well (101 points)",
+   "seconds": 92.5,
+   "tried": 144,
+   "position_error_m": 0.27,
+   "rotation_error_deg": 0.06,
+   "fov_error_deg": 0.3,
+   "inliers": 99,
+   "reported_ground_error_m": 0.85,
+   "ground_error_m": 0.32
+  },
+  {
+   "camera": 1,
+   "mode": "no_pin",
+   "true": {
+    "height_m": 15.9,
+    "fov": 87.6,
+    "pitch": -16.6,
+    "k1": -0.15
+   },
+   "status": "weak",
+   "reason": "another camera position 31 m away fits almost as well (121 points)",
+   "seconds": 7060.4,
+   "tried": 384,
+   "position_error_m": 0.22,
+   "rotation_error_deg": 0.09,
+   "fov_error_deg": 0.5,
+   "inliers": 98,
+   "reported_ground_error_m": 0.79,
+   "ground_error_m": 0.28
+  },
+  {
+   "camera": 2,
+   "mode": "pin",
+   "true": {
+    "height_m": 5.5,
+    "fov": 89.5,
+    "pitch": -35.6,
+    "k1": -0.069
+   },
+   "status": "ok",
+   "reason": null,
+   "seconds": 3687.8,
+   "tried": 144,
+   "position_error_m": 2.58,
+   "rotation_error_deg": 2.65,
+   "fov_error_deg": 7.0,
+   "inliers": 60,
+   "reported_ground_error_m": 0.15,
+   "ground_error_m": 1.19
+  },
+  {
+   "camera": 2,
+   "mode": "no_pin",
+   "true": {
+    "height_m": 5.5,
+    "fov": 89.5,
+    "pitch": -35.6,
+    "k1": -0.069
+   },
+   "status": "ok",
+   "reason": null,
+   "seconds": 12781.4,
+   "tried": 384,
+   "position_error_m": 0.32,
+   "rotation_error_deg": 0.72,
+   "fov_error_deg": 0.6,
+   "inliers": 58,
+   "reported_ground_error_m": 0.14,
+   "ground_error_m": 0.25
+  },
+  {
+   "camera": 3,
+   "mode": "pin",
+   "true": {
+    "height_m": 11.3,
+    "fov": 81.8,
+    "pitch": -36.9,
+    "k1": -0.053
+   },
+   "status": "ok",
+   "reason": null,
+   "seconds": 91.0,
+   "tried": 144,
+   "position_error_m": 0.88,
+   "rotation_error_deg": 1.21,
+   "fov_error_deg": 2.8,
+   "inliers": 47,
+   "reported_ground_error_m": 0.06,
+   "ground_error_m": 0.19
+  },
+  {
+   "camera": 3,
+   "mode": "no_pin",
+   "true": {
+    "height_m": 11.3,
+    "fov": 81.8,
+    "pitch": -36.9,
+    "k1": -0.053
+   },
+   "status": "weak",
+   "reason": "only 19 matching points; zoom uncertain (matched points at similar distances)",
+   "seconds": 245.2,
+   "tried": 384,
+   "position_error_m": 3.29,
+   "rotation_error_deg": 2.93,
+   "fov_error_deg": 6.8,
+   "inliers": 19,
+   "reported_ground_error_m": 0.1,
+   "ground_error_m": 0.65
+  },
+  {
+   "camera": 4,
+   "mode": "pin",
+   "true": {
+    "height_m": 10.8,
+    "fov": 82.4,
+    "pitch": -15.5,
+    "k1": -0.052
+   },
+   "status": "ok",
+   "reason": null,
+   "seconds": 106.2,
+   "tried": 144,
+   "position_error_m": 0.11,
+   "rotation_error_deg": 0.06,
+   "fov_error_deg": 0.1,
+   "inliers": 221,
+   "reported_ground_error_m": 0.32,
+   "ground_error_m": 0.08
+  },
+  {
+   "camera": 4,
+   "mode": "no_pin",
+   "true": {
+    "height_m": 10.8,
+    "fov": 82.4,
+    "pitch": -15.5,
+    "k1": -0.052
+   },
+   "status": "ok",
+   "reason": null,
+   "seconds": 248.4,
+   "tried": 384,
+   "position_error_m": 0.05,
+   "rotation_error_deg": 0.02,
+   "fov_error_deg": 0.1,
+   "inliers": 204,
+   "reported_ground_error_m": 0.34,
+   "ground_error_m": 0.08
+  },
+  {
+   "camera": 5,
+   "mode": "pin",
+   "true": {
+    "height_m": 10.8,
+    "fov": 76.0,
+    "pitch": -22.0,
+    "k1": -0.103
+   },
+   "status": "ok",
+   "reason": null,
+   "seconds": 106.7,
+   "tried": 144,
+   "position_error_m": 0.5,
+   "rotation_error_deg": 0.09,
+   "fov_error_deg": 0.2,
+   "inliers": 164,
+   "reported_ground_error_m": 0.4,
+   "ground_error_m": 0.36
+  },
+  {
+   "camera": 5,
+   "mode": "no_pin",
+   "true": {
+    "height_m": 10.8,
+    "fov": 76.0,
+    "pitch": -22.0,
+    "k1": -0.103
+   },
+   "status": "ok",
+   "reason": null,
+   "seconds": 256.0,
+   "tried": 384,
+   "position_error_m": 0.18,
+   "rotation_error_deg": 0.07,
+   "fov_error_deg": 0.2,
+   "inliers": 186,
+   "reported_ground_error_m": 0.48,
+   "ground_error_m": 0.07
+  }
+ ],
+ "pin": {
+  "cameras": 6,
+  "passed": 4,
+  "weak": 2,
+  "failed": 0,
+  "ground_error_m_median": 0.26,
+  "seconds_median": 99.3
+ },
+ "no_pin": {
+  "cameras": 6,
+  "passed": 3,
+  "weak": 3,
+  "failed": 0,
+  "ground_error_m_median": 0.19,
+  "seconds_median": 252.2
+ }
+}

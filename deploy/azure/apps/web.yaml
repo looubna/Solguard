@@ -1,0 +1,16 @@
+# Dashboard (public HTTPS address) + proxy to the engine.
+location: ${LOCATION}
+properties:
+  managedEnvironmentId: ${ENV_ID}
+  configuration:
+    activeRevisionsMode: Single
+    ingress: {external: true, targetPort: 80, transport: auto}
+    registries: [{server: ${ACR}.azurecr.io, username: ${ACR}, passwordSecretRef: acr-pw}]
+    secrets: [{name: acr-pw, value: "${ACR_PW}"}]
+  template:
+    containers:
+      - name: web
+        image: ${ACR}.azurecr.io/web:${TAG}
+        resources: {cpu: 0.25, memory: 0.5Gi}
+        env: [{name: ENGINE_URL, value: "http://engine"}]
+    scale: {minReplicas: 1, maxReplicas: 1}

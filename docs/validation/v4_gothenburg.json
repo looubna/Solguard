@@ -1,0 +1,114 @@
+{
+ "title": "Gothenburg (SOLWEIG authors' field data): 3 sites, 7 days",
+ "reference": "Six-directional Tmrt measured at one station per site (Lindberg et al. 2008; Lindberg & Grimmond 2011), from github.com/UMEP-dev/solweig tests/validation",
+ "tool": "UMEP SOLWEIG (QGIS processing), the dashboard pipeline step, pre-Agent-5 settings",
+ "byDay": {
+  "v4-KR-20051007": {
+   "n": 12,
+   "rmse": 6.61,
+   "mae": 5.3,
+   "bias": 2.65,
+   "maxAbs": 15.33,
+   "r2": 0.33
+  },
+  "v4-GA-20051011": {
+   "n": 12,
+   "rmse": 3.93,
+   "mae": 2.36,
+   "bias": -0.43,
+   "maxAbs": 12.25,
+   "r2": 0.93
+  },
+  "v4-GA-20060726": {
+   "n": 16,
+   "rmse": 4.84,
+   "mae": 4.08,
+   "bias": 1.89,
+   "maxAbs": 9.9,
+   "r2": 0.88
+  },
+  "v4-GA-20060801": {
+   "n": 15,
+   "rmse": 2.93,
+   "mae": 2.53,
+   "bias": 1.45,
+   "maxAbs": 6.33,
+   "r2": 0.97
+  },
+  "v4-GVC-20100707": {
+   "n": 11,
+   "rmse": 4.1,
+   "mae": 2.73,
+   "bias": 0.99,
+   "maxAbs": 11.45,
+   "r2": 0.86
+  },
+  "v4-GVC-20100710": {
+   "n": 7,
+   "rmse": 4.71,
+   "mae": 4.49,
+   "bias": 4.49,
+   "maxAbs": 5.83,
+   "r2": -1.91
+  },
+  "v4-GVC-20100712": {
+   "n": 12,
+   "rmse": 7.23,
+   "mae": 5.87,
+   "bias": 3.01,
+   "maxAbs": 14.65,
+   "r2": 0.19
+  }
+ },
+ "bySite": {
+  "KR": {
+   "days": 1,
+   "rmseRange": [
+    6.61,
+    6.61
+   ]
+  },
+  "GA": {
+   "days": 3,
+   "rmseRange": [
+    2.93,
+    4.84
+   ]
+  },
+  "GVC": {
+   "days": 3,
+   "rmseRange": [
+    4.1,
+    7.23
+   ]
+  }
+ },
+ "all": {
+  "n": 85,
+  "rmse": 5.06,
+  "mae": 3.85,
+  "bias": 1.85,
+  "maxAbs": 15.33,
+  "r2": 0.89
+ },
+ "authorsRun": {
+  "KR": [
+   6.5,
+   6.5
+  ],
+  "GA": [
+   3.3,
+   4.9
+  ],
+  "GVC": [
+   3.6,
+   6.9
+  ]
+ },
+ "assumptions": [
+  "met files shifted +1 h (met_clock.py of the source repository)",
+  "CET (UTC+1), hour-ending",
+  "tree crowns from CDSM placed on open ground; land cover mapped to the dashboard materials"
+ ],
+ "generated": "2026-11-17"
+}

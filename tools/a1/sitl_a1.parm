@@ -1,0 +1,7 @@
+# Test A1 simulator settings, loaded after ArduPilot's default copter.parm and engine/flight/sitl_camera.parm (camera
+# on output 9, one on-board log per flight).
+# Battery: a 5 Ah pack in the simulator so the remaining charge is meaningful (no failsafe action configured).
+BATT_CAPACITY    5000
+SIM_BATT_CAP_AH  5
+# Flat synthetic site: no terrain database needed.
+TERRAIN_ENABLE   0

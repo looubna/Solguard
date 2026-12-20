@@ -1,0 +1,151 @@
+{
+ "setup": {
+  "people": 20,
+  "calibrationTrials": 20,
+  "laterTrials": 78,
+  "calibration": "each person's first trial (lowest condition number)"
+ },
+ "errorsOnLaterTrials": {
+  "ECTemp": {
+   "before": {
+    "n": 5582,
+    "rmse": 0.343,
+    "bias": -0.06,
+    "loa95": [
+     -0.72,
+     0.6
+    ],
+    "within03pct": 70.3
+   },
+   "after": {
+    "n": 5582,
+    "rmse": 0.328,
+    "bias": -0.063,
+    "loa95": [
+     -0.69,
+     0.57
+    ],
+    "within03pct": 64.4
+   },
+   "personShareOfError": 0.341
+  },
+  "core-now model": {
+   "before": {
+    "n": 5582,
+    "rmse": 0.306,
+    "bias": -0.022,
+    "loa95": [
+     -0.62,
+     0.58
+    ],
+    "within03pct": 72.9
+   },
+   "after": {
+    "n": 5582,
+    "rmse": 0.326,
+    "bias": -0.029,
+    "loa95": [
+     -0.67,
+     0.61
+    ],
+    "within03pct": 70.3
+   },
+   "personShareOfError": 0.253
+  },
+  "15-min forecast": {
+   "before": {
+    "n": 5582,
+    "rmse": 0.323,
+    "bias": -0.027,
+    "loa95": [
+     -0.66,
+     0.6
+    ],
+    "within03pct": 67.9
+   },
+   "after": {
+    "n": 5582,
+    "rmse": 0.383,
+    "bias": -0.07,
+    "loa95": [
+     -0.81,
+     0.67
+    ],
+    "within03pct": 60.9
+   },
+   "personShareOfError": 0.229
+  }
+ },
+ "offsets": {
+  "ect": {
+   "median": -0.02,
+   "min": -0.54,
+   "max": 0.31,
+   "spread": 0.24
+  },
+  "now": {
+   "median": -0.02,
+   "min": -0.5,
+   "max": 0.39,
+   "spread": 0.23
+  },
+  "fc": {
+   "median": -0.08,
+   "min": -0.69,
+   "max": 0.6,
+   "spread": 0.28
+  }
+ },
+ "offsetStabilityBetweenTrialsC": {
+  "median": 0.21,
+  "max": 0.38
+ },
+ "endOfBreakCheck38": {
+  "before": {
+   "rests": 70,
+   "judged": 66,
+   "wrongRecoveredCore38": 5,
+   "wrongRecovered": 8,
+   "lengthenedNeedlessly": 12,
+   "hotRests": 27,
+   "notRecovered": 31
+  },
+  "after": {
+   "rests": 70,
+   "judged": 66,
+   "wrongRecoveredCore38": 4,
+   "wrongRecovered": 7,
+   "lengthenedNeedlessly": 13,
+   "hotRests": 27,
+   "notRecovered": 31
+  }
+ },
+ "stopWorkTwoStep": {
+  "before": {
+   "eventTrials": 29,
+   "caught": 23,
+   "caughtPct": 79.3,
+   "medianLeadMin": 10.0,
+   "p10LeadMin": 4.2,
+   "falsePerHour": 0.255,
+   "forNothingPerHour": 0.01,
+   "forNothing": 1,
+   "nearMiss": 24,
+   "warnedCaught": 28,
+   "warnedMedianLeadMin": 24.5
+  },
+  "after": {
+   "eventTrials": 29,
+   "caught": 20,
+   "caughtPct": 69.0,
+   "medianLeadMin": 14.5,
+   "p10LeadMin": 0.9,
+   "falsePerHour": 0.204,
+   "forNothingPerHour": 0.01,
+   "forNothing": 1,
+   "nearMiss": 19,
+   "warnedCaught": 25,
+   "warnedMedianLeadMin": 27.0
+  }
+ }
+}

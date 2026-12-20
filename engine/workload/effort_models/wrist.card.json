@@ -1,0 +1,44 @@
+{
+ "name": "wrist",
+ "inputs": [
+  "enmo",
+  "mag_sd",
+  "mag_p10",
+  "mag_p90",
+  "sd_x",
+  "sd_y",
+  "sd_z",
+  "cadence",
+  "cadence_power",
+  "age",
+  "male",
+  "weight",
+  "height"
+ ],
+ "units": {
+  "enmo, mag_*, sd_*": "g (accelerometer magnitude, 30 s window)",
+  "cadence": "cycles/min",
+  "age": "years",
+  "male": "1/0",
+  "weight": "kg",
+  "height": "cm"
+ },
+ "data": "WEEE, Gashi et al. 2022, Sci Data 9:537 (doi:10.5281/zenodo.6420886), 17 people: sit, stand, cycle, treadmill",
+ "licence": "CC BY 4.0",
+ "reference": "gas analyser (VO2 Master)",
+ "windows": 602,
+ "test": "leave one person out",
+ "mae_w": 79.2,
+ "mape_pct": 37.6,
+ "valid_for": "backup when the camera cannot see the worker; about 38 % error",
+ "trained": "2026-11-07",
+ "params": {
+  "n_estimators": 400,
+  "max_depth": 3,
+  "learning_rate": 0.05,
+  "subsample": 0.8,
+  "colsample_bytree": 0.8,
+  "min_child_weight": 3,
+  "random_state": 0
+ }
+}

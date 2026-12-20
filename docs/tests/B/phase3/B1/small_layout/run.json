@@ -1,0 +1,283 @@
+{
+ "test": "B1",
+ "at": "2026-11-18T08:15:17+00:00",
+ "dataset": {
+  "id": "syn-b1-small_layout",
+  "validation_type": "synthetic"
+ },
+ "validationType": "synthetic",
+ "label": "SYNTHETIC software validation: not a measurement of real-world accuracy",
+ "software": {
+  "twinvalSha256": "062c3843013fab05",
+  "files": [
+   "twinval/__init__.py",
+   "twinval/api.py",
+   "twinval/b1_gcp.py",
+   "twinval/b2_heights.py",
+   "twinval/b3_camera.py",
+   "twinval/b4_materials.py",
+   "twinval/common.py",
+   "twinval/messages.py",
+   "twinval/quality.py",
+   "heatsim/materials.py",
+   "workload/camreg.py"
+  ]
+ },
+ "config": {
+  "h_rmse_gsd_factor": 3.0,
+  "v_rmse_m": 0.1,
+  "min_check_points": 4,
+  "search_radius_m": 3.0,
+  "gsd_m": null
+ },
+ "rules": [
+  {
+   "rule": "B1-H1",
+   "text": "enough independent check points (>= min_check_points) found in the orthophoto, else INCONCLUSIVE",
+   "status": "PASS",
+   "why": "5 check points",
+   "numbers": {
+    "n": 5
+   }
+  },
+  {
+   "rule": "B1-H2",
+   "text": "horizontal RMSE of the check points <= h_rmse_gsd_factor x GSD, else FAIL",
+   "status": "PASS",
+   "why": "horizontal RMSE 0.016 m <= 0.300 m (3 x GSD 0.100 m)",
+   "numbers": {
+    "rmse_m": 0.0159,
+    "limit_m": 0.30000000000000004
+   }
+  },
+  {
+   "rule": "B1-V0",
+   "text": "vertical datums of survey and DSM known and equal (or a geoid separation given), else INCONCLUSIVE",
+   "status": "PASS",
+   "why": "survey and DSM both EGM96",
+   "numbers": {}
+  },
+  {
+   "rule": "B1-V1",
+   "text": "a vertical threshold is set (v_rmse_m), else INCONCLUSIVE (pending field requirements)",
+   "status": "PASS",
+   "why": "threshold 0.1 m set",
+   "numbers": {}
+  },
+  {
+   "rule": "B1-V2",
+   "text": "vertical RMSE of the check points <= v_rmse_m, else FAIL",
+   "status": "PASS",
+   "why": "vertical RMSE 0.011 m <= 0.1 m",
+   "numbers": {
+    "rmse_m": 0.0115,
+    "limit_m": 0.1
+   }
+  }
+ ],
+ "verdict": "PASS",
+ "metrics": {
+  "gsd_m": 0.1,
+  "check_points": 5,
+  "check_found": 5,
+  "control_points": 5,
+  "control_found": 5,
+  "horizontal": {
+   "n": 5,
+   "mean": 0.0144,
+   "rmse": 0.0159,
+   "median": 0.0123,
+   "maxAbs": 0.0247,
+   "meanE": -0.0059,
+   "meanN": 0.0053
+  },
+  "vertical": {
+   "n": 5,
+   "mean": -0.0025,
+   "rmse": 0.0115,
+   "median": -0.0005,
+   "maxAbs": 0.016,
+   "bias": -0.0025
+  },
+  "control_residuals": {
+   "horizontal": {
+    "n": 5,
+    "mean": 0.0204,
+    "rmse": 0.0243,
+    "median": 0.0207,
+    "maxAbs": 0.0401
+   },
+   "vertical": {
+    "n": 5,
+    "mean": -0.0074,
+    "rmse": 0.0268,
+    "median": -0.0165,
+    "maxAbs": 0.0401
+   }
+  },
+  "horizontal_verdict": "PASS",
+  "vertical_verdict": "PASS"
+ },
+ "measurements": [
+  {
+   "id": "GCP1",
+   "role": "control",
+   "survey_E": 330052.1734,
+   "survey_N": 2776052.4035,
+   "survey_z": 13.6413,
+   "found": true,
+   "product_E": 330052.1719345093,
+   "product_N": 2776052.4071037294,
+   "product_z": 13.619537353515625,
+   "dE": -0.0014654907281510532,
+   "dN": 0.0036037294194102287,
+   "dH": 0.003890312172900716,
+   "dZ": -0.021762646484374315
+  },
+  {
+   "id": "GCP2",
+   "role": "control",
+   "survey_E": 330068.1488,
+   "survey_N": 2776051.3452,
+   "survey_z": 13.7385,
+   "found": true,
+   "product_E": 330068.16749916074,
+   "product_N": 2776051.3541194918,
+   "product_z": 13.778604507446289,
+   "dE": 0.018699160718824714,
+   "dN": 0.008919491898268461,
+   "dH": 0.020717527538577425,
+   "dZ": 0.040104507446288906
+  },
+  {
+   "id": "GCP3",
+   "role": "control",
+   "survey_E": 330068.4309,
+   "survey_N": 2776068.2313,
+   "survey_z": 14.1627,
+   "found": true,
+   "product_E": 330068.4546962738,
+   "product_N": 2776068.2153266906,
+   "product_z": 14.127643585205078,
+   "dE": 0.023796273802872747,
+   "dN": -0.01597330952063203,
+   "dH": 0.028660238379036584,
+   "dZ": -0.035056414794921054
+  },
+  {
+   "id": "GCP4",
+   "role": "control",
+   "survey_E": 330051.7384,
+   "survey_N": 2776068.2679,
+   "survey_z": 13.6956,
+   "found": true,
+   "product_E": 330051.7103084564,
+   "product_N": 2776068.296508026,
+   "product_z": 13.679109573364258,
+   "dE": -0.028091543586924672,
+   "dN": 0.02860802598297596,
+   "dH": 0.04009431345887739,
+   "dZ": -0.01649042663574285
+  },
+  {
+   "id": "GCP5",
+   "role": "control",
+   "survey_E": 330060.1949,
+   "survey_N": 2776060.6341,
+   "survey_z": 13.8129,
+   "found": true,
+   "product_E": 330060.1932926178,
+   "product_N": 2776060.642790985,
+   "product_z": 13.809006690979004,
+   "dE": -0.0016073822043836117,
+   "dN": 0.008690984919667244,
+   "dH": 0.008838376345508974,
+   "dZ": -0.003893309020996938
+  },
+  {
+   "id": "GCP6",
+   "role": "check",
+   "survey_E": 330054.0199,
+   "survey_N": 2776061.2666,
+   "survey_z": 13.6723,
+   "found": true,
+   "product_E": 330054.0198295594,
+   "product_N": 2776061.2789295195,
+   "product_z": 13.683506965637207,
+   "dE": -7.044064113870263e-05,
+   "dN": 0.012329519260674715,
+   "dH": 0.012329720478716166,
+   "dZ": 0.011206965637207134
+  },
+  {
+   "id": "GCP7",
+   "role": "check",
+   "survey_E": 330065.6349,
+   "survey_N": 2776058.9254,
+   "survey_z": 13.8738,
+   "found": true,
+   "product_E": 330065.62799797056,
+   "product_N": 2776058.9180221558,
+   "product_z": 13.87333869934082,
+   "dE": -0.0069020294467918575,
+   "dN": -0.007377844303846359,
+   "dH": 0.010102999408897344,
+   "dZ": -0.0004613006591789315
+  },
+  {
+   "id": "GCP8",
+   "role": "check",
+   "survey_E": 330059.7562,
+   "survey_N": 2776066.302,
+   "survey_z": 13.8931,
+   "found": true,
+   "product_E": 330059.76202125545,
+   "product_N": 2776066.299791336,
+   "product_z": 13.900786399841309,
+   "dE": 0.00582125544315204,
+   "dN": -0.002208664081990719,
+   "dH": 0.006226171533254056,
+   "dZ": 0.007686399841308145
+  },
+  {
+   "id": "GCP9",
+   "role": "check",
+   "survey_E": 330061.024,
+   "survey_N": 2776053.8306,
+   "survey_z": 13.7228,
+   "found": true,
+   "product_E": 330061.01421623235,
+   "product_N": 2776053.8533042907,
+   "product_z": 13.70678997039795,
+   "dE": -0.009783767629414797,
+   "dN": 0.022704290691763163,
+   "dH": 0.024722599475833204,
+   "dZ": -0.016010029602050224
+  },
+  {
+   "id": "GCP10",
+   "role": "check",
+   "survey_E": 330063.6229,
+   "survey_N": 2776063.8793,
+   "survey_z": 13.9541,
+   "found": true,
+   "product_E": 330063.60414619447,
+   "product_N": 2776063.880586624,
+   "product_z": 13.939205169677734,
+   "dE": -0.01875380554702133,
+   "dN": 0.0012866239994764328,
+   "dH": 0.018797888812617142,
+   "dZ": -0.014894830322266017
+  }
+ ],
+ "warnings": [
+  "small layout: the targets enclose 2 % of the mapped area; errors elsewhere are not tested",
+  "check point GCP6 is 6.2 m from a control point (< 0.3 x the site's target spacing 38 m): it tests little beyond that control point",
+  "check point GCP7 is 5.7 m from a control point (< 0.3 x the site's target spacing 38 m): it tests little beyond that control point",
+  "check point GCP8 is 5.7 m from a control point (< 0.3 x the site's target spacing 38 m): it tests little beyond that control point",
+  "check point GCP9 is 6.9 m from a control point (< 0.3 x the site's target spacing 38 m): it tests little beyond that control point",
+  "check point GCP10 is 4.7 m from a control point (< 0.3 x the site's target spacing 38 m): it tests little beyond that control point",
+  "known limit: if two check-point labels were exchanged in the survey file, this cannot be detected"
+ ],
+ "errors": []
+}

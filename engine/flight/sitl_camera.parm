@@ -1,0 +1,7 @@
+# SOLGUARD's simulator settings on top of ArduPilot's default copter.parm (used by make sitl, flight/sitl.py and Test A1).
+# A servo-triggered camera on output 9, so a mission's camera-trigger commands fire and are logged (CAM in the
+# on-board log, CAMERA_FEEDBACK in telemetry). ArduPilot's default (CAM1_TYPE 0) triggers nothing.
+CAM1_TYPE        1
+SERVO9_FUNCTION  10
+# On-board log only while armed: one log per flight.
+LOG_DISARMED     0

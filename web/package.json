@@ -1,0 +1,38 @@
+{
+  "name": "site-heat-dashboard",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "5.2.8",
+    "@geoman-io/leaflet-geoman-free": "2.17.0",
+    "katex": "^0.16.11",
+    "leaflet": "1.9.4",
+    "lucide-react": "0.454.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "recharts": "2.13.0",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@types/geojson": "7946.0.14",
+    "@types/katex": "^0.16.7",
+    "@types/leaflet": "1.9.12",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "0.169.0",
+    "@vitejs/plugin-react": "4.3.3",
+    "autoprefixer": "10.4.20",
+    "playwright-core": "1.48.2",
+    "postcss": "8.4.47",
+    "tailwindcss": "3.4.14",
+    "typescript": "5.6.3",
+    "vite": "5.4.10",
+    "vitest": "2.1.4"
+  }
+}

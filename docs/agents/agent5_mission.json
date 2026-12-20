@@ -1,0 +1,466 @@
+{
+ "generated": "2026-11-17T16:11:14",
+ "person": {
+  "met": 1.3745704467353952,
+  "clo": 0.9,
+  "age": 35,
+  "weight": 75,
+  "height": 1.8,
+  "position": "standing"
+ },
+ "datasets": {
+  "V1": {
+   "place": "open asphalt parking lot, Texas (32\u00b0N), June, clear; total sunlight only",
+   "defaults": {
+    "changes": {
+     "LANDCOVER": true
+    },
+    "n": 31,
+    "tmrt": {
+     "rmse": 6.94,
+     "bias": 5.93
+    },
+    "utci": {
+     "rmse": 1.62,
+     "bias": 1.38,
+     "wrongLevelPct": 29.0
+    },
+    "pet": {
+     "rmse": 2.13,
+     "bias": 1.84,
+     "wrongLevelPct": 32.3
+    },
+    "wbgt": {
+     "rmse": 0.33,
+     "bias": 0.29,
+     "wrongLevelPct": 22.6
+    }
+   },
+   "automatic": {
+    "changes": {},
+    "agentProposed": {},
+    "n": 31,
+    "tmrt": {
+     "rmse": 5.25,
+     "bias": 4.08
+    },
+    "utci": {
+     "rmse": 1.23,
+     "bias": 0.95,
+     "wrongLevelPct": 22.6
+    },
+    "pet": {
+     "rmse": 1.6,
+     "bias": 1.28,
+     "wrongLevelPct": 16.1
+    },
+    "wbgt": {
+     "rmse": 0.26,
+     "bias": 0.2,
+     "wrongLevelPct": 12.9
+    }
+   },
+   "compare": {
+    "diff": -1.69,
+    "ci95": [
+     -2.02,
+     -1.39
+    ],
+    "closerHoursPct": 90.3,
+    "verdict": "better"
+   }
+  },
+  "V2": {
+   "place": "lawn between campus buildings, Texas (31\u00b0N), September; total sunlight only",
+   "defaults": {
+    "changes": {},
+    "n": 35,
+    "tmrt": {
+     "rmse": 5.12,
+     "bias": -2.61
+    },
+    "utci": {
+     "rmse": 1.41,
+     "bias": -0.7,
+     "wrongLevelPct": 8.6
+    },
+    "pet": {
+     "rmse": 1.01,
+     "bias": -0.64,
+     "wrongLevelPct": 14.3
+    },
+    "wbgt": {
+     "rmse": 0.17,
+     "bias": -0.11,
+     "wrongLevelPct": 0.0
+    }
+   },
+   "automatic": {
+    "changes": {
+     "ALBEDO_WALLS": 0.3,
+     "EMIS_WALLS": 0.95
+    },
+    "agentProposed": {
+     "EMIS_WALLS": 0.95
+    },
+    "n": 35,
+    "tmrt": {
+     "rmse": 4.83,
+     "bias": -2.08
+    },
+    "utci": {
+     "rmse": 1.34,
+     "bias": -0.56,
+     "wrongLevelPct": 11.4
+    },
+    "pet": {
+     "rmse": 0.93,
+     "bias": -0.5,
+     "wrongLevelPct": 8.6
+    },
+    "wbgt": {
+     "rmse": 0.16,
+     "bias": -0.09,
+     "wrongLevelPct": 0.0
+    }
+   },
+   "compare": {
+    "diff": -0.28,
+    "ci95": [
+     -0.44,
+     -0.24
+    ],
+    "closerHoursPct": 82.9,
+    "verdict": "better"
+   }
+  },
+  "V3": {
+   "place": "university campus with trees and buildings, Ontario (44\u00b0N), Sep/Nov/Jun, mobile cart at 23 points; total sunlight only",
+   "defaults": {
+    "changes": {},
+    "n": 276,
+    "tmrt": {
+     "rmse": 8.41,
+     "bias": -2.14
+    },
+    "utci": {
+     "rmse": 2.32,
+     "bias": -0.66,
+     "wrongLevelPct": 9.4
+    },
+    "pet": {
+     "rmse": 1.64,
+     "bias": -0.36,
+     "wrongLevelPct": 8.7
+    },
+    "wbgt": {
+     "rmse": 0.29,
+     "bias": -0.06,
+     "wrongLevelPct": 1.8
+    }
+   },
+   "automatic": {
+    "changes": {
+     "ALBEDO_WALLS": 0.3
+    },
+    "agentProposed": {
+     "ALBEDO_WALLS": 0.3
+    },
+    "n": 276,
+    "tmrt": {
+     "rmse": 8.24,
+     "bias": -1.53
+    },
+    "utci": {
+     "rmse": 2.26,
+     "bias": -0.49,
+     "wrongLevelPct": 9.8
+    },
+    "pet": {
+     "rmse": 1.63,
+     "bias": -0.25,
+     "wrongLevelPct": 8.7
+    },
+    "wbgt": {
+     "rmse": 0.28,
+     "bias": -0.04,
+     "wrongLevelPct": 1.8
+    }
+   },
+   "compare": {
+    "diff": -0.17,
+    "ci95": [
+     -0.34,
+     0.01
+    ],
+    "closerHoursPct": 47.8,
+    "verdict": "no clear difference"
+   }
+  },
+  "V4-KR": {
+   "place": "enclosed courtyard between 5-storey buildings, Gothenburg (58\u00b0N), October; direct and diffuse measured",
+   "defaults": {
+    "changes": {
+     "ABS_L": 0.95,
+     "ONLYGLOBAL": false
+    },
+    "n": 24,
+    "tmrt": {
+     "rmse": 6.45,
+     "bias": 1.89
+    },
+    "utci": {
+     "rmse": 2.01,
+     "bias": 0.61,
+     "wrongLevelPct": 0.0
+    },
+    "pet": {
+     "rmse": 1.63,
+     "bias": 0.46,
+     "wrongLevelPct": 0.0
+    },
+    "wbgt": {
+     "rmse": 0.3,
+     "bias": 0.08,
+     "wrongLevelPct": 0.0
+    }
+   },
+   "automatic": {
+    "changes": {
+     "ONLYGLOBAL": false
+    },
+    "agentProposed": {},
+    "n": 24,
+    "tmrt": {
+     "rmse": 6.33,
+     "bias": 1.79
+    },
+    "utci": {
+     "rmse": 1.97,
+     "bias": 0.58,
+     "wrongLevelPct": 0.0
+    },
+    "pet": {
+     "rmse": 1.6,
+     "bias": 0.43,
+     "wrongLevelPct": 0.0
+    },
+    "wbgt": {
+     "rmse": 0.29,
+     "bias": 0.08,
+     "wrongLevelPct": 0.0
+    }
+   },
+   "compare": {
+    "diff": -0.13,
+    "ci95": [
+     -0.23,
+     -0.01
+    ],
+    "closerHoursPct": 75.0,
+    "verdict": "better"
+   },
+   "expertTmrtRmse": [
+    6.5,
+    6.5
+   ]
+  },
+  "V4-GA": {
+   "place": "open city square with trees nearby, Gothenburg (58\u00b0N), Oct 2005 and Jul/Aug 2006; direct and diffuse measured",
+   "defaults": {
+    "changes": {
+     "ABS_L": 0.95,
+     "ONLYGLOBAL": false
+    },
+    "n": 86,
+    "tmrt": {
+     "rmse": 4.14,
+     "bias": 1.6
+    },
+    "utci": {
+     "rmse": 1.17,
+     "bias": 0.42,
+     "wrongLevelPct": 11.6
+    },
+    "pet": {
+     "rmse": 1.58,
+     "bias": 0.69,
+     "wrongLevelPct": 11.6
+    },
+    "wbgt": {
+     "rmse": 0.29,
+     "bias": 0.13,
+     "wrongLevelPct": 0.0
+    }
+   },
+   "automatic": {
+    "changes": {
+     "ONLYGLOBAL": false
+    },
+    "agentProposed": {},
+    "n": 86,
+    "tmrt": {
+     "rmse": 3.91,
+     "bias": 1.25
+    },
+    "utci": {
+     "rmse": 1.11,
+     "bias": 0.32,
+     "wrongLevelPct": 11.6
+    },
+    "pet": {
+     "rmse": 1.47,
+     "bias": 0.55,
+     "wrongLevelPct": 9.3
+    },
+    "wbgt": {
+     "rmse": 0.27,
+     "bias": 0.1,
+     "wrongLevelPct": 0.0
+    }
+   },
+   "compare": {
+    "diff": -0.23,
+    "ci95": [
+     -0.31,
+     -0.15
+    ],
+    "closerHoursPct": 72.1,
+    "verdict": "better"
+   },
+   "expertTmrtRmse": [
+    3.3,
+    4.9
+   ]
+  },
+  "V4-GVC": {
+   "place": "campus courtyard with trees, Gothenburg (58\u00b0N), July 2010; direct and diffuse measured",
+   "defaults": {
+    "changes": {
+     "ABS_L": 0.95,
+     "ONLYGLOBAL": false
+    },
+    "n": 60,
+    "tmrt": {
+     "rmse": 5.34,
+     "bias": 2.31
+    },
+    "utci": {
+     "rmse": 1.47,
+     "bias": 0.6,
+     "wrongLevelPct": 20.0
+    },
+    "pet": {
+     "rmse": 1.94,
+     "bias": 0.8,
+     "wrongLevelPct": 30.0
+    },
+    "wbgt": {
+     "rmse": 0.37,
+     "bias": 0.15,
+     "wrongLevelPct": 0.0
+    }
+   },
+   "automatic": {
+    "changes": {
+     "ONLYGLOBAL": false
+    },
+    "agentProposed": {},
+    "n": 60,
+    "tmrt": {
+     "rmse": 5.24,
+     "bias": 2.1
+    },
+    "utci": {
+     "rmse": 1.45,
+     "bias": 0.54,
+     "wrongLevelPct": 20.0
+    },
+    "pet": {
+     "rmse": 1.9,
+     "bias": 0.73,
+     "wrongLevelPct": 30.0
+    },
+    "wbgt": {
+     "rmse": 0.36,
+     "bias": 0.14,
+     "wrongLevelPct": 0.0
+    }
+   },
+   "compare": {
+    "diff": -0.1,
+    "ci95": [
+     -0.18,
+     -0.02
+    ],
+    "closerHoursPct": 70.0,
+    "verdict": "better"
+   },
+   "expertTmrtRmse": [
+    3.6,
+    6.9
+   ]
+  }
+ },
+ "all": {
+  "defaults": {
+   "n": 512,
+   "tmrt": {
+    "rmse": 7.14,
+    "bias": -0.35
+   },
+   "utci": {
+    "rmse": 1.97,
+    "bias": -0.15,
+    "wrongLevelPct": 11.7
+   },
+   "pet": {
+    "rmse": 1.67,
+    "bias": 0.11,
+    "wrongLevelPct": 13.1
+   },
+   "wbgt": {
+    "rmse": 0.3,
+    "bias": 0.02,
+    "wrongLevelPct": 2.3
+   }
+  },
+  "automatic": {
+   "n": 512,
+   "tmrt": {
+    "rmse": 6.89,
+    "bias": -0.18
+   },
+   "utci": {
+    "rmse": 1.9,
+    "bias": -0.1,
+    "wrongLevelPct": 11.7
+   },
+   "pet": {
+    "rmse": 1.6,
+    "bias": 0.11,
+    "wrongLevelPct": 11.3
+   },
+   "wbgt": {
+    "rmse": 0.28,
+    "bias": 0.02,
+    "wrongLevelPct": 1.8
+   }
+  },
+  "compare": {
+   "diff": -0.25,
+   "ci95": [
+    -0.36,
+    -0.13
+   ],
+   "closerHoursPct": 60.7,
+   "verdict": "better"
+  },
+  "neverWorse": 6,
+  "datasets": 6,
+  "meanTmrtRmse": {
+   "defaults": 6.07,
+   "automatic": 5.63
+  }
+ }
+}

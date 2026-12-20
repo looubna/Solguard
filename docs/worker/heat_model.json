@@ -1,0 +1,716 @@
+{
+ "title": "Heat-risk model: core temperature 15 min ahead (PROSPIE)",
+ "ahead": 15,
+ "limitC": 38.5,
+ "watchC": 38.0,
+ "readingsEveryMin": 6,
+ "featureSets": {
+  "wristband": [
+   "hr_now",
+   "hr_mean10",
+   "hr_slope10",
+   "hr_max30",
+   "ect_now",
+   "ect_slope15",
+   "skin_wrist",
+   "skin_slope10"
+  ],
+  "wristband+site": [
+   "hr_now",
+   "hr_mean10",
+   "hr_slope10",
+   "hr_max30",
+   "ect_now",
+   "ect_slope15",
+   "skin_wrist",
+   "skin_slope10",
+   "wbgt",
+   "solar",
+   "impermeable"
+  ]
+ },
+ "wbgtCalibration": "dashboard formula on measured climate per minute, offset per condition to the stated WBGT",
+ "validation": "10 outer folds grouped by participant; settings and alert threshold tuned on 3 inner folds of the training participants only",
+ "run": {
+  "minutes": 9214,
+  "participants": 22,
+  "trials": 100,
+  "alertShare": 0.138,
+  "models": {
+   "ECTemp (heart rate only)": {
+    "name": "ECTemp",
+    "alertThresholdC": 38.5,
+    "rmse": 0.476,
+    "bias": -0.244,
+    "loa95": 0.8,
+    "alertAUC": 0.826,
+    "alert": {
+     "recall": 0.272,
+     "precision": 0.516,
+     "trialsReachingLimit": 31,
+     "warnedInTime": 11,
+     "medianLeadMin": 6.0,
+     "warnedOnlyAfter": 8,
+     "missed": 12,
+     "trialsNeverReaching": 69,
+     "alertedAnyway": 9
+    },
+    "watchAt38": {
+     "recall": 0.69,
+     "precision": 0.33,
+     "trialsReachingLimit": 31,
+     "warnedInTime": 26,
+     "medianLeadMin": 12.5,
+     "warnedOnlyAfter": 4,
+     "missed": 1,
+     "trialsNeverReaching": 69,
+     "alertedAnyway": 44
+    },
+    "perPersonRmse": {
+     "median": 0.475,
+     "worst": 0.686,
+     "people": 22
+    },
+    "calibration": {
+     "slope": 0.639,
+     "bins": [
+      {
+       "predicted": 36.97,
+       "measured": 37.35,
+       "n": 68
+      },
+      {
+       "predicted": 37.11,
+       "measured": 37.46,
+       "n": 2183
+      },
+      {
+       "predicted": 37.38,
+       "measured": 37.88,
+       "n": 1286
+      },
+      {
+       "predicted": 37.63,
+       "measured": 38.02,
+       "n": 1570
+      },
+      {
+       "predicted": 37.87,
+       "measured": 38.08,
+       "n": 1452
+      },
+      {
+       "predicted": 38.12,
+       "measured": 38.17,
+       "n": 1216
+      },
+      {
+       "predicted": 38.37,
+       "measured": 38.33,
+       "n": 768
+      },
+      {
+       "predicted": 38.61,
+       "measured": 38.52,
+       "n": 413
+      },
+      {
+       "predicted": 38.86,
+       "measured": 38.6,
+       "n": 152
+      },
+      {
+       "predicted": 39.11,
+       "measured": 38.82,
+       "n": 87
+      }
+     ]
+    }
+   },
+   "ECTemp + 15-min trend": {
+    "name": "ECTemp + trend",
+    "alertThresholdC": 38.5,
+    "rmse": 0.504,
+    "bias": -0.091,
+    "loa95": 0.971,
+    "alertAUC": 0.826,
+    "alert": {
+     "recall": 0.539,
+     "precision": 0.413,
+     "trialsReachingLimit": 31,
+     "warnedInTime": 25,
+     "medianLeadMin": 16.0,
+     "warnedOnlyAfter": 3,
+     "missed": 3,
+     "trialsNeverReaching": 69,
+     "alertedAnyway": 31
+    },
+    "watchAt38": {
+     "recall": 0.84,
+     "precision": 0.274,
+     "trialsReachingLimit": 31,
+     "warnedInTime": 30,
+     "medianLeadMin": 23.0,
+     "warnedOnlyAfter": 1,
+     "missed": 0,
+     "trialsNeverReaching": 69,
+     "alertedAnyway": 65
+    },
+    "perPersonRmse": {
+     "median": 0.471,
+     "worst": 0.64,
+     "people": 22
+    },
+    "calibration": {
+     "slope": 0.491,
+     "bins": [
+      {
+       "predicted": 36.66,
+       "measured": 37.75,
+       "n": 112
+      },
+      {
+       "predicted": 36.9,
+       "measured": 37.64,
+       "n": 260
+      },
+      {
+       "predicted": 37.1,
+       "measured": 37.44,
+       "n": 1935
+      },
+      {
+       "predicted": 37.38,
+       "measured": 37.85,
+       "n": 788
+      },
+      {
+       "predicted": 37.63,
+       "measured": 37.95,
+       "n": 983
+      },
+      {
+       "predicted": 37.88,
+       "measured": 38.0,
+       "n": 1234
+      },
+      {
+       "predicted": 38.12,
+       "measured": 38.1,
+       "n": 1215
+      },
+      {
+       "predicted": 38.37,
+       "measured": 38.17,
+       "n": 1024
+      },
+      {
+       "predicted": 38.62,
+       "measured": 38.25,
+       "n": 741
+      },
+      {
+       "predicted": 38.87,
+       "measured": 38.45,
+       "n": 463
+      },
+      {
+       "predicted": 39.11,
+       "measured": 38.59,
+       "n": 290
+      },
+      {
+       "predicted": 39.37,
+       "measured": 38.69,
+       "n": 131
+      }
+     ]
+    }
+   },
+   "Ridge (wristband)": {
+    "name": "Ridge (wristband)",
+    "alertThresholdC": 38.3,
+    "rmse": 0.339,
+    "bias": -0.002,
+    "loa95": 0.665,
+    "alertAUC": 0.83,
+    "alert": {
+     "recall": 0.542,
+     "precision": 0.421,
+     "trialsReachingLimit": 31,
+     "warnedInTime": 21,
+     "medianLeadMin": 18.0,
+     "warnedOnlyAfter": 4,
+     "missed": 6,
+     "trialsNeverReaching": 69,
+     "alertedAnyway": 24,
+     "thresholdPerFold": [
+      38.25,
+      38.3,
+      38.35
+     ]
+    },
+    "watchAt38": {
+     "recall": 0.896,
+     "precision": 0.258,
+     "trialsReachingLimit": 31,
+     "warnedInTime": 30,
+     "medianLeadMin": 25.5,
+     "warnedOnlyAfter": 1,
+     "missed": 0,
+     "trialsNeverReaching": 69,
+     "alertedAnyway": 59
+    },
+    "perPersonRmse": {
+     "median": 0.333,
+     "worst": 0.512,
+     "people": 22
+    },
+    "calibration": {
+     "slope": 0.961,
+     "bins": [
+      {
+       "predicted": 37.16,
+       "measured": 37.16,
+       "n": 475
+      },
+      {
+       "predicted": 37.38,
+       "measured": 37.38,
+       "n": 708
+      },
+      {
+       "predicted": 37.65,
+       "measured": 37.68,
+       "n": 1135
+      },
+      {
+       "predicted": 37.88,
+       "measured": 37.89,
+       "n": 2469
+      },
+      {
+       "predicted": 38.11,
+       "measured": 38.12,
+       "n": 2406
+      },
+      {
+       "predicted": 38.36,
+       "measured": 38.35,
+       "n": 1547
+      },
+      {
+       "predicted": 38.59,
+       "measured": 38.59,
+       "n": 398
+      },
+      {
+       "predicted": 38.84,
+       "measured": 38.34,
+       "n": 70
+      }
+     ]
+    }
+   },
+   "XGBoost tuned (wristband)": {
+    "name": "XGBoost tuned (wristband)",
+    "alertThresholdC": 38.25,
+    "rmse": 0.322,
+    "bias": 0.002,
+    "loa95": 0.632,
+    "alertAUC": 0.858,
+    "alert": {
+     "recall": 0.683,
+     "precision": 0.396,
+     "trialsReachingLimit": 31,
+     "warnedInTime": 29,
+     "medianLeadMin": 20.0,
+     "warnedOnlyAfter": 1,
+     "missed": 1,
+     "trialsNeverReaching": 69,
+     "alertedAnyway": 38,
+     "thresholdPerFold": [
+      38.15,
+      38.2,
+      38.25,
+      38.3
+     ]
+    },
+    "watchAt38": {
+     "recall": 0.932,
+     "precision": 0.279,
+     "trialsReachingLimit": 31,
+     "warnedInTime": 31,
+     "medianLeadMin": 27.0,
+     "warnedOnlyAfter": 0,
+     "missed": 0,
+     "trialsNeverReaching": 69,
+     "alertedAnyway": 65
+    },
+    "perPersonRmse": {
+     "median": 0.308,
+     "worst": 0.458,
+     "people": 22
+    },
+    "calibration": {
+     "slope": 0.927,
+     "bins": [
+      {
+       "predicted": 37.16,
+       "measured": 37.15,
+       "n": 424
+      },
+      {
+       "predicted": 37.37,
+       "measured": 37.37,
+       "n": 798
+      },
+      {
+       "predicted": 37.65,
+       "measured": 37.67,
+       "n": 1374
+      },
+      {
+       "predicted": 37.88,
+       "measured": 37.9,
+       "n": 2344
+      },
+      {
+       "predicted": 38.12,
+       "measured": 38.14,
+       "n": 2139
+      },
+      {
+       "predicted": 38.36,
+       "measured": 38.39,
+       "n": 1289
+      },
+      {
+       "predicted": 38.59,
+       "measured": 38.51,
+       "n": 663
+      },
+      {
+       "predicted": 38.84,
+       "measured": 38.4,
+       "n": 117
+      },
+      {
+       "predicted": 39.1,
+       "measured": 38.24,
+       "n": 39
+      }
+     ]
+    },
+    "settingsPerFold": [
+     {
+      "max_depth": 3,
+      "n_estimators": 200,
+      "min_child_weight": 1
+     },
+     {
+      "max_depth": 3,
+      "n_estimators": 200,
+      "min_child_weight": 10
+     },
+     {
+      "max_depth": 5,
+      "n_estimators": 200,
+      "min_child_weight": 10
+     },
+     {
+      "max_depth": 3,
+      "n_estimators": 200,
+      "min_child_weight": 1
+     },
+     {
+      "max_depth": 3,
+      "n_estimators": 200,
+      "min_child_weight": 10
+     },
+     {
+      "max_depth": 5,
+      "n_estimators": 200,
+      "min_child_weight": 1
+     },
+     {
+      "max_depth": 3,
+      "n_estimators": 200,
+      "min_child_weight": 10
+     },
+     {
+      "max_depth": 5,
+      "n_estimators": 200,
+      "min_child_weight": 1
+     },
+     {
+      "max_depth": 3,
+      "n_estimators": 200,
+      "min_child_weight": 10
+     },
+     {
+      "max_depth": 5,
+      "n_estimators": 200,
+      "min_child_weight": 1
+     }
+    ]
+   },
+   "Ridge (wristband+site)": {
+    "name": "Ridge (wristband+site)",
+    "alertThresholdC": 38.3,
+    "rmse": 0.31,
+    "bias": -0.002,
+    "loa95": 0.607,
+    "alertAUC": 0.891,
+    "alert": {
+     "recall": 0.721,
+     "precision": 0.45,
+     "trialsReachingLimit": 31,
+     "warnedInTime": 27,
+     "medianLeadMin": 14.0,
+     "warnedOnlyAfter": 2,
+     "missed": 2,
+     "trialsNeverReaching": 69,
+     "alertedAnyway": 32,
+     "thresholdPerFold": [
+      38.2,
+      38.25,
+      38.3,
+      38.35
+     ]
+    },
+    "watchAt38": {
+     "recall": 0.965,
+     "precision": 0.287,
+     "trialsReachingLimit": 31,
+     "warnedInTime": 31,
+     "medianLeadMin": 25.0,
+     "warnedOnlyAfter": 0,
+     "missed": 0,
+     "trialsNeverReaching": 69,
+     "alertedAnyway": 62
+    },
+    "perPersonRmse": {
+     "median": 0.298,
+     "worst": 0.437,
+     "people": 22
+    },
+    "calibration": {
+     "slope": 0.968,
+     "bins": [
+      {
+       "predicted": 36.95,
+       "measured": 37.05,
+       "n": 60
+      },
+      {
+       "predicted": 37.14,
+       "measured": 37.21,
+       "n": 390
+      },
+      {
+       "predicted": 37.39,
+       "measured": 37.43,
+       "n": 757
+      },
+      {
+       "predicted": 37.64,
+       "measured": 37.61,
+       "n": 1440
+      },
+      {
+       "predicted": 37.88,
+       "measured": 37.87,
+       "n": 2293
+      },
+      {
+       "predicted": 38.12,
+       "measured": 38.12,
+       "n": 2077
+      },
+      {
+       "predicted": 38.36,
+       "measured": 38.37,
+       "n": 1551
+      },
+      {
+       "predicted": 38.6,
+       "measured": 38.64,
+       "n": 500
+      },
+      {
+       "predicted": 38.84,
+       "measured": 38.63,
+       "n": 146
+      }
+     ]
+    }
+   },
+   "XGBoost tuned (wristband+site)": {
+    "name": "XGBoost tuned (wristband+site)",
+    "alertThresholdC": 38.3,
+    "rmse": 0.306,
+    "bias": 0.002,
+    "loa95": 0.599,
+    "alertAUC": 0.894,
+    "alert": {
+     "recall": 0.743,
+     "precision": 0.475,
+     "trialsReachingLimit": 31,
+     "warnedInTime": 28,
+     "medianLeadMin": 18.5,
+     "warnedOnlyAfter": 1,
+     "missed": 2,
+     "trialsNeverReaching": 69,
+     "alertedAnyway": 34,
+     "thresholdPerFold": [
+      38.25,
+      38.3,
+      38.35
+     ]
+    },
+    "watchAt38": {
+     "recall": 0.954,
+     "precision": 0.294,
+     "trialsReachingLimit": 31,
+     "warnedInTime": 30,
+     "medianLeadMin": 26.0,
+     "warnedOnlyAfter": 1,
+     "missed": 0,
+     "trialsNeverReaching": 69,
+     "alertedAnyway": 63
+    },
+    "perPersonRmse": {
+     "median": 0.274,
+     "worst": 0.477,
+     "people": 22
+    },
+    "calibration": {
+     "slope": 0.92,
+     "bins": [
+      {
+       "predicted": 36.95,
+       "measured": 36.97,
+       "n": 36
+      },
+      {
+       "predicted": 37.16,
+       "measured": 37.15,
+       "n": 453
+      },
+      {
+       "predicted": 37.38,
+       "measured": 37.38,
+       "n": 798
+      },
+      {
+       "predicted": 37.64,
+       "measured": 37.68,
+       "n": 1454
+      },
+      {
+       "predicted": 37.89,
+       "measured": 37.89,
+       "n": 2349
+      },
+      {
+       "predicted": 38.11,
+       "measured": 38.1,
+       "n": 1971
+      },
+      {
+       "predicted": 38.37,
+       "measured": 38.42,
+       "n": 1216
+      },
+      {
+       "predicted": 38.61,
+       "measured": 38.61,
+       "n": 667
+      },
+      {
+       "predicted": 38.86,
+       "measured": 38.52,
+       "n": 194
+      },
+      {
+       "predicted": 39.11,
+       "measured": 38.28,
+       "n": 74
+      }
+     ]
+    },
+    "settingsPerFold": [
+     {
+      "max_depth": 3,
+      "n_estimators": 200,
+      "min_child_weight": 1
+     },
+     {
+      "max_depth": 3,
+      "n_estimators": 200,
+      "min_child_weight": 1
+     },
+     {
+      "max_depth": 7,
+      "n_estimators": 200,
+      "min_child_weight": 1
+     },
+     {
+      "max_depth": 3,
+      "n_estimators": 200,
+      "min_child_weight": 1
+     },
+     {
+      "max_depth": 5,
+      "n_estimators": 200,
+      "min_child_weight": 1
+     },
+     {
+      "max_depth": 3,
+      "n_estimators": 200,
+      "min_child_weight": 10
+     },
+     {
+      "max_depth": 5,
+      "n_estimators": 200,
+      "min_child_weight": 1
+     },
+     {
+      "max_depth": 5,
+      "n_estimators": 200,
+      "min_child_weight": 10
+     },
+     {
+      "max_depth": 5,
+      "n_estimators": 200,
+      "min_child_weight": 1
+     },
+     {
+      "max_depth": 5,
+      "n_estimators": 200,
+      "min_child_weight": 10
+     }
+    ]
+   }
+  }
+ },
+ "final": {
+  "site": {
+   "settings": {
+    "max_depth": 7,
+    "n_estimators": 200,
+    "min_child_weight": 10
+   },
+   "actAtC": 38.349999999999966
+  },
+  "wristband": {
+   "settings": {
+    "max_depth": 3,
+    "n_estimators": 200,
+    "min_child_weight": 10
+   },
+   "actAtC": 38.24999999999997
+  }
+ }
+}

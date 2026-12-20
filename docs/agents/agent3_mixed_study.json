@@ -1,0 +1,152 @@
+{
+ "decisionRule": "adopt it if, against the live 6-min setup on left-out people, it is no worse on any safety measure (hot trials warned, stop-work caught, stop-work \"for nothing\" per hour, wrong \"recovered\" with core >= 38) and better on at least one of: median stop-work lead, stop-work false alarms per hour, wrong \"recovered\".",
+ "chosenPerFold": [
+  {
+   "margin": 0.2,
+   "windowMin": 2
+  },
+  {
+   "margin": 0.2,
+   "windowMin": 6
+  },
+  {
+   "margin": 0.2,
+   "windowMin": 2
+  },
+  {
+   "margin": 0.2,
+   "windowMin": 2
+  },
+  {
+   "margin": 0.2,
+   "windowMin": 2
+  },
+  {
+   "margin": 0.2,
+   "windowMin": 2
+  },
+  {
+   "margin": 0.2,
+   "windowMin": 6
+  },
+  {
+   "margin": 0.2,
+   "windowMin": 2
+  },
+  {
+   "margin": 0.2,
+   "windowMin": 2
+  },
+  {
+   "margin": 0.2,
+   "windowMin": 2
+  }
+ ],
+ "final": {
+  "margin": 0.2,
+  "windowMin": 2
+ },
+ "mixed1min": {
+  "stopWork": {
+   "eventTrials": 31,
+   "caught": 25,
+   "caughtPct": 80.6,
+   "medianLeadMin": 15.0,
+   "p10LeadMin": 3.0,
+   "falsePerHour": 0.388,
+   "forNothingPerHour": 0.068,
+   "forNothing": 9,
+   "nearMiss": 42,
+   "warnedCaught": 30,
+   "warnedMedianLeadMin": 26.0
+  },
+  "recovery": {
+   "rests": 92,
+   "judged": 90,
+   "wrongRecoveredCore38": 4,
+   "lengthenedNeedlessly": 27,
+   "cutsPerFold": [
+    37.9
+   ]
+  }
+ },
+ "live6min": {
+  "stopWork": {
+   "eventTrials": 31,
+   "caught": 24,
+   "caughtPct": 77.4,
+   "medianLeadMin": 12.0,
+   "p10LeadMin": 4.3,
+   "falsePerHour": 0.236,
+   "forNothingPerHour": 0.023,
+   "forNothing": 3,
+   "nearMiss": 28,
+   "warnedCaught": 30,
+   "warnedMedianLeadMin": 24.5,
+   "marginsPerFold": [
+    0.25,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3
+   ],
+   "adopted": true
+  },
+  "recovery": {
+   "rests": 92,
+   "judged": 83,
+   "wrongRecoveredCore38": 5,
+   "lengthenedNeedlessly": 17,
+   "cutsPerFold": [
+    38.0
+   ]
+  }
+ },
+ "oneMinNextReading": {
+  "stopWork": {
+   "eventTrials": 31,
+   "caught": 26,
+   "caughtPct": 83.9,
+   "medianLeadMin": 16.5,
+   "p10LeadMin": 5.5,
+   "falsePerHour": 0.449,
+   "forNothingPerHour": 0.099,
+   "forNothing": 13,
+   "nearMiss": 46,
+   "warnedCaught": 30,
+   "warnedMedianLeadMin": 26.0,
+   "marginsPerFold": [
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "adopted": false
+  }
+ },
+ "decision": {
+  "noWorse": {
+   "warned": true,
+   "stopCaught": true,
+   "forNothing": false,
+   "wrongRecovered": true
+  },
+  "better": {
+   "stopLead": true,
+   "falseAlarms": false,
+   "wrongRecovered": true
+  },
+  "adopt": false
+ }
+}

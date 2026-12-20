@@ -1,0 +1,769 @@
+{
+ "id": "m-75e34d6b03",
+ "site": null,
+ "name": "A1 simulator mission",
+ "objective": "mapping",
+ "drone": "custom",
+ "droneName": "A1 simulated quadcopter, 1-inch 20 MP camera",
+ "request": {
+  "boundary": {
+   "type": "Feature",
+   "properties": {
+    "name": "A1 synthetic site"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       55.161,
+       25.0905
+      ],
+      [
+       55.1626862,
+       25.0905
+      ],
+      [
+       55.1626862,
+       25.0910426
+      ],
+      [
+       55.1619423,
+       25.0910426
+      ],
+      [
+       55.1619423,
+       25.0916305
+      ],
+      [
+       55.161,
+       25.0916305
+      ],
+      [
+       55.161,
+       25.0905
+      ]
+     ]
+    ]
+   }
+  },
+  "objective": "mapping",
+  "drone": "custom",
+  "custom": {
+   "name": "A1 simulated quadcopter, 1-inch 20 MP camera",
+   "width_px": 5472,
+   "height_px": 3648,
+   "diag_fov_deg": null,
+   "sensor_w_mm": 13.2,
+   "focal_mm": 8.8,
+   "mechanical": true,
+   "min_interval_s": 2.0,
+   "max_speed": 10.0,
+   "max_wind": 10.0,
+   "flight_min": 25.0,
+   "temp_min": 0.0,
+   "temp_max": 45.0,
+   "apps": [
+    "mavlink"
+   ]
+  },
+  "app": "mavlink",
+  "gsdCm": null,
+  "front": null,
+  "side": null,
+  "angle": null,
+  "legalMax": 120.0,
+  "takeoff": null,
+  "inspect": [],
+  "restricted": [],
+  "date": null,
+  "start": null,
+  "permit": null,
+  "name": "A1 simulator mission",
+  "site": null
+ },
+ "mission": {
+  "version": 1,
+  "objective": "mapping",
+  "drone": "custom",
+  "droneName": "A1 simulated quadcopter, 1-inch 20 MP camera",
+  "app": "mavlink",
+  "settings": {
+   "gsdCm": 2.5,
+   "heightM": 91.2,
+   "front": 0.75,
+   "side": 0.65,
+   "angle": 0.0,
+   "speed": 9.5,
+   "lineGap": 47.9,
+   "photoGap": 22.8,
+   "footprint": [
+    136.8,
+    91.2
+   ],
+   "stopAtPhotos": false
+  },
+  "reasons": [
+   {
+    "field": "gsd",
+    "code": "gsd.mapping",
+    "params": {
+     "cm": 2.5
+    }
+   },
+   {
+    "field": "height",
+    "code": "height.from_gsd",
+    "params": {
+     "m": 91.2,
+     "cm": 2.5
+    }
+   },
+   {
+    "field": "overlap",
+    "code": "overlap.mapping",
+    "params": {
+     "front": 75,
+     "side": 65
+    }
+   },
+   {
+    "field": "angle",
+    "code": "angle.long_side",
+    "params": {
+     "deg": 0
+    }
+   },
+   {
+    "field": "speed",
+    "code": "speed.photo_interval",
+    "params": {
+     "ms": 9.5,
+     "interval": 2.0,
+     "gap": 22.8
+    }
+   },
+   {
+    "field": "pattern",
+    "code": "pattern.grid",
+    "params": {}
+   },
+   {
+    "field": "battery",
+    "code": "battery.usable",
+    "params": {
+     "minutes": 14.9,
+     "rated": 25.0,
+     "wind": null,
+     "hot": false
+    }
+   }
+  ],
+  "warnings": [
+   "terrain.flat",
+   "drone.custom_limits",
+   "obstacles.moving"
+  ],
+  "takeoff": [
+   55.1617028,
+   25.0909845
+  ],
+  "takeoffGround": null,
+  "terrain": "flat",
+  "tallestM": null,
+  "boundary": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      55.161,
+      25.0905
+     ],
+     [
+      55.1626862,
+      25.0905
+     ],
+     [
+      55.1626862,
+      25.0910426
+     ],
+     [
+      55.1619423,
+      25.0910426
+     ],
+     [
+      55.1619423,
+      25.0916305
+     ],
+     [
+      55.161,
+      25.0916305
+     ],
+     [
+      55.161,
+      25.0905
+     ]
+    ]
+   ]
+  },
+  "inspect": [],
+  "passes": [
+   {
+    "name": "nadir",
+    "pitch": -90,
+    "angle": 0.0,
+    "lines": [
+     [
+      [
+       55.16076406755013,
+       25.09041690280723
+      ],
+      [
+       55.16292213244986,
+       25.09041690280724
+      ]
+     ],
+     [
+      [
+       55.16292213624039,
+       25.090849133270872
+      ],
+      [
+       55.16076406375961,
+       25.09084913327088
+      ]
+     ],
+     [
+      [
+       55.16076405996902,
+       25.091281363709335
+      ],
+      [
+       55.16240564398309,
+       25.091281366566584
+      ]
+     ],
+     [
+      [
+       55.16238737571687,
+       25.091713597048038
+      ],
+      [
+       55.160764056178365,
+       25.091713594122616
+      ]
+     ]
+    ]
+   }
+  ],
+  "photos": [
+   {
+    "pass": 0,
+    "line": 0,
+    "lon": 55.1607641,
+    "lat": 25.0904169,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 0,
+    "lon": 55.1609799,
+    "lat": 25.0904169,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 0,
+    "lon": 55.1611957,
+    "lat": 25.0904169,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 0,
+    "lon": 55.1614115,
+    "lat": 25.0904169,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 0,
+    "lon": 55.1616273,
+    "lat": 25.0904169,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 0,
+    "lon": 55.1618431,
+    "lat": 25.0904169,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 0,
+    "lon": 55.1620589,
+    "lat": 25.0904169,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 0,
+    "lon": 55.1622747,
+    "lat": 25.0904169,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 0,
+    "lon": 55.1624905,
+    "lat": 25.0904169,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 0,
+    "lon": 55.1627063,
+    "lat": 25.0904169,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 0,
+    "lon": 55.1629221,
+    "lat": 25.0904169,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 1,
+    "lon": 55.1629221,
+    "lat": 25.0908491,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 1,
+    "lon": 55.1627063,
+    "lat": 25.0908491,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 1,
+    "lon": 55.1624905,
+    "lat": 25.0908491,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 1,
+    "lon": 55.1622747,
+    "lat": 25.0908491,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 1,
+    "lon": 55.1620589,
+    "lat": 25.0908491,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 1,
+    "lon": 55.1618431,
+    "lat": 25.0908491,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 1,
+    "lon": 55.1616273,
+    "lat": 25.0908491,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 1,
+    "lon": 55.1614115,
+    "lat": 25.0908491,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 1,
+    "lon": 55.1611957,
+    "lat": 25.0908491,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 1,
+    "lon": 55.1609799,
+    "lat": 25.0908491,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 1,
+    "lon": 55.1607641,
+    "lat": 25.0908491,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 2,
+    "lon": 55.1607641,
+    "lat": 25.0912814,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 2,
+    "lon": 55.1609693,
+    "lat": 25.0912814,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 2,
+    "lon": 55.1611745,
+    "lat": 25.0912814,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 2,
+    "lon": 55.1613797,
+    "lat": 25.0912814,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 2,
+    "lon": 55.1615849,
+    "lat": 25.0912814,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 2,
+    "lon": 55.16179,
+    "lat": 25.0912814,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 2,
+    "lon": 55.1619952,
+    "lat": 25.0912814,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 2,
+    "lon": 55.1622004,
+    "lat": 25.0912814,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 2,
+    "lon": 55.1624056,
+    "lat": 25.0912814,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 90.0
+   },
+   {
+    "pass": 0,
+    "line": 3,
+    "lon": 55.1623874,
+    "lat": 25.0917136,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 3,
+    "lon": 55.1621845,
+    "lat": 25.0917136,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 3,
+    "lon": 55.1619815,
+    "lat": 25.0917136,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 3,
+    "lon": 55.1617786,
+    "lat": 25.0917136,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 3,
+    "lon": 55.1615757,
+    "lat": 25.0917136,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 3,
+    "lon": 55.1613728,
+    "lat": 25.0917136,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 3,
+    "lon": 55.1611699,
+    "lat": 25.0917136,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 3,
+    "lon": 55.160967,
+    "lat": 25.0917136,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   },
+   {
+    "pass": 0,
+    "line": 3,
+    "lon": 55.1607641,
+    "lat": 25.0917136,
+    "rel": 91.2,
+    "agl": 91.2,
+    "pitch": -90,
+    "heading": 270.0
+   }
+  ],
+  "sorties": [
+   {
+    "index": 0,
+    "first": 0,
+    "last": 39,
+    "photos": 40,
+    "seconds": 246,
+    "distance": 1147
+   }
+  ],
+  "coverage": {
+   "minViews": 3,
+   "coveredPct": 100.0,
+   "medianViews": 12,
+   "gaps": null
+  },
+  "stats": {
+   "areaM2": 16414,
+   "photos": 40,
+   "minutes": 4.1,
+   "distanceM": 1147,
+   "batteries": 1,
+   "gsdCm": 2.5
+  },
+  "name": "A1 simulator mission",
+  "site": null,
+  "restricted": [],
+  "formats": [
+   "qgc",
+   "kml",
+   "geojson"
+  ]
+ },
+ "checks": [
+  {
+   "code": "boundary",
+   "status": "pass",
+   "params": {
+    "outside": 0,
+    "margin": 125
+   }
+  },
+  {
+   "code": "height.legal",
+   "status": "pass",
+   "params": {
+    "m": 91.2,
+    "max": 120.0
+   }
+  },
+  {
+   "code": "clearance.no_model",
+   "status": "warn",
+   "params": {}
+  },
+  {
+   "code": "obstacles.moving",
+   "status": "warn",
+   "params": {}
+  },
+  {
+   "code": "camera.typed_in",
+   "status": "warn",
+   "params": {}
+  },
+  {
+   "code": "battery",
+   "status": "pass",
+   "params": {
+    "batteries": 1,
+    "longest": 4.1,
+    "total": 4.1
+   }
+  },
+  {
+   "code": "weather.none",
+   "status": "warn",
+   "params": {}
+  },
+  {
+   "code": "restricted.none_marked",
+   "status": "warn",
+   "params": {}
+  },
+  {
+   "code": "airspace.permit",
+   "status": "pass",
+   "params": {
+    "ref": "A1 simulation (no airspace use)"
+   }
+  }
+ ],
+ "verdict": "warn",
+ "status": "approved",
+ "createdBy": {
+  "id": "a1-runner",
+  "name": "A1 test runner"
+ },
+ "createdAt": "2026-11-17T16:04:46+00:00",
+ "seq": 1794931486484912000,
+ "repeatOf": null,
+ "flights": [],
+ "approvedBy": {
+  "id": "a1-runner",
+  "name": "A1 test runner"
+ },
+ "approvedAt": "2026-11-17T16:04:46+00:00",
+ "permit": "A1 simulation (no airspace use)"
+}

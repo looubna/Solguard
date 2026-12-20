@@ -1,0 +1,32 @@
+# Heat-simulation workers: none while the line is empty, one per waiting or running simulation, up to MAX_WORKERS.
+# A worker being stopped finishes its simulation first (up to 10 min).
+location: ${LOCATION}
+properties:
+  managedEnvironmentId: ${ENV_ID}
+  configuration:
+    activeRevisionsMode: Single
+    registries: [{server: ${ACR}.azurecr.io, username: ${ACR}, passwordSecretRef: acr-pw}]
+    secrets: [{name: acr-pw, value: "${ACR_PW}"}]
+  template:
+    terminationGracePeriodSeconds: 600
+    containers:
+      - name: worker
+        image: ${ACR}.azurecr.io/engine:${TAG}
+        command: [micromamba, run, -n, engine, python, -m, heatsim.worker, --pools, heat=1]
+        resources: {cpu: 2.0, memory: 4Gi}
+        env:
+          - {name: HEATSIM_DATA, value: /data}
+          - {name: HEATSIM_SQLITE_WAL, value: "0"}
+          - {name: SOLWEIG_SLOTS, value: "1"}
+        volumeMounts: [{volumeName: data, mountPath: /data}]
+    scale:
+      minReplicas: 0
+      maxReplicas: ${MAX_WORKERS}
+      pollingInterval: 15
+      cooldownPeriod: 300
+      rules:
+        - name: heat-line
+          custom:
+            type: metrics-api
+            metadata: {url: "${ENGINE_LOAD_URL}", valueLocation: heat, format: json, targetValue: "1"}
+    volumes: [{name: data, storageType: AzureFile, storageName: data, mountOptions: "dir_mode=0777,file_mode=0777,mfsymlinks"}]

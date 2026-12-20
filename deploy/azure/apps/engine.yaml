@@ -1,0 +1,34 @@
+# Engine API (one copy: page requests, timed work, AI settings assistant). Heavy heat runs go to jobs-worker.
+location: ${LOCATION}
+properties:
+  managedEnvironmentId: ${ENV_ID}
+  configuration:
+    activeRevisionsMode: Single
+    ingress: {external: false, targetPort: 8000, transport: auto, allowInsecure: true}
+    registries: [{server: ${ACR}.azurecr.io, username: ${ACR}, passwordSecretRef: acr-pw}]
+    secrets:
+      - {name: acr-pw, value: "${ACR_PW}"}
+      - {name: agent5-key, value: "${AGENT5_API_KEY}"}
+  template:
+    terminationGracePeriodSeconds: 120
+    containers:
+      - name: engine
+        image: ${ACR}.azurecr.io/engine:${TAG}
+        resources: {cpu: 1.0, memory: 2Gi}
+        env:
+          - {name: HEATSIM_DATA, value: /data}
+          - {name: HEATSIM_WORKERS, value: "assistant=1"}
+          - {name: HEATSIM_LOOPS, value: "1"}
+          - {name: HEATSIM_PHOTO_PROCESSING, value: "0"}
+          - {name: HEATSIM_SQLITE_WAL, value: "0"}
+          - {name: SOLWEIG_SLOTS, value: "1"}
+          - {name: FLIGHT_SITL_AUTOSTART, value: "1"}   # drone simulator started on Connect -> Simulator (flight/sitl.py)
+          - {name: SEARXNG_URL, value: "http://searxng"}
+          - {name: AGENT5_BASE_URL, value: "${AGENT5_BASE_URL}"}
+          - {name: AGENT5_MODEL, value: "${AGENT5_MODEL}"}
+          - {name: AGENT5_API_KEY, secretRef: agent5-key}
+        volumeMounts: [{volumeName: data, mountPath: /data}]
+        probes:
+          - {type: Liveness, httpGet: {path: /health, port: 8000}, initialDelaySeconds: 20, periodSeconds: 30}
+    scale: {minReplicas: 1, maxReplicas: 1}
+    volumes: [{name: data, storageType: AzureFile, storageName: data, mountOptions: "dir_mode=0777,file_mode=0777,mfsymlinks"}]

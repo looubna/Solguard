@@ -1,0 +1,26 @@
+{
+ "generator": "tools/twinval/synth_b3.py",
+ "case": "height_0p8",
+ "seed": 3,
+ "parameters": {
+  "cal_shift": [
+   0.0,
+   0.0,
+   0.8
+  ],
+  "expect": "FAIL"
+ },
+ "world": {
+  "crs": "EPSG:32640",
+  "image": [
+   1920,
+   1080
+  ],
+  "click_noise_px": 0.5,
+  "rtk_noise_m": {
+   "h": 0.015,
+   "v": 0.02
+  },
+  "dem_res_m": 0.25
+ }
+}

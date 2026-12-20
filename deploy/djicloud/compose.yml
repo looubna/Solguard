@@ -1,0 +1,21 @@
+# DJI Pilot 2 link: the message server (Mosquitto, MQTT) and the photo store (SeaweedFS, S3) next to the engine.
+# Started by `make djicloud` (which writes the passwords into .secrets/ first). Both listen on this computer's
+# network address so the remote controller on the same Wi-Fi can reach them; both need a password.
+services:
+  mqtt:
+    image: eclipse-mosquitto:2.0.22
+    container_name: solguard-mqtt
+    restart: unless-stopped
+    ports: ["1883:1883"]
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./.secrets/passwd:/mosquitto/config/passwd:ro
+  photos:
+    image: chrislusf/seaweedfs:4.53
+    container_name: solguard-photos
+    restart: unless-stopped
+    command: server -dir=/data -ip.bind=0.0.0.0 -s3 -s3.port=8333 -s3.config=/etc/seaweedfs/s3.json
+    ports: ["8333:8333"]
+    volumes:
+      - ./.secrets/s3.json:/etc/seaweedfs/s3.json:ro
+      - ../../engine/data/djicloud/store:/data

@@ -1,0 +1,22 @@
+{
+ "case": "unknown_points",
+ "expect": "REFUSED",
+ "pixel_accuracy_before": 0.84,
+ "pixel_accuracy_after_intended": 0.95,
+ "test_classes": [
+  "concrete",
+  "asphalt",
+  "soil",
+  "vegetation",
+  "metal",
+  "other"
+ ],
+ "labels_tif_values": {
+  "1": "concrete",
+  "2": "asphalt",
+  "3": "soil",
+  "4": "vegetation",
+  "5": "metal",
+  "6": "other"
+ }
+}

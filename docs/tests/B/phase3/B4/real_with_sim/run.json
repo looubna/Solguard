@@ -1,0 +1,48 @@
+{
+ "test": "B4",
+ "at": "2026-11-18T08:15:41+00:00",
+ "dataset": {
+  "id": "syn-b4-real_with_sim",
+  "validation_type": "real-world"
+ },
+ "validationType": "real-world",
+ "label": "real-world validation",
+ "software": {
+  "twinvalSha256": "062c3843013fab05",
+  "files": [
+   "twinval/__init__.py",
+   "twinval/api.py",
+   "twinval/b1_gcp.py",
+   "twinval/b2_heights.py",
+   "twinval/b3_camera.py",
+   "twinval/b4_materials.py",
+   "twinval/common.py",
+   "twinval/messages.py",
+   "twinval/quality.py",
+   "heatsim/materials.py",
+   "workload/camreg.py"
+  ]
+ },
+ "config": {
+  "min_accuracy": 0.8,
+  "min_kappa": 0.8,
+  "n_points": 100,
+  "seed": 20261118
+ },
+ "rules": [
+  {
+   "rule": "B4-N",
+   "text": "n_points sample points labelled by both annotators, every disagreement resolved, else INCONCLUSIVE",
+   "status": "INCONCLUSIVE",
+   "why": "inputs refused: simulated annotators or reviewer cannot be used for a real-world validation",
+   "numbers": {}
+  }
+ ],
+ "verdict": "INCONCLUSIVE",
+ "metrics": {},
+ "measurements": [],
+ "warnings": [],
+ "errors": [
+  "simulated annotators or reviewer cannot be used for a real-world validation"
+ ]
+}

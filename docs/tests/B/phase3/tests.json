@@ -1,0 +1,649 @@
+{
+ "section_b": [
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[good]",
+   "status": "passed",
+   "time": 0.517
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[shift_0p26]",
+   "status": "passed",
+   "time": 0.332
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[shift_0p34]",
+   "status": "passed",
+   "time": 0.313
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[shift_0p5]",
+   "status": "passed",
+   "time": 0.306
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[rotated_0p4]",
+   "status": "passed",
+   "time": 0.307
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[rotated_0p5]",
+   "status": "passed",
+   "time": 0.312
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[vbias_0p8]",
+   "status": "passed",
+   "time": 0.308
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[few_checks]",
+   "status": "passed",
+   "time": 0.302
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[occluded]",
+   "status": "passed",
+   "time": 0.286
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[typo_1m]",
+   "status": "passed",
+   "time": 0.308
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[en_swapped]",
+   "status": "passed",
+   "time": 0.198
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[id_swap_checks]",
+   "status": "passed",
+   "time": 0.312
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[wgs84]",
+   "status": "passed",
+   "time": 0.328
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[feet]",
+   "status": "passed",
+   "time": 0.307
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[feet_undeclared]",
+   "status": "passed",
+   "time": 0.195
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[check_used]",
+   "status": "passed",
+   "time": 0.195
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[datum_mismatch]",
+   "status": "passed",
+   "time": 0.308
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[recommended_5_5]",
+   "status": "passed",
+   "time": 0.332
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[small_layout]",
+   "status": "passed",
+   "time": 0.34
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[bunched_checks]",
+   "status": "passed",
+   "time": 0.337
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_case[datum_with_separation]",
+   "status": "passed",
+   "time": 0.423
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_vertical_without_threshold_is_inconclusive",
+   "status": "passed",
+   "time": 0.379
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_rule_boundaries",
+   "status": "passed",
+   "time": 0.001
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b2_case[good]",
+   "status": "passed",
+   "time": 0.623
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b2_case[dtm_offset_0p4]",
+   "status": "passed",
+   "time": 0.688
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b2_case[dtm_offset_0p1]",
+   "status": "passed",
+   "time": 0.62
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b2_case[dsm_shift_1m]",
+   "status": "passed",
+   "time": 0.628
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b2_case[dsm_shift_0p4]",
+   "status": "passed",
+   "time": 0.575
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b2_case[ground_misclass]",
+   "status": "passed",
+   "time": 0.507
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b2_case[veg_loss]",
+   "status": "passed",
+   "time": 0.489
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b2_case[smoothing]",
+   "status": "passed",
+   "time": 0.506
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b2_case[holes]",
+   "status": "passed",
+   "time": 0.598
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b2_case[feet]",
+   "status": "passed",
+   "time": 0.574
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b2_case[height_swap]",
+   "status": "passed",
+   "time": 0.522
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b2_case[few]",
+   "status": "passed",
+   "time": 0.386
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b2_explanations_name_the_injected_cause",
+   "status": "passed",
+   "time": 1.67
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[good]",
+   "status": "passed",
+   "time": 0.034
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[nadir_like]",
+   "status": "passed",
+   "time": 0.033
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[shallow_yaw]",
+   "status": "passed",
+   "time": 0.034
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[shallow_pitch_0p25]",
+   "status": "passed",
+   "time": 0.035
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[shallow_pitch_0p5]",
+   "status": "passed",
+   "time": 0.033
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[wide_lens_ok]",
+   "status": "passed",
+   "time": 0.036
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[wide_lens_low_cov]",
+   "status": "passed",
+   "time": 0.033
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[distortion_ignored]",
+   "status": "passed",
+   "time": 0.035
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[focal_3pct]",
+   "status": "passed",
+   "time": 0.033
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[focal_8pct]",
+   "status": "passed",
+   "time": 0.031
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[pose_shift_0p6]",
+   "status": "passed",
+   "time": 0.029
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[pose_shift_1p5]",
+   "status": "passed",
+   "time": 0.031
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[height_0p8]",
+   "status": "passed",
+   "time": 0.03
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[yaw_1p5]",
+   "status": "passed",
+   "time": 0.031
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[clustered]",
+   "status": "passed",
+   "time": 8.096
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[line]",
+   "status": "passed",
+   "time": 8.02
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[occluded]",
+   "status": "passed",
+   "time": 0.033
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[no_camera_survey]",
+   "status": "passed",
+   "time": 0.033
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[clicks_swapped]",
+   "status": "passed",
+   "time": 0.031
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_case[mark_typo]",
+   "status": "passed",
+   "time": 0.031
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_lens_error_is_explained",
+   "status": "passed",
+   "time": 0.016
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_recovered_pose_matches_truth",
+   "status": "passed",
+   "time": 0.014
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b4_case[good]",
+   "status": "passed",
+   "time": 0.128
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b4_case[before_low]",
+   "status": "passed",
+   "time": 0.121
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b4_case[after_poor]",
+   "status": "passed",
+   "time": 0.127
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b4_case[low_kappa]",
+   "status": "passed",
+   "time": 0.124
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b4_case[unresolved]",
+   "status": "passed",
+   "time": 0.125
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b4_case[one_annotator]",
+   "status": "passed",
+   "time": 0.116
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b4_case[copied]",
+   "status": "passed",
+   "time": 0.116
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b4_case[class_permuted]",
+   "status": "passed",
+   "time": 0.121
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b4_case[map_shifted]",
+   "status": "passed",
+   "time": 0.118
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b4_case[real_with_sim]",
+   "status": "passed",
+   "time": 0.112
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b4_case[unknown_points]",
+   "status": "passed",
+   "time": 0.111
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_kappa_textbook",
+   "status": "passed",
+   "time": 0.001
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b4_before_and_after_are_separate",
+   "status": "passed",
+   "time": 0.006
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_verdict_aggregation",
+   "status": "passed",
+   "time": 0.001
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_dataset_must_say_synthetic_or_real",
+   "status": "passed",
+   "time": 0.0
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_deterministic",
+   "status": "passed",
+   "time": 1.013
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_validators_never_read_truth_or_generators",
+   "status": "passed",
+   "time": 0.005
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_survey_layout_and_swap_limit_are_reported",
+   "status": "passed",
+   "time": 0.13
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b2_both_criteria_decide",
+   "status": "passed",
+   "time": 0.737
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_pose_pass_cannot_override_ground_fail",
+   "status": "passed",
+   "time": 0.045
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_collinear_marks_inconclusive",
+   "status": "passed",
+   "time": 0.01
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b3_reprojection_rule_active_and_both_errors_visible",
+   "status": "passed",
+   "time": 0.034
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b1_layout_warnings_relative_to_site",
+   "status": "passed",
+   "time": 0.778
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b4_simulated_never_human_and_classifier_not_validated",
+   "status": "passed",
+   "time": 0.01
+  },
+  {
+   "file": "test_twinval",
+   "name": "test_b4_human_workflow_blind_locked_reviewed",
+   "status": "passed",
+   "time": 0.791
+  }
+ ],
+ "engine_by_file": {
+  "test_agents_3to6": {
+   "passed": 47,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_auth": {
+   "passed": 15,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_ban_break": {
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_bench": {
+   "passed": 15,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_camreg": {
+   "passed": 4,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_chain": {
+   "passed": 6,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_coverage": {
+   "passed": 15,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_djicloud": {
+   "passed": 6,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_effort": {
+   "passed": 11,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_exposure": {
+   "passed": 20,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_flight": {
+   "passed": 22,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_flight_validate": {
+   "passed": 16,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_gsd_check": {
+   "passed": 15,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_heat": {
+   "passed": 9,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_jobs": {
+   "passed": 10,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_judge_quality": {
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_july_replay": {
+   "passed": 1,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_live": {
+   "passed": 9,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_overview": {
+   "passed": 1,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_pipeline": {
+   "passed": 22,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_research_baselines": {
+   "passed": 6,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_safety_a5": {
+   "passed": 21,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_simsettings": {
+   "passed": 14,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_sitl": {
+   "passed": 2,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_twinval": {
+   "passed": 83,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_twl": {
+   "passed": 76,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_upload_space": {
+   "passed": 3,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_workload": {
+   "passed": 19,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_workrest": {
+   "passed": 7,
+   "failed": 0,
+   "skipped": 0
+  }
+ }
+}

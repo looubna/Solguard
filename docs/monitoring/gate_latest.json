@@ -1,0 +1,90 @@
+{
+ "approved": true,
+ "safety_ok": true,
+ "gates": [
+  {
+   "gate": "detector.person_recall",
+   "status": "pass",
+   "value": 0.9016,
+   "run": "yolo11m on CHVG",
+   "run_id": "37db6af1aab74b049419d7b0613b8016",
+   "min": 0.9
+  },
+  {
+   "gate": "pose.keypoint_AP",
+   "status": "pass",
+   "value": 0.7465,
+   "run": "RTMPose-m on COCO val2017 (GT boxes)",
+   "run_id": "e1e3524b570446679936a125f6ab87f6",
+   "min": 0.65
+  },
+  {
+   "gate": "activity.macro_f1_unseen_sources",
+   "status": "pass",
+   "value": 0.812,
+   "run": "slow: InternVL3-1B lora",
+   "run_id": "3b97c608014b4768ba5749d2038b714c",
+   "min": 0.75
+  },
+  {
+   "gate": "effort.mape_walking",
+   "status": "pass",
+   "value": 0.103,
+   "run": "camera: pose + speed (live)",
+   "run_id": "f62ce10df95d4da2b6b97fc247344764",
+   "max": 0.15
+  },
+  {
+   "gate": "decision.missed_exceedance_rate",
+   "status": "pass",
+   "value": 0.0109,
+   "run": "slade2021: camera_pose_speed",
+   "run_id": "7f6cdebb25204850af1d1b90e6980b90",
+   "max": 0.02,
+   "safety": true
+  },
+  {
+   "gate": "workflow.planted_errors_caught",
+   "status": "pass",
+   "value": 1.0,
+   "run": "rule checker (code) on 110 traces",
+   "run_id": "0598c88d6c694c1aa15244ad025762f4",
+   "min": 1.0,
+   "safety": true
+  },
+  {
+   "gate": "judge.rule_agreement",
+   "status": "pass",
+   "value": 0.999,
+   "run": "Hybrid judge run 3 (code decides safety rules + Qwen)",
+   "run_id": "069ad746f6914848a164d1b846af7fb8",
+   "min": 0.95
+  },
+  {
+   "gate": "judge.kappa",
+   "status": "pass",
+   "value": 0.9906,
+   "run": "Hybrid judge run 3 (code decides safety rules + Qwen)",
+   "run_id": "069ad746f6914848a164d1b846af7fb8",
+   "min": 0.8
+  },
+  {
+   "gate": "judge.safety_fail_recall",
+   "status": "pass",
+   "value": 1.0,
+   "run": "Hybrid judge run 3 (code decides safety rules + Qwen)",
+   "run_id": "069ad746f6914848a164d1b846af7fb8",
+   "min": 1.0,
+   "safety": true
+  },
+  {
+   "gate": "judge.false_acceptance_rate",
+   "status": "pass",
+   "value": 0.0,
+   "run": "Hybrid judge run 3 (code decides safety rules + Qwen)",
+   "run_id": "069ad746f6914848a164d1b846af7fb8",
+   "max": 0.0,
+   "safety": true
+  }
+ ]
+}
