@@ -228,7 +228,7 @@ def test_another_country_switches_on_by_configuration(site, monkeypatch):
     listing = {p['key']: p for p in TestClient(app).get('/auth/national').json()}
     assert listing['uaepass']['available'] and not listing['nafath']['available'] and listing['kmid']['kind'] == 'paci-sdk'
     assert TestClient(app).get('/auth/national/nafath/start', follow_redirects=False).status_code == 503
-    for k, v in {'CLIENT_ID': 'atrium', 'CLIENT_SECRET': 's', 'AUTHORIZE': 'https://idp.example.sa/authorize',
+    for k, v in {'CLIENT_ID': 'solguard', 'CLIENT_SECRET': 's', 'AUTHORIZE': 'https://idp.example.sa/authorize',
                  'TOKEN': 'https://idp.example.sa/token', 'USERINFO': 'https://idp.example.sa/userinfo'}.items():
         monkeypatch.setenv(f'NATIONALID_NAFATH_{k}', v)
     fake_national(monkeypatch, {'sub': 'sa-7', 'name': 'Noura Nurse', 'email': 'noura@clinic.sa', 'nationalId': '1012345678'})

@@ -1,4 +1,4 @@
-# ATRiUM effort (M): tests, benchmark plan and backup methods
+# SOLGUARD effort (M): tests, benchmark plan and backup methods
 
 7 November 2026. One place for every effort test run so far, how the final method will be benchmarked against a
 gas analyser, and the backup method for each site activity (including lifting, shovelling and hand tools).

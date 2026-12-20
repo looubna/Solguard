@@ -1,5 +1,5 @@
-"""Published methods used as baselines in ATRiUM-Bench (added 14 Nov 2026): what a site or a researcher would use today,
-run on the same days as ATRiUM. Each returns 0 (carry on), 1 (slow down / take care) or 2 (stop or scheduled rest),
+"""Published methods used as baselines in SOLGUARD-Bench (added 14 Nov 2026): what a site or a researcher would use today,
+run on the same days as SOLGUARD. Each returns 0 (carry on), 1 (slow down / take care) or 2 (stop or scheduled rest),
 the bench's scale.
 
   heat_index_nws   Heat Index from air temperature and humidity (Rothfusz regression, US National Weather Service;

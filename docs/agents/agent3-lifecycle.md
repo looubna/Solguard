@@ -12,7 +12,7 @@ is coping. It gives:
 - whether the body has recovered during a break.
 
 This report covers the fixes made on 9 November and how they were tested. Results are logged in MLflow
-(`agent3-physiology`, `agent3-approval`) and LangSmith (`atrium-agent3-wristband`).
+(`agent3-physiology`, `agent3-approval`) and LangSmith (`solguard-agent3-wristband`).
 
 ## Words used
 
@@ -148,7 +148,7 @@ Each shift goes through the strain model, Agent 3, the central engine and Agent 
 | Calm shifts with a false stop-work | **0** (120 clean twins) |
 | Named cases (stuck sensor, weak signal, silent band, true strain, rest with 1- and 6-min readings, medicine, assumed baseline, checks not run) | **10 / 10** |
 
-**LangSmith** (`atrium-agent3-wristband`, experiment `agent3-6f88c467`):
+**LangSmith** (`solguard-agent3-wristband`, experiment `agent3-6f88c467`):
 - 70 examples, every score 1.0, both safety scores included.
 - Each run shows its 6 nested steps: clean, ECTemp, strain model, body signs, central engine, instruction.
 
@@ -343,7 +343,7 @@ cd engine
 .venv/bin/python -m physiology.eval_agent3 generated    # about 1 min
 .venv/bin/python -m physiology.core_now                  # about 4 min: core-now model, its cut, the trade-off table
 .venv/bin/python -m physiology.lifecycle gate           # MLflow agent3-approval, docs/monitoring/agent3_gate_latest.json
-.venv/bin/python -m physiology.langsmith_eval           # LangSmith atrium-agent3-wristband
+.venv/bin/python -m physiology.langsmith_eval           # LangSmith solguard-agent3-wristband
 ```
 Results: `docs/agents/agent3_eval.json`. Tests: `engine/tests/test_agents_3to6.py` (143 engine tests pass).
 

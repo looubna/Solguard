@@ -1,4 +1,4 @@
-"""ATRiUM Agent 6, Preventive Intervention: what to do about the central engine's assessment, and who must do it.
+"""SOLGUARD Agent 6, Preventive Intervention: what to do about the central engine's assessment, and who must do it.
 
 Rules, no machine learning. From the engine's level and factors (and Agents 2 and 4 for the numbers) it picks:
   instruction        THE one thing to do now, for the worker and the supervisor: what, where (the nearest cool place

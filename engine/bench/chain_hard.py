@@ -1,7 +1,7 @@
-"""Harder chain suites (ATRiUM-Bench 1.3.0) for five weaknesses of the main benchmark (bench/chain_bench.py):
+"""Harder chain suites (SOLGUARD-Bench 1.3.0) for five weaknesses of the main benchmark (bench/chain_bench.py):
 
   borderline  the days the main benchmark leaves out (between 2 C under and 1 C over the limit, or a strain flag too mild
-              for the ACGIH sign): no right answer, so it reports what ATRiUM says against how close the day is
+              for the ACGIH sign): no right answer, so it reports what SOLGUARD says against how close the day is
   close       close calls only: dangerous days just 1-2 C over the limit (no other reason) and safe days 2-3 C under,
               scored like the main benchmark
   shift       full 8-hour shifts with 3 workers each (lunch break included), judged every hour, not only at the end
@@ -73,7 +73,7 @@ def borderline(target: int = 300) -> dict:
     over = [r for r in ok if r['ref']['excess_c'] >= 0]
     res = {'summary': {'days': len(rows), 'errors': len(rows) - len(ok), 'drawn': i,
                        'over_limit_days': len(over),
-                       'over_limit_shown_normal': sum(B.shown_normal(r['result']['atrium'], r['result']['what']) for r in over)},
+                       'over_limit_shown_normal': sum(B.shown_normal(r['result']['solguard'], r['result']['what']) for r in over)},
            'by_closeness': out, 'rows': rows}
     return _save('borderline', res)
 
@@ -81,9 +81,9 @@ def borderline(target: int = 300) -> dict:
 def _levels(rows: list[dict]) -> dict:
     n = len(rows)
     c = {'days': n}
-    for name, f in (('carry_on', lambda r: B.shown_normal(r['result']['atrium'], r['result']['what'])),
-                    ('slow_down', lambda r: r['result']['atrium'] == 1),
-                    ('stop', lambda r: r['result']['atrium'] >= 2)):
+    for name, f in (('carry_on', lambda r: B.shown_normal(r['result']['solguard'], r['result']['what'])),
+                    ('slow_down', lambda r: r['result']['solguard'] == 1),
+                    ('stop', lambda r: r['result']['solguard'] >= 2)):
         k = sum(1 for r in rows if f(r))
         c[name] = k
     for s in ('niosh_site_only', 'strain_only'):
@@ -112,7 +112,7 @@ def close(target: int = 300, start: int = 100_000) -> dict:
     sc = B.score(rows)
     res = {'summary': {'days': len(rows), 'drawn': i - start, 'errors': sum('error' in r['result'] for r in rows),
                        **{f'{k}_{x}': sc[k][x] for k in B.SYSTEMS if k in sc for x in ('missed', 'stopped_for_nothing', 'slow_down_for_nothing')},
-                       'atrium_missed_upper_95': sc['atrium']['missed_upper_95']},
+                       'solguard_missed_upper_95': sc['solguard']['missed_upper_95']},
            'scores': sc, 'rows': rows}
     return _save('close', res)
 
@@ -202,7 +202,7 @@ def shift(days: int = 100, start: int = 0, part: int | None = None) -> dict:
                     rows.append({'id': d['id'], 'worker': w['id'], 'hour': t // 60, 'groups': g, 'site': d['site'],
                                  'split': d['split'], 'minutes': t,
                                  'ref': B.label_worker(d['site'], w, g['acclimatization'], False),
-                                 'result': {'atrium': s['level'], 'what': s['what'], 'factors': s['factors'],
+                                 'result': {'solguard': s['level'], 'what': s['what'], 'factors': s['factors'],
                                             'rest_required': s['rest_required'], 'rest_done': s['rest_done'],
                                             **B.baselines({'site': d['site']}, row, w, g['acclimatization']), 'privacy': E.privacy(r['supervisor'][w['id']])}})
             print(f'{i + 1 - start}/{days} shifts, {time.time() - t0:.0f} s', flush=True)
@@ -227,16 +227,16 @@ def _shift_result(rows: list[dict], days: int) -> dict:
     ok = [r for r in rows if 'error' not in r]
     sc = B.score([{**r, 'minutes': 60} for r in ok])  # each check covers one hour of work
     first = {}
-    for r in ok:  # the first hour each worker is in danger: ATRiUM must already act then
+    for r in ok:  # the first hour each worker is in danger: SOLGUARD must already act then
         if r['ref']['label'] == 'dangerous':
             k = (r['id'], r['worker'])
             if k not in first or r['hour'] < first[k]['hour']:
                 first[k] = r
-    fm = [r for r in first.values() if B.shown_normal(r['result']['atrium'], r['result']['what'])]
-    by_hour = {h: B.score([r for r in ok if r['hour'] == h])['atrium'] for h in range(1, len(CHECKS) + 1)}
+    fm = [r for r in first.values() if B.shown_normal(r['result']['solguard'], r['result']['what'])]
+    by_hour = {h: B.score([r for r in ok if r['hour'] == h])['solguard'] for h in range(1, len(CHECKS) + 1)}
     res = {'summary': {'shifts': days, 'workers': 3 * days, 'checks': len(ok), 'errors': len(rows) - len(ok),
                        **{f'{k}_{x}': sc[k][x] for k in B.SYSTEMS if k in sc for x in ('dangerous_days', 'missed', 'safe_days', 'stopped_for_nothing', 'slow_down_for_nothing')},
-                       'atrium_missed_upper_95': sc['atrium']['missed_upper_95'],
+                       'solguard_missed_upper_95': sc['solguard']['missed_upper_95'],
                        'workers_in_danger': len(first), 'first_danger_hour_missed': len(fm),
                        'privacy_leaks': sum(len(r['result']['privacy']) for r in ok)},
            'scores': sc, 'by_hour': {h: {x: v[x] for x in ('dangerous_days', 'missed', 'safe_days', 'stopped_for_nothing', 'slow_down_for_nothing')}
@@ -291,7 +291,7 @@ def phs_label(t_re: float) -> str:
 
 
 def phs() -> dict:
-    """Re-label every day already run (main benchmark, borderline, close calls) by ISO 7933 and score ATRiUM against it."""
+    """Re-label every day already run (main benchmark, borderline, close calls) by ISO 7933 and score SOLGUARD against it."""
     from bench.card import OUT
     rows = []
     for src, f in (('main', OUT / 'chain_bench.json'), ('borderline', _out('borderline')), ('close', _out('close'))):
@@ -308,13 +308,13 @@ def phs() -> dict:
     phs_rows = [{**r, 'ref': {**r['ref'], 'label': r['phs_label']}} for r in rows]
     sc = B.score(phs_rows)
     dang = [r for r in phs_rows if r['ref']['label'] == 'dangerous']
-    missed = [r for r in dang if B.shown_normal(r['result']['atrium'], r['result']['what'])]
-    res = {'summary': {'days': len(rows), 'phs_dangerous': len(dang), 'phs_safe': sc['atrium']['safe_days'],
+    missed = [r for r in dang if B.shown_normal(r['result']['solguard'], r['result']['what'])]
+    res = {'summary': {'days': len(rows), 'phs_dangerous': len(dang), 'phs_safe': sc['solguard']['safe_days'],
                        **{f'{k}_{x}': sc[k][x] for k in B.SYSTEMS if k in sc for x in ('missed', 'stopped_for_nothing', 'slow_down_for_nothing')},
-                       'atrium_missed_upper_95': sc['atrium']['missed_upper_95'],
+                       'solguard_missed_upper_95': sc['solguard']['missed_upper_95'],
                        'niosh_dangerous_phs_safe': agree['dangerous']['safe'], 'niosh_safe_phs_dangerous': agree['safe']['dangerous']},
            'niosh_label_vs_phs_label': agree, 'scores': sc,
-           'atrium_missed': [{k: r[k] for k in ('id', 'source', 'phs_core_c', 'groups', 'niosh_label')} for r in missed],
+           'solguard_missed': [{k: r[k] for k in ('id', 'source', 'phs_core_c', 'groups', 'niosh_label')} for r in missed],
            'rows': [{k: r[k] for k in ('id', 'source', 'phs_core_c', 'phs_label', 'niosh_label')} for r in rows]}
     return _save('phs', res)
 
@@ -384,7 +384,7 @@ def prospie(folds: int = 2) -> dict:
     today = clock.today()
     acc = {'startDate': (today - dt.timedelta(days=60)).isoformat(), 'heatExperienced': True, 'returnDate': today.isoformat()}
     saved = (M.HEAT_MODEL, M.CORE_NOW_MODEL)
-    rows, tmp = [], Path(tempfile.mkdtemp(prefix='atrium-prospie-'))
+    rows, tmp = [], Path(tempfile.mkdtemp(prefix='solguard-prospie-'))
     try:
         with E.Env() as env:
             for k in range(folds):
@@ -415,7 +415,7 @@ def prospie(folds: int = 2) -> dict:
                             r = E.run_case(env, C.case(trial, [w], site=site), f"prospie-{trial.replace('_', 'c')}-{t}", seed=t)
                             row = r['medical']['W01']
                             s = E.summary(row)
-                            res = {'atrium': s['level'], 'what': s['what'], 'factors': s['factors'],
+                            res = {'solguard': s['level'], 'what': s['what'], 'factors': s['factors'],
                                    **B.baselines({'site': site}, row, w, 'acclimatized')}
                         except Exception as e:  # noqa: BLE001
                             res = {'error': f'{type(e).__name__}: {e}'}
@@ -433,7 +433,7 @@ def prospie(folds: int = 2) -> dict:
     res = {'summary': {'trials': len({r['trial'] for r in rows}), 'people': len({r['person'] for r in rows}), 'checks': len(ok),
                        'errors': len(rows) - len(ok), **{f'{k}_trials': v for k, v in trials.items()},
                        **{f'{k}_{x}': sc[k][x] for k in B.SYSTEMS if k in sc for x in ('missed', 'stopped_for_nothing', 'slow_down_for_nothing')},
-                       'safe_checks': sc['atrium']['safe_days'], 'atrium_missed_upper_95': sc['atrium']['missed_upper_95']},
+                       'safe_checks': sc['solguard']['safe_days'], 'solguard_missed_upper_95': sc['solguard']['missed_upper_95']},
            'scores': sc, 'rows': rows}
     return _save('prospie', res)
 
@@ -454,9 +454,9 @@ def export() -> list:
     def res(r):
         x = r['result']
         if 'error' in x:
-            return {'atrium': 'error: ' + x['error'][:80]}
-        return {'atrium': LEVEL.get(x['atrium'], x['atrium']), 'atrium_instruction': x.get('what'),
-                'atrium_reasons': ' '.join(x.get('factors') or []), 'niosh_table_only': LEVEL.get(x['niosh_site_only']),
+            return {'solguard': 'error: ' + x['error'][:80]}
+        return {'solguard': LEVEL.get(x['solguard'], x['solguard']), 'solguard_instruction': x.get('what'),
+                'solguard_reasons': ' '.join(x.get('factors') or []), 'niosh_table_only': LEVEL.get(x['niosh_site_only']),
                 'body_model_only': LEVEL.get(x['strain_only']),
                 **{k: LEVEL.get(x.get(k)) for k in B.PUBLISHED}}
 

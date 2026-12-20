@@ -56,8 +56,8 @@ export default function App() {
   useEffect(() => { document.documentElement.dataset.theme = theme }, [theme])
   useEffect(() => {   // Settings > Company and display applies the company theme here too
     const on = (e: Event) => { const v = (e as CustomEvent).detail; if (v === 'light' || v === 'dark') setTheme(v) }
-    window.addEventListener('atrium:theme', on)
-    return () => window.removeEventListener('atrium:theme', on)
+    window.addEventListener('solguard:theme', on)
+    return () => window.removeEventListener('solguard:theme', on)
   }, [setTheme])
   const [list, setList] = useState<AnalysisItem[] | null>(null)
   const [droneKey, setDroneKey] = useState(0)   // Site & Drone keeps its work across pages until New analysis
@@ -117,8 +117,8 @@ export default function App() {
     () => { setOffline(true); return [] as AnalysisItem[] }), [])
   useEffect(() => {   // a run started on a page (e.g. the camera search) shows in the top bar at once
     const k = () => { refresh() }
-    window.addEventListener('atrium:runs-changed', k)
-    return () => window.removeEventListener('atrium:runs-changed', k)
+    window.addEventListener('solguard:runs-changed', k)
+    return () => window.removeEventListener('solguard:runs-changed', k)
   }, [refresh])
   useEffect(() => {
     refresh().then((l) => {

@@ -7,4 +7,4 @@ source = "synthetic"
 group = "ral-180w"
 oracle_source = "NIOSH 2016 Criteria for a Recommended Standard (DHHS 2016-106), RAL = 59.9 - 14.1 log10 M; worked out by hand, not by the engine"
 must_fail = ["empty", "fixed_300w"]
-owner = "ATRiUM"
+owner = "SOLGUARD"

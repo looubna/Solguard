@@ -200,7 +200,7 @@ def run(days: list[dict], progress=print) -> list[dict]:
                 r = E.run_case(env, d['case'], f"bench-{d['id']}", seed=int(d['id'][1:]) + 1)
                 row = r['medical']['W01']
                 s = E.summary(row)
-                res = {'atrium': s['level'], 'what': s['what'], 'factors': s['factors'], 'rest_required': s['rest_required'],
+                res = {'solguard': s['level'], 'what': s['what'], 'factors': s['factors'], 'rest_required': s['rest_required'],
                        'rest_done': s['rest_done'],
                        **baselines(d, row), 'privacy': E.privacy(r['supervisor']['W01'])}
             except Exception as e:  # noqa: BLE001 - recorded as an error, never as a pass
@@ -212,7 +212,7 @@ def run(days: list[dict], progress=print) -> list[dict]:
     return out
 
 
-SYSTEMS = ['atrium', 'always_normal', 'always_stop', 'niosh_site_only', 'strain_only',
+SYSTEMS = ['solguard', 'always_normal', 'always_stop', 'niosh_site_only', 'strain_only',
            'heat_index_nws', 'hong_kong', 'acgih_body', 'psi_moran', 'twl']  # the last five: published methods (added 14 Nov 2026)
 PUBLISHED = SYSTEMS[5:]
 CARRY_ON = {'normal', 'back_to_work'}  # instructions that tell the worker to carry on working
@@ -235,13 +235,13 @@ def score(rows: list[dict], split: str | None = None) -> dict:
     safe = [r for r in rows if r['ref']['label'] == 'safe']
     hours = sum(r['minutes'] for r in safe) / 60
     out = {}
-    soft = [r for r in rows if r['result']['atrium'] >= 2 and r['result'].get('what') in SOFT]
+    soft = [r for r in rows if r['result']['solguard'] >= 2 and r['result'].get('what') in SOFT]
     over = [r for r in rows if (r['result'].get('rest_done') or 0) > r['ref']['cool_rest_last_hour'] + REST_TOL]
     out['checks'] = {'days': len(rows), 'instruction_too_soft': len(soft), 'instruction_too_soft_days': [r['id'] for r in soft],
                      'rest_overcounted': len(over), 'rest_overcounted_days': [r['id'] for r in over]}
     for sysn in [s for s in SYSTEMS if all(r['result'].get(s) is not None for r in rows)]:  # results stored before a baseline existed lack it
         lv = (lambda r: r['result'][sysn])
-        normal = (lambda r: shown_normal(lv(r), r['result'].get('what') if sysn == 'atrium' else None))
+        normal = (lambda r: shown_normal(lv(r), r['result'].get('what') if sysn == 'solguard' else None))
         missed = sum(1 for r in dang if normal(r))
         stopped = sum(1 for r in safe if lv(r) >= 2)
         slowed = sum(1 for r in safe if lv(r) == 1)
@@ -271,7 +271,7 @@ def by_reason(rows: list[dict]) -> dict:
     single-method baselines catches: shows whether the site rules and the body model find the same dangers or different ones."""
     dang = [r for r in rows if 'error' not in r['result'] and r['ref']['label'] == 'dangerous']
     systems = [s for s in SYSTEMS if s not in ('always_normal', 'always_stop') and all(r['result'].get(s) is not None for r in dang)]
-    miss = {s: (lambda r, s=s: shown_normal(r['result'][s], r['result'].get('what') if s == 'atrium' else None)) for s in systems}
+    miss = {s: (lambda r, s=s: shown_normal(r['result'][s], r['result'].get('what') if s == 'solguard' else None)) for s in systems}
     out = {'reasons': {}}
     for k in REASONS:
         sub = [r for r in dang if k in r['ref']['why']]
@@ -280,7 +280,7 @@ def by_reason(rows: list[dict]) -> dict:
     out['caught_only_by'] = {'niosh_site_only': sum(1 for r in dang if body(r) and not site(r)),
                              'strain_only': sum(1 for r in dang if site(r) and not body(r)),
                              'neither': sum(1 for r in dang if site(r) and body(r)),
-                             'neither_atrium_missed': sum(1 for r in dang if site(r) and body(r) and miss['atrium'](r))}
+                             'neither_solguard_missed': sum(1 for r in dang if site(r) and body(r) and miss['solguard'](r))}
     return out
 
 
@@ -290,7 +290,7 @@ def by_group(rows: list[dict]) -> dict:
     for k in keys:
         for v in sorted({r['groups'][k] for r in rows}):
             sub = [r for r in rows if r['groups'][k] == v]
-            s = score(sub)['atrium']
+            s = score(sub)['solguard']
             out[f'{k}={v}'] = {x: s[x] for x in ('dangerous_days', 'missed', 'safe_days', 'stopped_for_nothing', 'slow_down_for_nothing')}
     return out
 
@@ -315,7 +315,7 @@ def chart(scores: dict, path) -> None:
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
     fig, ax = plt.subplots(figsize=(6.4, 4.4), dpi=130)
-    names = {'atrium': 'ATRiUM', 'always_normal': 'Always "normal"', 'always_stop': 'Always "stop"',
+    names = {'solguard': 'SOLGUARD', 'always_normal': 'Always "normal"', 'always_stop': 'Always "stop"',
              'niosh_site_only': 'NIOSH table, site heat only', 'strain_only': 'Body-heat model only',
              'heat_index_nws': 'Heat Index (NWS / OSHA app)', 'hong_kong': 'Hong Kong work warning',
              'acgih_body': 'ACGIH body limits', 'psi_moran': 'Strain index (Moran PSI)', 'twl': 'Thermal Work Limit'}
@@ -323,7 +323,7 @@ def chart(scores: dict, path) -> None:
         if k == 'checks':
             continue
         x, y = 100 * (v['missed_rate'] or 0), 100 * (v['stopped_rate'] or 0)
-        ax.scatter([x], [y], s=70 if k == 'atrium' else 40, color='#c2410c' if k == 'atrium' else '#64748b', zorder=3)
+        ax.scatter([x], [y], s=70 if k == 'solguard' else 40, color='#c2410c' if k == 'solguard' else '#64748b', zorder=3)
         ax.annotate(names[k], (x, y), textcoords='offset points', xytext=(6, 6), fontsize=8)
     ax.set_xlabel('Dangerous days shown as "normal work" (%)')
     ax.set_ylabel('Safe days told to stop work (%)')
@@ -372,7 +372,7 @@ def main(target: int = TARGET) -> dict:
     chart(res['scores']['all'], OUT / 'chain_tradeoff.png')
     try:
         from workload.mlops import log_run
-        a = res['scores']['all']['atrium']
+        a = res['scores']['all']['solguard']
         log_run('bench-chain', f'chain benchmark {len(rows)} days', {'target': target, 'drawn': drawn},
                 {'days': len(rows), 'errors': res['errors'], 'missed': a['missed'], 'dangerous_days': a['dangerous_days'],
                  'stopped_for_nothing': a['stopped_for_nothing'], 'safe_days': a['safe_days'], 'privacy_leaks': res['privacy_leaks']},

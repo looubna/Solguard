@@ -1,4 +1,4 @@
-# ATRiUM report card 2.0.0 (2026-11-14T13:34)
+# SOLGUARD report card 2.0.0 (2026-11-14T13:34)
 
 Every approval number of today, with the cases behind it and its margin of error (95 %).
 

@@ -5,7 +5,7 @@ import pytest
 from heatsim import analysis_api, auth, jobs
 from heatsim.api import app
 
-TEST_USER = {'id': 'test', 'email': 'test@atrium.local', 'name': 'Test', 'sites': {'*': 'test'}}
+TEST_USER = {'id': 'test', 'email': 'test@solguard.local', 'name': 'Test', 'sites': {'*': 'test'}}
 
 
 @pytest.fixture(autouse=True)

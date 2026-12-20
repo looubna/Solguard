@@ -1,1 +1,1 @@
-"""ATRiUM Agent 2, Exposure & Recovery (see agent.py)."""
+"""SOLGUARD Agent 2, Exposure & Recovery (see agent.py)."""

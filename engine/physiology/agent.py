@@ -1,4 +1,4 @@
-"""ATRiUM Agent 3, Physiological Monitoring: how is the worker's body responding to the heat and the work?
+"""SOLGUARD Agent 3, Physiological Monitoring: how is the worker's body responding to the heat and the work?
 
 Inputs per wristband reading: heart rate (PPG) with an optional signal quality 0-1 ('hrq'), wrist skin temperature,
 movement (step counter or an accelerometer's activity counts 'acc') and optional worker-reported symptoms. Movement is

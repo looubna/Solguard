@@ -1,4 +1,4 @@
-# ATRiUM Agent 2: Exposure & Recovery
+# SOLGUARD Agent 2: Exposure & Recovery
 
 **Question it answers:** how long has this worker been in hazardous heat, and have they recovered enough?
 

@@ -1,4 +1,4 @@
-"""ATRiUM-Bench: one task format, three data groups, margins of error and a report card for every evaluation.
+"""SOLGUARD-Bench: one task format, three data groups, margins of error and a report card for every evaluation.
 
   stats.py   margins of error: exact intervals for rates, the upper bound when no failure was seen, bootstrap
   tasks.py   the task format (a folder per task), the three data groups (dev / test / field), the runner

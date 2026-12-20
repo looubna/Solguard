@@ -22,7 +22,7 @@ REGISTRY = {
              'published': 'COCO val2017 AP: see the project page (not yet copied here)', 'alternatives': 'ViTPose-B (https://huggingface.co/usyd-community/vitpose-base-simple)'},
     'activity_fast': {'model': 'X-CLIP base patch32 + logistic probe', 'source': 'https://huggingface.co/microsoft/xclip-base-patch32',
                       'licence': 'MIT', 'published': 'Kinetics-400 top-1 80.4 (zero-shot classes differ)', 'alternatives': 'VideoMAE, SigLIP frames'},
-    'activity_slow': {'model': 'InternVL3-1B + ATRiUM LoRA', 'source': 'https://huggingface.co/OpenGVLab/InternVL3-1B-hf', 'licence': 'MIT (Qwen2.5 part Apache-2.0)',
+    'activity_slow': {'model': 'InternVL3-1B + SOLGUARD LoRA', 'source': 'https://huggingface.co/OpenGVLab/InternVL3-1B-hf', 'licence': 'MIT (Qwen2.5 part Apache-2.0)',
                       'published': 'video benchmarks: see the model card (not yet copied here)', 'alternatives': 'Qwen2.5-VL-3B, SmolVLM2'},
     'effort_pose_speed': {'model': 'XGBoost on camera gait + speed', 'source': 'trained here on Slade et al. 2021 (SimTK)', 'licence': 'own model; data MIT use agreement',
                           'published': 'paper: leg IMU 13 % error', 'alternatives': 'Pandolf formula, activity table'},

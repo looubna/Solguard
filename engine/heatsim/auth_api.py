@@ -214,7 +214,7 @@ def global_audit():
 
 
 # ---------------------------------------------------------------- access requests (medical staff) and UAE PASS
-IDENT_COOKIE = 'atrium_national_id'
+IDENT_COOKIE = 'solguard_national_id'
 
 
 class RequestIn(BaseModel):
@@ -260,14 +260,14 @@ def list_requests():
 
 
 def approve(rid: str, site: str, checked: bool, actor: dict) -> dict:
-    """Create the medical account (shared by the endpoint and ATRiUM's command line for a company's first one)."""
+    """Create the medical account (shared by the endpoint and SOLGUARD's command line for a company's first one)."""
     if not checked:
         raise HTTPException(400, 'Check the licence on the health authority register first, then tick the box.')
     rs = auth.requests()
     r = next((x for x in rs if x['id'] == rid), None)
     if r is None:
         raise HTTPException(404, 'No such request.')
-    if actor.get('id') != 'atrium' and not auth.may_handle(actor, {site: 'medical'}):
+    if actor.get('id') != 'solguard' and not auth.may_handle(actor, {site: 'medical'}):
         raise HTTPException(403, 'You can approve medical staff only on sites where you are medical staff yourself.')
     u, pw = auth.create_user(r['email'], r['name'], {site: 'medical'})
     us = auth.users()
@@ -311,7 +311,7 @@ def national_ids():
 @router.get('/auth/national/{key}/start')
 def national_start(key: str, intent: str = 'login'):
     if not nid.available(key):
-        raise HTTPException(503, 'This national digital identity is not switched on for ATRiUM yet.')
+        raise HTTPException(503, 'This national digital identity is not switched on for SOLGUARD yet.')
     return RedirectResponse(nid.authorize_url(key, 'request' if intent == 'request' else 'login'))
 
 

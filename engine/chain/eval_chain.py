@@ -38,13 +38,13 @@ class Env:
         from fastapi.testclient import TestClient
         from heatsim import analysis_api, auth
         from heatsim.api import app
-        self.tmp = Path(tempfile.mkdtemp(prefix='atrium-chain-'))
+        self.tmp = Path(tempfile.mkdtemp(prefix='solguard-chain-'))
         self._saved = (analysis_api.ROOT, auth.DIR, dict(auth.CAPS))
         analysis_api.ROOT = self.tmp / 'analyses'
         analysis_api.ROOT.mkdir()
         auth.DIR = self.tmp / 'auth'
         auth.CAPS['test'] = set().union(*auth.CAPS.values())
-        app.dependency_overrides[auth.current_user] = lambda: {'id': 'chain', 'email': 'chain@atrium.local', 'name': 'Chain test',
+        app.dependency_overrides[auth.current_user] = lambda: {'id': 'chain', 'email': 'chain@solguard.local', 'name': 'Chain test',
                                                                'sites': {'*': 'test'}}
         self.app, self.client, self.api = app, TestClient(app), analysis_api
         # the engine's clock runs from mid-afternoon today: a generated shift (up to 8 h, ending "now") never crosses

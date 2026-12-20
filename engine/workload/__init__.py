@@ -1,4 +1,4 @@
-"""ATRiUM Agent 1, Workload & Activity: recognises what each worker is doing from site cameras (optionally a wrist IMU)
+"""SOLGUARD Agent 1, Workload & Activity: recognises what each worker is doing from site cameras (optionally a wrist IMU)
 and estimates their physical workload with its uncertainty, for the central heat-risk engine.
 
 Modules: video (read), perceive (detect, track, pose), geometry (camera -> site metres), features, activity

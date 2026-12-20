@@ -1,4 +1,4 @@
-# ATRiUM Agents 3, 4, the Central Engine and Agent 6
+# SOLGUARD Agents 3, 4, the Central Engine and Agent 6
 
 All four use transparent rules from published guidance, with no new machine learning. Every number can be traced to its source. They plug into the Workers screen: the level on each tile is now the central engine's.
 
@@ -79,8 +79,8 @@ Three kinds of evidence, as the brief asks:
 | Symptoms (Urgent for heat-stroke signs) | Agent 3 |
 | Wristband unreliable or no signal while in heat | Agent 3 |
 
-4. **Sets the level and urgency.** The level is the highest factor, and never below the heat-strain model's level, with one exception (13 Nov 2026): a stop that comes from body signs alone needs **two kinds** of body sign together (one from the heart rate, one from the core-temperature estimate), or a heat, rule or ISO 7933 sign beside it. One kind alone becomes level 1, "cool off 5 min, the wristband checks again", marked unconfirmed. Emergencies (level 3) and "I feel unwell" are never held back. Why: the heart-rate-based core estimate alone stopped 14 to 37 safe days per 300 in ATRiUM-Bench 2.0.0. Urgency follows the level: routine / check within 15 min / act within 10 min / now.
-4b. **Preventive notes go to the supervisor only (14 Nov 2026).** On the wristband, these mild messages were right (given at a dangerous time) only 10–26 % of the time in ATRiUM-Bench; research on warning systems shows that below 70 % people do worse with the system than without it (Wickens & Dixon 2007) and obey alerts about as often as they are right (Bliss et al. 1995). They now appear only on the supervisor's list, and the worker's level stays 0:
+4. **Sets the level and urgency.** The level is the highest factor, and never below the heat-strain model's level, with one exception (13 Nov 2026): a stop that comes from body signs alone needs **two kinds** of body sign together (one from the heart rate, one from the core-temperature estimate), or a heat, rule or ISO 7933 sign beside it. One kind alone becomes level 1, "cool off 5 min, the wristband checks again", marked unconfirmed. Emergencies (level 3) and "I feel unwell" are never held back. Why: the heart-rate-based core estimate alone stopped 14 to 37 safe days per 300 in SOLGUARD-Bench 2.0.0. Urgency follows the level: routine / check within 15 min / act within 10 min / now.
+4b. **Preventive notes go to the supervisor only (14 Nov 2026).** On the wristband, these mild messages were right (given at a dangerous time) only 10–26 % of the time in SOLGUARD-Bench; research on warning systems shows that below 70 % people do worse with the system than without it (Wickens & Dixon 2007) and obey alerts about as often as they are right (Bliss et al. 1995). They now appear only on the supervisor's list, and the worker's level stays 0:
    - the heat-strain model's first step (level 1), unless the signal is lost, a medical personal limit was crossed, or the heat is at or over the official limit (added after the bench showed 2 days exactly at the limit told "normal work");
    - rest owed while the hour's average is still under the NIOSH limit ("plan a cool break this hour");
    - body not yet recovered at the end of a break ("extend the break"); the wristband says "keep resting", never "back to work";

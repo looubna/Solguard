@@ -1,1 +1,1 @@
-"""ATRiUM Agent 4: acclimatization assessment (heat-exposure history, physiological trend, profile and absences)."""
+"""SOLGUARD Agent 4: acclimatization assessment (heat-exposure history, physiological trend, profile and absences)."""

@@ -26,12 +26,12 @@ def main(argv=None) -> int:
         return 1 if bad else 0
     out = card.OUT / 'runs'
     out.mkdir(parents=True, exist_ok=True)
-    systems = ['atrium'] + sorted({n for s in T.SUITES.values() for n in s['trivial']})
+    systems = ['solguard'] + sorted({n for s in T.SUITES.values() for n in s['trivial']})
     res = {s: T.run(ts, a.split, s) for s in systems}
     for s, r in res.items():
         print(f"{s:12s} {r['passed']}/{r['tasks']} tasks passed ({r['split']})")
     (out / f"run_{a.split or 'all'}.json").write_text(json.dumps({'version': VERSION, **res}, indent=1))
-    return 0 if res['atrium']['passed'] == res['atrium']['tasks'] else 1
+    return 0 if res['solguard']['passed'] == res['solguard']['tasks'] else 1
 
 
 if __name__ == '__main__':

@@ -6,7 +6,7 @@
 
 It also sets today's step in the gradual build-up, as a share of a full day of hot work. It works by **rules only** (NIOSH 2016 and ACGIH), with no machine learning.
 
-Results are logged in MLflow (`agent4-acclimatization`, `agent4-approval`) and LangSmith (`atrium-agent4-acclimatization`).
+Results are logged in MLflow (`agent4-acclimatization`, `agent4-approval`) and LangSmith (`solguard-agent4-acclimatization`).
 
 ## Words used
 
@@ -121,7 +121,7 @@ A basement or a deep floor can be cooler than the site's shade WBGT. Counting th
 
 ### Test 4: LangSmith
 
-Experiment `agent4-53d67a28` on dataset `atrium-agent4-acclimatization`: 40 generated histories and the 15 named cases, real code, with every daily summary and assessment traced.
+Experiment `agent4-53d67a28` on dataset `solguard-agent4-acclimatization`: 40 generated histories and the 15 named cases, real code, with every daily summary and assessment traced.
 
 | Score | Result |
 |---|---|

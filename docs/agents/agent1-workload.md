@@ -1,8 +1,8 @@
-# ATRiUM Agent 1: Workload & Activity Agent
+# SOLGUARD Agent 1: Workload & Activity Agent
 
 Technical report: research, design and product plan. Version 1.0, 2 November 2026.
 
-ATRiUM's worker monitoring has four specialised agents (workload & activity, exposure & recovery, physiology, acclimatisation). They feed a central heat-risk engine and a preventive intervention agent. This report covers **Agent 1** only. Agent 1 recognises what each worker is doing from site cameras, optionally helped by a wrist motion sensor. It turns that into an estimate of physical workload with its uncertainty, without any supervisor typing tasks in.
+SOLGUARD's worker monitoring has four specialised agents (workload & activity, exposure & recovery, physiology, acclimatisation). They feed a central heat-risk engine and a preventive intervention agent. This report covers **Agent 1** only. Agent 1 recognises what each worker is doing from site cameras, optionally helped by a wrist motion sensor. It turns that into an estimate of physical workload with its uncertainty, without any supervisor typing tasks in.
 
 ---
 
@@ -21,7 +21,7 @@ ATRiUM's worker monitoring has four specialised agents (workload & activity, exp
 
 ## 1. When to use "agents" and when to use ML
 
-An ATRiUM agent is a **software component with a fixed input/output contract, its own data-quality checks and its own confidence**. It is not an ML model and not an LLM. Inside each agent, the tool is chosen by the nature of each sub-task:
+A SOLGUARD agent is a **software component with a fixed input/output contract, its own data-quality checks and its own confidence**. It is not an ML model and not an LLM. Inside each agent, the tool is chosen by the nature of each sub-task:
 
 | Use | When the sub-task is | In Agent 1 |
 |---|---|---|
@@ -51,20 +51,20 @@ Evidence base:
 | Data | Mocap-driven Unity synthetic + real (masonry) | 291 h, one fixed camera, one sluice site, 26,991 clips, 12 actions (not public) | Lab, 10 young adults, 10 kg box, side view | 6 Japanese sites, 2.5 h, 6 actions | COA (8 actions, 720 clips), CMA (7 actions, 1,595 clips) |
 | Headline result | 85.7 % (masonry); synthetic + real +21.4 pts, up to +79.3 pts for some actions | Pose only 43–47 %; + proximity 51–54 %; ensemble 57.3 % (F1 0.60, top-4 91 %); ST-GCN 28 % | 3D joints 4.8 cm vs mocap; angles −0.7 ± 9.3°; fuzzy REBA ρ = 0.817; joint strain ≈15 % error | Detection AP 87.9 same site → 77.5 cross-site; actions 60.2 % | AP 95.4 % on both; zero-shot base model 17–29 %; 2 shots/class 72 %, 10 shots 90 % |
 | Main strength | Object context; synthetic data for rare actions | Clean proof that object proximity helps every model (+7–8.5 pts) | Smooth posture score; joint-torque method | Real sites; honest cross-site test; tracks → who/where/when/what | Few-shot site adaptation; robust to blur and occlusion (−2 to −4 pts) |
-| Main weakness for ATRiUM | One trade; BlazePose single-person; sim-to-real details unknown | 57 % on fine classes; one worker per clip; one site; 2D distances lack depth | "Workload" = joint strain, not metabolic rate; needs insoles; lab only | Heavy RGB model; "other" > 50 % of data | Pre-cut clips only (no detection, tracking or task changes); slow (0.2–0.9 clips/s on a 48 GB GPU); no cross-site test |
-| What ATRiUM takes | Tool/material detection near hands; synthetic data for rare classes | Proximity + geometric features; XGBoost + sequence ensemble; coarse workload classes | Joint angles → fuzzy REBA as a separate output; proof that CCTV can't weigh loads | Tracking-by-detection; homography; leave-one-site-out testing | Slow semantic path on tracked crops; site adaptation with few clips |
+| Main weakness for SOLGUARD | One trade; BlazePose single-person; sim-to-real details unknown | 57 % on fine classes; one worker per clip; one site; 2D distances lack depth | "Workload" = joint strain, not metabolic rate; needs insoles; lab only | Heavy RGB model; "other" > 50 % of data | Pre-cut clips only (no detection, tracking or task changes); slow (0.2–0.9 clips/s on a 48 GB GPU); no cross-site test |
+| What SOLGUARD takes | Tool/material detection near hands; synthetic data for rare classes | Proximity + geometric features; XGBoost + sequence ensemble; coarse workload classes | Joint angles → fuzzy REBA as a separate output; proof that CCTV can't weigh loads | Tracking-by-detection; homography; leave-one-site-out testing | Slow semantic path on tracked crops; site adaptation with few clips |
 
 **VTT-ConIoT** (Mäkelä et al. 2021; Zenodo 4683703; CC BY 4.0):
 - 13 workers doing 16 construction activities, with 3 IMUs at 100 Hz plus pose keypoints from video.
 - Published baselines: 89 % (6 classes) and 78 % (16 classes).
-- It is the only public construction dataset with **both** IMU and pose for the same moments. ATRiUM uses it to train the wrist branch and to test camera + IMU fusion (section 9).
+- It is the only public construction dataset with **both** IMU and pose for the same moments. SOLGUARD uses it to train the wrist branch and to test camera + IMU fusion (section 9).
 
 **What the comparison shows:**
 1. **Object context matters**, shown independently by Kim and Kikuta. Carrying vs walking, shovelling vs sweeping and laying bricks vs adjusting posture look alike in pose alone.
 2. **Fine hand-tool classes are hard from a fixed camera** (Kikuta: nailing, wiping, screwing and tying confused; 57 % overall). Their metabolic costs are similar, so for heat Agent 1 **groups classes by workload** and doesn't chase tool-level labels.
 3. **Cross-site performance drops** (Ishioka: −10 AP for detection). Every site needs a short calibration and a little site data, and a model must be judged on sites it has never seen.
 4. **Off-the-shelf vision-language models fail zero-shot** (Chen: 17–29 %). Adapted with a few clips per class they excel, but they are slow and work on clips, not on tracked people.
-5. **No paper estimates metabolic rate from video with validation.** Wang's "workload" is joint strain (torque ÷ strength) with insoles in a lab. ATRiUM therefore estimates metabolic class with explicit uncertainty and plans its own validation study.
+5. **No paper estimates metabolic rate from video with validation.** Wang's "workload" is joint strain (torque ÷ strength) with insoles in a lab. SOLGUARD therefore estimates metabolic class with explicit uncertainty and plans its own validation study.
 
 ---
 
@@ -87,7 +87,7 @@ Evidence base:
 
 **LSTM or Transformer?**
 - With small construction datasets, features and data matter more than architecture. Kikuta found XGBoost within 1–2 points of an LSTM, while ST-GCN failed (28 %) on noisy BlazePose input.
-- ATRiUM starts with **gradient-boosted trees on window features** (explainable, data-efficient). It then adds a temporal network (TCN or a small Transformer encoder) on per-frame features, and uses an **ensemble** as Kikuta did.
+- SOLGUARD starts with **gradient-boosted trees on window features** (explainable, data-efficient). It then adds a temporal network (TCN or a small Transformer encoder) on per-frame features, and uses an **ensemble** as Kikuta did.
 - Transformers become worthwhile once site data grows (thousands of labelled minutes). The choice is made by leave-one-site-out macro-F1, not by fashion.
 
 **Combining pose, objects, proximity and time.** Per frame and per tracked worker:
@@ -160,7 +160,7 @@ Three things must be kept apart:
 
 ### D. Optional wearable
 
-- **Hardware:** the wristbands ATRiUM already uses for heart rate (most include an accelerometer), or a low-cost ESP32-S3 with a 6-axis IMU (e.g. BMI270 or LSM6DSO) over Bluetooth Low Energy. v0.1 streams 1 Hz features; later versions classify on the device (int8 1D-CNN) to save battery.
+- **Hardware:** the wristbands SOLGUARD already uses for heart rate (most include an accelerometer), or a low-cost ESP32-S3 with a 6-axis IMU (e.g. BMI270 or LSM6DSO) over Bluetooth Low Energy. v0.1 streams 1 Hz features; later versions classify on the device (int8 1D-CNN) to save battery.
 - **Who provides what:**
   - The **camera** gives location, posture, objects and context.
   - The **IMU** gives continuous intensity (acceleration magnitude, step cadence) and fine hand activity, even when the worker is hidden.
@@ -272,7 +272,7 @@ benchmark".
    - **Heart rate:** stays with Agent 3 for heat strain (how the body copes), and is a check. Example: high heart
      rate with little movement → check the worker. It is not used for M while it is unclear how much of it is heat.
 3. **The movement → M model is pre-trained on public data with measured oxygen uptake** (WEEE, CC BY 4.0), then
-   re-trained on ATRiUM's own site recordings with a portable gas analyser. Until then it is labelled as an estimate.
+   re-trained on SOLGUARD's own site recordings with a portable gas analyser. Until then it is labelled as an estimate.
 4. **Optional second sensor** (chest or thigh) for leg work, where the wrist sees little. Chest movement improved the
    error from 76 to 69 W per person (borderline).
 
@@ -369,7 +369,7 @@ One message per worker (or anonymous track) every 60 s:
 | COA / CMA (Chen; Yang et al. 2023) | 8 rebar/brick actions; 7 safety actions | On request | Few-shot VLM tests |
 | SODA, MOCS | Site object detection (person, rebar, brick, board, cart, scaffold…; machines) | Check | Object detector fine-tuning |
 | PAMAP2 | IMU + heart rate + activities with known intensity | CC BY 4.0 | Intensity → MET calibration |
-| **ATRiUM site data** | Consented recordings from pilot sites, labelled in CVAT | Own | The product's main training set |
+| **SOLGUARD site data** | Consented recordings from pilot sites, labelled in CVAT | Own | The product's main training set |
 
 ---
 
@@ -523,8 +523,8 @@ A trained layer decides among the activities with real training examples (carryi
   - retention limits, a DPIA per customer, worker information and consultation.
 - **Laws:** GDPR, Swiss nFADP, Korea PIPA.
 - **EU AI Act:**
-  - Emotion recognition at work is banned, and ATRiUM never infers emotion.
-  - Worker-monitoring AI for task allocation or performance is high-risk (Annex III). ATRiUM is health-and-safety only, by contract and design, but plans for high-risk duties anyway (risk management, logs, human oversight, documentation).
+  - Emotion recognition at work is banned, and SOLGUARD never infers emotion.
+  - Worker-monitoring AI for task allocation or performance is high-risk (Annex III). SOLGUARD is health-and-safety only, by contract and design, but plans for high-risk duties anyway (risk management, logs, human oversight, documentation).
   - Application dates are disputed (August 2026 vs December 2027) and to be confirmed on EUR-Lex.
 - **Medical-device boundary:** occupational-safety decision support, no diagnosis; to be confirmed with regulatory counsel.
 - **Licences:** tracked in `docs/agents/licences.md` and settled at public launch (decision of the founder).

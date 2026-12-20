@@ -45,7 +45,7 @@ def start_loops():
     threading.Thread(target=analysis_api.wristsim_loop, daemon=True).start()  # simulated wristbands (testing), if any
     threading.Thread(target=analysis_api.breaks_loop, daemon=True).start()
     threading.Thread(target=settings_api.retention_loop, daemon=True).start()  # delete what is older than the kept periods  # break-start messages to the wristbands
-    if os.environ.get('ATRIUM_LIFECYCLE', '1') != '0':  # daily Agent 1 drift check / re-evaluation (workload/lifecycle.py)
+    if os.environ.get('SOLGUARD_LIFECYCLE', '1') != '0':  # daily Agent 1 drift check / re-evaluation (workload/lifecycle.py)
         threading.Thread(target=analysis_api.lifecycle_loop, daemon=True).start()
     if dji_config.load().get('mqtt'):  # DJI Pilot 2 link: listen to the message server (make djicloud)
         dji_mqtt.start_bridge(dji_config.load())

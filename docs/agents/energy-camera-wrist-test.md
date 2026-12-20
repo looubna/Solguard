@@ -3,7 +3,7 @@
 7 November 2026. Code: `engine/workload/energy_camera.py`, `engine/workload/energy_wrist_camera.py`.
 Results: `docs/agents/energy_camera_results.json`, `docs/agents/energy_wrist_camera_results.json`.
 
-**Inputs allowed:** only what ATRiUM has on site: the cameras (with the pose model) and the wristband's movement
+**Inputs allowed:** only what SOLGUARD has on site: the cameras (with the pose model) and the wristband's movement
 sensor (IMU). No heart rate, no chest strap, no insoles, no leg sensors.
 
 ## Words used
@@ -87,7 +87,7 @@ speed with 10 % error. WEEE has no video, so no pose angles.
   (the WEEE test found measured walking up to twice the published formulas).
 - The wrist helps a little where the arms carry the effort; cycling (legs) is where it is weakest.
 
-## What it means for ATRiUM
+## What it means for SOLGUARD
 
 1. **Camera + pose + speed can give M within about 10 %** for walking-type work, on new people, without any extra
    device. That is inside the 10–15 % target (ISO 8996 level 3). A ±10 % error in M moves RAL by about 0.6 °C and REL

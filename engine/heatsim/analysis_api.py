@@ -5202,7 +5202,7 @@ def _working_m(wl_: dict, m_series: list[dict], reg_w: dict | None) -> float:
     """The working M for work minutes nothing measured (workrest.hour_twa's m_default). Agent 1's M, unless it came from
     rest only (the camera saw the worker only while resting, e.g. working inside the building and resting outside):
     rest is not the work, so the register's typical rate for the trade, else the engine's cautious default (very heavy).
-    ATRiUM-Bench 1.3.0 close calls: the rest M (184 W) stood in for unseen heavy work and gave "back to work" over the limit."""
+    SOLGUARD-Bench 1.3.0 close calls: the rest M (184 W) stood in for unseen heavy work and gave "back to work" over the limit."""
     from central.engine import ACGIH_W, UNKNOWN_EFFORT
     from workload.workload import REGISTER
     rest_only = wl_.get('activity') == 'idle' or (m_series and all(m.get('activity') == 'idle' for m in m_series))

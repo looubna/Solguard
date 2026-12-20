@@ -39,7 +39,7 @@ CLOTHING = ['work_clothes', 'double_layer_cloth', 'vapour_barrier']
 CAMERA_METHODS = {'pose_speed_model', 'pandolf', 'garg', 'activity_table'}
 JUDGE_MODEL = 'claude-opus-5-5'
 
-RULES = """ATRiUM Agent 1 -> NIOSH workflow (what a correct trace must show)
+RULES = """SOLGUARD Agent 1 -> NIOSH workflow (what a correct trace must show)
 
 Each rule judges its own step only. A wrong value in an earlier step fails that step's rule; later rules are checked
 against the values the trace actually used (e.g. a wrong limit type fails R5 only, not R6 or R8).
@@ -465,12 +465,12 @@ def _safe(fn, *a):
 
 # ================================================================== LangSmith
 
-def to_langsmith(items: list[dict], dataset: str = 'atrium-agent1-niosh-traces') -> dict:
+def to_langsmith(items: list[dict], dataset: str = 'solguard-agent1-niosh-traces') -> dict:
     """Traces -> a LangSmith dataset; the judge -> an experiment, scored per rule against the expected answers."""
     from langsmith import Client, evaluate
     client = Client()
     if not client.has_dataset(dataset_name=dataset):
-        ds = client.create_dataset(dataset, description='ATRiUM Agent 1 -> NIOSH traces (live test stream, synthetic test '
+        ds = client.create_dataset(dataset, description='SOLGUARD Agent 1 -> NIOSH traces (live test stream, synthetic test '
                                                         'workers; clean + one planted error each). Numbers only, no images.')
         client.create_examples(dataset_id=ds.id, examples=[
             {'inputs': {'trace': it['trace']}, 'outputs': {'expected_fail': it['expected_fail'], 'planted': it['planted']}}
@@ -581,7 +581,7 @@ def _clean_trace(t: dict) -> dict:
     return t
 
 
-def langsmith_replay(items: list[dict], verdicts: dict, judge: str, dataset: str = 'atrium-agent1-niosh-traces',
+def langsmith_replay(items: list[dict], verdicts: dict, judge: str, dataset: str = 'solguard-agent1-niosh-traces',
                      prefix: str = 'agent1-judge') -> dict:
     """Upload the traces as a LangSmith dataset and one experiment: each example is replayed as Agent 1 -> effort ->
     central engine (NIOSH) -> judge, as nested runs, and scored against the planted errors. verdicts: {trace id:
@@ -589,7 +589,7 @@ def langsmith_replay(items: list[dict], verdicts: dict, judge: str, dataset: str
     from langsmith import Client, evaluate, traceable
     client = Client()
     if not client.has_dataset(dataset_name=dataset):
-        ds = client.create_dataset(dataset, description='ATRiUM Agent 1 -> NIOSH: 55 worker-minutes from the live test stream '
+        ds = client.create_dataset(dataset, description='SOLGUARD Agent 1 -> NIOSH: 55 worker-minutes from the live test stream '
                                                         '(synthetic test workers) + one copy of each with one planted error. '
                                                         'Numbers and activity names only.')
         client.create_examples(dataset_id=ds.id, examples=[

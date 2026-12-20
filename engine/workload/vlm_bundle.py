@@ -133,7 +133,7 @@ def pack():
         wr.writerow(['id', 'dataset', 'clip', 'label', 'group', 'fold'])
         for r, f in zip(rows, fold):
             wr.writerow([r[0], r[1], r[2], r[3], r[4], int(f)])
-    with zipfile.ZipFile(OUT.parent / 'atrium_vlm_bundle.zip', 'w', zipfile.ZIP_STORED) as zf:
+    with zipfile.ZipFile(OUT.parent / 'solguard_vlm_bundle.zip', 'w', zipfile.ZIP_STORED) as zf:
         zf.write(OUT / 'index.csv', 'index.csv')
         for r in rows:
             zf.write(IMG / f'{r[0]}.jpg', f'images/{r[0]}.jpg')

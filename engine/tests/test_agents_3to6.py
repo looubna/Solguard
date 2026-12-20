@@ -536,7 +536,7 @@ def test_feeling_unwell_stops_work_without_a_second_sign():
 
 
 def test_preventive_notes_go_to_the_supervisor_only():
-    """14 Nov 2026: on the wristband these were right 10-26 % of the time (ATRiUM-Bench); below 70 % alerts get ignored."""
+    """14 Nov 2026: on the wristband these were right 10-26 % of the time (SOLGUARD-Bench); below 70 % alerts get ignored."""
     acc = {'status': 'acclimatized', 'acclimatized': True}
     a = CE.assess('W', exposure={'wbgt': 24.0, 'state': 'work'}, acclim=acc, strain={'level': 1, 'signal': 'ok', 'reasonKeys': ['core_rising']})
     p = A6.plan(a, {'wbgt': 24.0, 'state': 'work'})

@@ -240,7 +240,7 @@ def build() -> dict:
     return card
 
 
-NAMES = {'atrium': 'ATRiUM', 'always_normal': 'Always "normal"', 'always_stop': 'Always "stop"',
+NAMES = {'solguard': 'SOLGUARD', 'always_normal': 'Always "normal"', 'always_stop': 'Always "stop"',
          'niosh_site_only': 'NIOSH table, site heat only', 'strain_only': 'Body-heat model only',
          'heat_index_nws': 'Heat Index (NWS / OSHA-NIOSH app)', 'hong_kong': 'Hong Kong Heat Stress at Work Warning',
          'acgih_body': 'ACGIH body limits (wristband)', 'psi_moran': 'Physiological Strain Index (Moran)',
@@ -254,7 +254,7 @@ def benchmarks(out: Path = OUT) -> dict:
     if cb:
         from bench import chain_bench as B
         body = {'core_high_unacclimatized', 'heat_strain', 'hr_sustained_above_limit', 'slow_hr_recovery', 'symptoms'}
-        st = [r for r in cb['rows'] if r['ref']['label'] == 'safe' and (r['result'].get('atrium') or 0) >= 2]
+        st = [r for r in cb['rows'] if r['ref']['label'] == 'safe' and (r['result'].get('solguard') or 0) >= 2]
         by_body = sum(1 for r in st if body & set(r['result'].get('factors') or []))
         b['chain_stop_causes'] = {'stopped': len(st), 'body_signs': by_body, 'other': len(st) - by_body}
         b['chain'] = {'drawn': cb['drawn'], 'days': cb['days'], 'errors': cb['errors'], 'privacy_leaks': cb['privacy_leaks'],
@@ -284,7 +284,7 @@ def write(card: dict, out: Path = OUT) -> list[Path]:
     out.mkdir(parents=True, exist_ok=True)
     pj, pm, ph = out / 'report_card.json', out / 'report_card.md', out / 'report_card.html'
     pj.write_text(json.dumps(card, indent=1, default=str))
-    md = [f"# ATRiUM report card {card['version']} ({card['made']})", '',
+    md = [f"# SOLGUARD report card {card['version']} ({card['made']})", '',
           'Every approval number of today, with the cases behind it and its margin of error (95 %).', '',
           '| Part | What is measured | Value | Required | Status | Cases and margin of error | What it does not show |',
           '|---|---|---|---|---|---|---|']
@@ -314,7 +314,7 @@ def _html(card: dict) -> str:
     s = card['summary']
     extra = _bench_html(card.get('benchmarks') or {})
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ATRiUM report card</title><style>
+<title>SOLGUARD report card</title><style>
 :root{{--bg:#fff;--fg:#1d1d1f;--mut:#5f6368;--line:#e3e3e3;--part:#f6f1ec;--ok:#1e7d3a;--warn:#b3401a;--none:#7a7a7a}}
 @media (prefers-color-scheme:dark){{:root{{--bg:#16181b;--fg:#ececec;--mut:#a0a4a8;--line:#30343a;--part:#24211e;--ok:#5cc27c;--warn:#ff8a5c;--none:#9a9a9a}}}}
 body{{background:var(--bg);color:var(--fg);font:14px/1.45 -apple-system,'Segoe UI',Arial,sans-serif;margin:24px 16px;max-width:1300px}}
@@ -328,7 +328,7 @@ tr.part td{{background:var(--part);font-weight:600}} .num{{white-space:nowrap;fo
 .b.ok{{color:var(--ok)}} .b.warn{{color:var(--warn)}} .b.none{{color:var(--none)}}
 .box{{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:0 0 16px}}
 </style></head><body>
-<h1>ATRiUM report card {e(card['version'])}</h1>
+<h1>SOLGUARD report card {e(card['version'])}</h1>
 <p>Made {e(card['made'])} from the stored results (nothing re-run). For each approval number: how many cases stand behind it and its
 margin of error (95 %). For safety numbers with no failure, "could be up to" is the highest failure rate still possible with this many cases;
 claiming below 1 % needs {s['cases_needed_for_1pct']} cases with no failure.</p>
@@ -355,15 +355,15 @@ def _reason_html(br: dict | None) -> str:
     from bench.chain_bench import REASONS
     e = html.escape
     trs = ''.join(f'<tr><td>{e(REASONS[k])}</td><td class="num">{v["days"]}</td><td class="num">{v["niosh_site_only"]}</td>'
-                  f'<td class="num">{v["strain_only"]}</td><td class="num">{v["atrium"]}</td></tr>' for k, v in br['reasons'].items())
+                  f'<td class="num">{v["strain_only"]}</td><td class="num">{v["solguard"]}</td></tr>' for k, v in br['reasons'].items())
     o = br['caught_only_by']
     return f"""<h3>Missed dangerous days, by why the day is dangerous</h3>
 <div class="wrap"><table><thead><tr><th>Why the day is dangerous (a day can have several reasons)</th><th>Days</th>
-<th>NIOSH table, site heat only, misses</th><th>Body-heat model only misses</th><th>ATRiUM misses</th></tr></thead><tbody>{trs}</tbody></table></div>
+<th>NIOSH table, site heat only, misses</th><th>Body-heat model only misses</th><th>SOLGUARD misses</th></tr></thead><tbody>{trs}</tbody></table></div>
 <p>The two single methods find <b>different</b> dangers: {o['niosh_site_only']} dangerous days are caught only by the NIOSH table (it reads the site:
 the heat is over the limit before the body shows it), {o['strain_only']} only by the body-heat model (it reads the person: a worker heating up
-on a day the average-person table calls acceptable), and {o['neither']} by neither (mostly new and returning workers: caught in ATRiUM by
-Agent 4's used-to-the-heat status and Agent 2's real rest; ATRiUM misses {o['neither_atrium_missed']} of them). The NIOSH table looks better
+on a day the average-person table calls acceptable), and {o['neither']} by neither (mostly new and returning workers: caught in SOLGUARD by
+Agent 4's used-to-the-heat status and Agent 2's real rest; SOLGUARD misses {o['neither_solguard_missed']} of them). The NIOSH table looks better
 overall because most days here are "above the limit" days and the reference labels are themselves computed with the NIOSH formulas,
 which favours it; only measured body temperatures on a real site remove that bias.</p>"""
 
@@ -377,7 +377,7 @@ def _hard_html(h: dict) -> str:
            'close to the limit, its two groups are easy to tell apart, each day is one worker for 1.5-3 h, the bodies are invented, '
            'and the reference uses the same NIOSH formulas as the system. Each test below answers one of them.</p>']
 
-    def row(name, s, p='atrium'):
+    def row(name, s, p='solguard'):
         return (f'<tr><td>{e(name)}</td><td class="num">{s.get(f"{p}_missed")}</td><td class="num">{s.get(f"{p}_stopped_for_nothing")}</td>'
                 f'<td class="num">{s.get(f"{p}_slow_down_for_nothing")}</td></tr>')
     bl = h.get('borderline')
@@ -385,7 +385,7 @@ def _hard_html(h: dict) -> str:
         trs = ''.join(f'<tr><td>{e(k)}</td><td class="num">{v["days"]}</td><td class="num">{v["carry_on"]}</td><td class="num">{v["slow_down"]}</td>'
                       f'<td class="num">{v["stop"]}</td><td class="num">{v["niosh_site_only_stop"]}</td></tr>' for k, v in bl['by_closeness'].items())
         out.append(f"""<h3>1. Borderline days (left out of the main benchmark): {bl['summary']['days']}</h3>
-<p>No right answer here, so this shows what ATRiUM says as the day gets closer to the limit. Over the limit but by less than 1 C:
+<p>No right answer here, so this shows what SOLGUARD says as the day gets closer to the limit. Over the limit but by less than 1 C:
 {bl['summary']['over_limit_shown_normal']} of {bl['summary']['over_limit_days']} days told to carry on.</p>
 <div class="wrap"><table><thead><tr><th>Heat vs limit, last hour</th><th>Days</th><th>Carry on</th><th>Slow down</th><th>Stop</th>
 <th>NIOSH table alone: stop</th></tr></thead><tbody>{trs}</tbody></table></div>""")
@@ -393,9 +393,9 @@ def _hard_html(h: dict) -> str:
         c = h.get(key)
         if c:
             s = c['summary']
-            trs = ''.join(row(NAMES.get(k, k), s, k) for k in ('atrium', 'niosh_site_only', 'strain_only'))
-            out.append(f"""<h3>{title}: 300 dangerous + 300 safe days</h3><p>{note}. ATRiUM misses {s['atrium_missed']} of 300
-(could be up to {_pct(s['atrium_missed_upper_95'])}). This test found a real mistake in version 1: after a break, work that no camera
+            trs = ''.join(row(NAMES.get(k, k), s, k) for k in ('solguard', 'niosh_site_only', 'strain_only'))
+            out.append(f"""<h3>{title}: 300 dangerous + 300 safe days</h3><p>{note}. SOLGUARD misses {s['solguard_missed']} of 300
+(could be up to {_pct(s['solguard_missed_upper_95'])}). This test found a real mistake in version 1: after a break, work that no camera
 saw (inside the building) was given the effort measured while the worker rested; 7 of 300 days were shown as "back to work".
 Fixed (the trade's typical effort, else very heavy) and kept as a planted bug below.</p>
 <div class="wrap"><table><thead><tr><th>System</th><th>Dangerous missed</th><th>Safe stopped</th><th>Safe slowed</th></tr></thead>
@@ -403,26 +403,26 @@ Fixed (the trade's typical effort, else very heavy) and kept as a planted bug be
     sh = h.get('shift')
     if sh:
         s = sh['summary']
-        trs = ''.join(row(NAMES.get(k, k), s, k) for k in ('atrium', 'niosh_site_only', 'strain_only'))
+        trs = ''.join(row(NAMES.get(k, k), s, k) for k in ('solguard', 'niosh_site_only', 'strain_only'))
         hrs = ''.join(f'<tr><td class="num">{k}</td><td class="num">{v["missed"]} of {v["dangerous_days"]}</td>'
                       f'<td class="num">{v["stopped_for_nothing"]} of {v["safe_days"]}</td></tr>' for k, v in sh['by_hour'].items())
         out.append(f"""<h3>3. Full shifts: {s['shifts']} shifts of 8 h, 3 workers each, judged every hour</h3>
-<p>{s['checks']} worker-hours ({s['atrium_dangerous_days']} dangerous, {s['atrium_safe_days']} safe). Dangerous hours missed:
-<b>{s['atrium_missed']}</b> (could be up to {_pct(s['atrium_missed_upper_95'])}). Workers who became in danger: {s['workers_in_danger']};
+<p>{s['checks']} worker-hours ({s['solguard_dangerous_days']} dangerous, {s['solguard_safe_days']} safe). Dangerous hours missed:
+<b>{s['solguard_missed']}</b> (could be up to {_pct(s['solguard_missed_upper_95'])}). Workers who became in danger: {s['workers_in_danger']};
 missed in their first dangerous hour: {s['first_danger_hour_missed']}. Health values on supervisor screens: {s['privacy_leaks']}.</p>
 <div class="wrap"><table><thead><tr><th>System</th><th>Dangerous hours missed</th><th>Safe hours stopped</th><th>Safe hours slowed</th></tr></thead>
 <tbody>{trs}</tbody></table></div>
-<div class="wrap"><table><thead><tr><th>Hour of the shift</th><th>ATRiUM missed</th><th>ATRiUM stopped for nothing</th></tr></thead><tbody>{hrs}</tbody></table></div>""")
+<div class="wrap"><table><thead><tr><th>Hour of the shift</th><th>SOLGUARD missed</th><th>SOLGUARD stopped for nothing</th></tr></thead><tbody>{hrs}</tbody></table></div>""")
     pr = h.get('prospie')
     if pr:
         s = pr['summary']
-        trs = ''.join(row(NAMES.get(k, k), s, k) for k in ('atrium', 'niosh_site_only', 'strain_only'))
+        trs = ''.join(row(NAMES.get(k, k), s, k) for k in ('solguard', 'niosh_site_only', 'strain_only'))
         out.append(f"""<h3>4. Real bodies: {s['trials']} PROSPIE trials, {s['people']} people</h3>
 <p>Measured heart rate replayed as the wristband; the referee is the measured rectal temperature (dangerous from 38.5 C, safe
 under 38.0 C), not a formula. The body-heat models were retrained without the people being replayed (2 groups of people).
 Dangerous trials: {s['dangerous_trials']} (checked the minute the core reached 38.5 C); safe trials: {s['safe_trials']}
-({s['safe_checks']} checks every 30 min); in between: {s['borderline_trials']}. ATRiUM misses <b>{s['atrium_missed']}</b> of
-{s['dangerous_trials']} (could be up to {_pct(s['atrium_missed_upper_95'])}). On the safe trials it stops almost always: the chamber
+({s['safe_checks']} checks every 30 min); in between: {s['borderline_trials']}. SOLGUARD misses <b>{s['solguard_missed']}</b> of
+{s['dangerous_trials']} (could be up to {_pct(s['solguard_missed_upper_95'])}). On the safe trials it stops almost always: the chamber
 heat is over the NIOSH limit for these unacclimatized people, and body signs also fire (the body model raises false alarms on
 real people: a known weakness, too few safe trials here to tune it).</p>
 <div class="wrap"><table><thead><tr><th>System</th><th>Dangerous missed</th><th>Safe checks stopped</th><th>Safe checks slowed</th></tr></thead>
@@ -430,16 +430,16 @@ real people: a known weakness, too few safe trials here to tune it).</p>
     ph = h.get('phs')
     if ph:
         s, a = ph['summary'], ph['niosh_label_vs_phs_label']
-        trs = ''.join(row(NAMES.get(k, k), s, k) for k in ('atrium', 'niosh_site_only', 'strain_only'))
+        trs = ''.join(row(NAMES.get(k, k), s, k) for k in ('solguard', 'niosh_site_only', 'strain_only'))
         agree = ''.join(f'<tr><td>NIOSH reference: {k}</td>' + ''.join(f'<td class="num">{a[k][j]}</td>' for j in ('dangerous', 'safe', 'borderline')) + '</tr>' for k in a)
         out.append(f"""<h3>5. A second referee from another standard: ISO 7933 (Predicted Heat Strain)</h3>
 <p>A heat-balance model of the body (sweat, skin, core), not the NIOSH formulas: a day is dangerous when the predicted rectal
 temperature reaches 38.0 C, safe under 37.6 C. Applied to all {s['days']} generated days above. Dangerous by ISO 7933:
-{s['phs_dangerous']}; ATRiUM misses <b>{s['atrium_missed']}</b> (could be up to {_pct(s['atrium_missed_upper_95'])}): all are days the
+{s['phs_dangerous']}; SOLGUARD misses <b>{s['solguard_missed']}</b> (could be up to {_pct(s['solguard_missed_upper_95'])}): all are days the
 NIOSH reference calls safe or borderline, with a predicted core just over the line (38.0-38.3 C), mostly carrying or digging in the sun.
 The two referees disagree on many days (table below): which days are "dangerous" depends on the standard, so a single reference
 overstates how sure any score is. Inputs ISO 7933 needs and the site does not give were estimated (radiant temperature from the WBGT,
-wind 1 m/s, clothing 0.6 clo, standard body), so its labels carry that uncertainty too. ATRiUM follows NIOSH for stops; the
+wind 1 m/s, clothing 0.6 clo, standard body), so its labels carry that uncertainty too. SOLGUARD follows NIOSH for stops; the
 ISO 7933 prediction now goes to the supervisor (next section), so the days it alone flags still count as missed here.</p>
 <div class="wrap"><table><thead><tr><th>System (ISO 7933 labels)</th><th>Dangerous missed</th><th>Safe stopped</th><th>Safe slowed</th></tr></thead>
 <tbody>{trs}</tbody></table></div>
@@ -456,11 +456,11 @@ def _false_alarm_html(out: Path = OUT) -> str:
     e = html.escape
     variants = [('ISO 7933 on the wristband, 30 min', out / 'iso_ahead_30min'), ('... 15 min', out / 'iso_ahead_15min'),
                 ('... 5 min', out / 'iso_ahead_5min')]
-    sets = [('Main benchmark (300 dangerous, 300 safe days)', 'chain_bench.json', lambda d: d['scores']['all']['atrium']),
-            ('Close calls (300 + 300)', 'chain_hard_close.json', lambda d: {k[7:]: v for k, v in d['summary'].items() if k.startswith('atrium_')}),
-            ('Full shifts (worker-hours)', 'chain_hard_shift.json', lambda d: {k[7:]: v for k, v in d['summary'].items() if k.startswith('atrium_')}),
-            ('Real bodies (PROSPIE checks)', 'chain_hard_prospie.json', lambda d: {k[7:]: v for k, v in d['summary'].items() if k.startswith('atrium_')}),
-            ('ISO 7933 referee (1500 days)', 'chain_hard_phs.json', lambda d: {k[7:]: v for k, v in d['summary'].items() if k.startswith('atrium_')})]
+    sets = [('Main benchmark (300 dangerous, 300 safe days)', 'chain_bench.json', lambda d: d['scores']['all']['solguard']),
+            ('Close calls (300 + 300)', 'chain_hard_close.json', lambda d: {k.removeprefix('solguard_'): v for k, v in d['summary'].items() if k.startswith('solguard_')}),
+            ('Full shifts (worker-hours)', 'chain_hard_shift.json', lambda d: {k.removeprefix('solguard_'): v for k, v in d['summary'].items() if k.startswith('solguard_')}),
+            ('Real bodies (PROSPIE checks)', 'chain_hard_prospie.json', lambda d: {k.removeprefix('solguard_'): v for k, v in d['summary'].items() if k.startswith('solguard_')}),
+            ('ISO 7933 referee (1500 days)', 'chain_hard_phs.json', lambda d: {k.removeprefix('solguard_'): v for k, v in d['summary'].items() if k.startswith('solguard_')})]
     trs = []
     for name, f, get in sets:
         if not (before / f).exists() or not (out / f).exists():
@@ -473,8 +473,8 @@ def _false_alarm_html(out: Path = OUT) -> str:
         if not f.exists():
             return None
         x = json.loads(f.read_text())['summary']
-        h = x['atrium_safe_days']
-        return (round(8 * x['atrium_stopped_for_nothing'] / h, 2), round(8 * x['atrium_slow_down_for_nothing'] / h, 2), x['atrium_missed'])
+        h = x['solguard_safe_days']
+        return (round(8 * x['solguard_stopped_for_nothing'] / h, 2), round(8 * x['solguard_slow_down_for_nothing'] / h, 2), x['solguard_missed'])
     pd_rows = [('Before the changes', before / 'chain_hard_shift.json'), *[(n, d / 'chain_hard_shift.json') for n, d in variants],
                ('Chosen: ISO 7933 to the supervisor only', out / 'chain_hard_shift.json')]
     pdt = ''.join(f'<tr><td>{e(n)}</td><td class="num">{v[2]}</td><td class="num">{v[0]}</td><td class="num">{v[1]}</td></tr>'
@@ -503,7 +503,7 @@ false stops 0.243 &rarr; 0.274 per hour).</p>
 <p>Approval gates (14 Nov 2026): no danger missed on any set, and at least {L.RIGHT_MIN:g} % of stop alerts and of mild messages given at a
 dangerous time (sources in the next section). The earlier limits (2.0 needless stops per worker-week, 1.7 mild messages per
 worker-day, 7.5 % safe days stopped) were our own results plus a small margin, not research, and were removed.</p>
-<div class="wrap"><table><thead><tr><th>Approval gate (ATRiUM-Bench)</th><th>Now</th><th>Limit</th></tr></thead><tbody>{gates}</tbody></table></div>"""
+<div class="wrap"><table><thead><tr><th>Approval gate (SOLGUARD-Bench)</th><th>Now</th><th>Limit</th></tr></thead><tbody>{gates}</tbody></table></div>"""
 
 
 RESEARCH = [  # (system, who uses it, source)
@@ -519,7 +519,7 @@ RESEARCH = [  # (system, who uses it, source)
      'ACGIH TLV, as quoted in NIOSH 2016 chapter 7'),
     ('psi_moran', 'Research strain index behind the US Army field monitor',
      'Moran, Shitzer & Pandolf 1998, Am J Physiol 275:R129; Buller et al. (US Army, USARIEM)'),
-    ('strain_only', "ATRiUM's own body model alone (no heat map, no rules)", '-'),
+    ('strain_only', "SOLGUARD's own body model alone (no heat map, no rules)", '-'),
 ]
 SETS = [('Main (600 days)', 'chain_bench.json', lambda d: d['scores']['all']), ('Close calls (600 days)', 'chain_hard_close.json', lambda d: d['scores']),
         ('Full shifts (worker-hours)', 'chain_hard_shift.json', lambda d: d['scores']),
@@ -527,39 +527,39 @@ SETS = [('Main (600 days)', 'chain_bench.json', lambda d: d['scores']['all']), (
 
 
 def _research_html(out: Path = OUT) -> str:
-    """ATRiUM next to published methods on the same days: danger missed and how often each one's alerts are right."""
+    """SOLGUARD next to published methods on the same days: danger missed and how often each one's alerts are right."""
     from chain import lifecycle as L
     e = html.escape
     sc = {n: get(json.loads((out / f).read_text())) for n, f, get in SETS if (out / f).exists()}
-    if not sc or 'stops_right_share' not in next(iter(sc.values()))['atrium']:
+    if not sc or 'stops_right_share' not in next(iter(sc.values()))['solguard']:
         return ''
     p = lambda x: '-' if x is None else f'{100 * x:.0f} %'
     tables = []
     for n, s in sc.items():
         trs = []
-        for k in ['atrium'] + [k for k, _, _ in RESEARCH]:
+        for k in ['solguard'] + [k for k, _, _ in RESEARCH]:
             v = s.get(k)
             if not v:
                 continue
             bad = lambda x: x is not None and 100 * x < L.RIGHT_MIN
-            cell = lambda x, cnt: f'<td class="num">{"<b>" if k == "atrium" else ""}{p(x)}{"</b>" if k == "atrium" else ""} ({cnt})' + \
+            cell = lambda x, cnt: f'<td class="num">{"<b>" if k == "solguard" else ""}{p(x)}{"</b>" if k == "solguard" else ""} ({cnt})' + \
                                   (' <span class="b warn">below 70 %</span>' if bad(x) else '') + '</td>'
-            trs.append(f'<tr><td>{"<b>ATRiUM</b>" if k == "atrium" else e(NAMES.get(k, k))}</td>'
+            trs.append(f'<tr><td>{"<b>SOLGUARD</b>" if k == "solguard" else e(NAMES.get(k, k))}</td>'
                        f'<td class="num">{v["missed"]} of {v["dangerous_days"]}</td>{cell(v["stops_right_share"], v["stops"])}'
                        f'{cell(v["mild_right_share"], v["mild"])}</tr>')
         tables.append(f'<h3>{e(n)}</h3><div class="wrap"><table><thead><tr><th>System</th><th>Dangerous missed</th>'
                       f'<th>Stop alerts right (number of stops)</th><th>Mild messages right (number)</th></tr></thead><tbody>{"".join(trs)}</tbody></table></div>')
     src = ''.join(f'<tr><td>{e(NAMES.get(k, k))}</td><td>{e(who)}</td><td class="cav">{e(s)}</td></tr>' for k, who, s in RESEARCH)
-    return f"""<h2>ATRiUM against published methods</h2>
+    return f"""<h2>SOLGUARD against published methods</h2>
 <p>The same days run through methods a site or a researcher uses today. "Right" = the alert was given at a time the reference calls
-dangerous (borderline times count as not right). Required for ATRiUM: no danger missed, and at least {L.RIGHT_MIN:g} % of its alerts right,
+dangerous (borderline times count as not right). Required for SOLGUARD: no danger missed, and at least {L.RIGHT_MIN:g} % of its alerts right,
 {L.RIGHT_TARGET:g} % as a target. Why 70 %: below it people do worse with a warning system than without one (Wickens &amp; Dixon 2007,
 review of imperfect warning systems), because about 90 % of people obey alerts about as often as the alerts turn out right
 (Bliss, Gilson &amp; Deaton 1995); benefits held above 80 % (Xu, Wickens &amp; Rantanen 2007). A supervisor's load is limited by the
 industrial alarm standards (ISA-18.2 / IEC 62682 / EEMUA 191: about 6 alerts an hour acceptable, more than 10 in 10 minutes a flood); it
 depends on crew size and is measured on a site (Measures tab).</p>
 <p><b>Fairness:</b> the generated days are labelled from NIOSH, so a method built on another standard (Heat Index, Hong Kong) looks wrong where
-it disagrees with NIOSH even if it is right, and ATRiUM, built on NIOSH, has an advantage. The ACGIH heart-rate rule is also part of the
+it disagrees with NIOSH even if it is right, and SOLGUARD, built on NIOSH, has an advantage. The ACGIH heart-rate rule is also part of the
 reference label (on the generator's planned heart rate, not the measured one). The real-body set is the fair comparison: its answer is
 the core temperature that was measured. Not included: machine-learning studies and commercial devices (models and data not public).</p>
 {''.join(tables)}
@@ -592,7 +592,7 @@ per activity, the worker's limit and build-up), not by the system. Drawn {sum(d.
 {d['borderline']} too close to the limit to call (left out). Errors while running: {c['errors']}. Health values on supervisor screens: {c['privacy_leaks']}.</p>
 <div class="wrap"><table><thead><tr><th>System</th><th>Dangerous days shown as "normal"</th><th>Safe days told to stop</th>
 <th>Safe days told to slow down</th></tr></thead><tbody>{''.join(trs)}</tbody></table></div>
-<p>ATRiUM's {b.get('chain_stop_causes', {}).get('stopped', 0)} stops on safe days: {b.get('chain_stop_causes', {}).get('body_signs', 0)} come from
+<p>SOLGUARD's {b.get('chain_stop_causes', {}).get('stopped', 0)} stops on safe days: {b.get('chain_stop_causes', {}).get('body_signs', 0)} come from
 body signs (core estimate or heart rate), which the reference cannot judge because it knows the heat, not the body; {b.get('chain_stop_causes', {}).get('other', 0)}
 come from the heat and rest rules (mostly rest counted only in a cool place, stricter than NIOSH's hour average).</p>
 <p>Further checks on all {chk.get('days', 0)} days: level 2 or more with a soft instruction (slow down, normal, back to work):
@@ -600,7 +600,7 @@ come from the heat and rest rules (mostly rest counted only in a cool place, str
 {_speed_html(c.get('speed'))}
 <p><img src="chain_tradeoff.png" alt="Trade-off chart: danger missed against safe days stopped, one point per system" style="max-width:640px;width:100%"></p>
 {_reason_html(c.get('by_reason'))}
-{f'<h3>ATRiUM by group (only groups with a miss or a needless stop)</h3><div class="wrap"><table><thead><tr><th>Group</th><th>Missed</th><th>Stopped for nothing</th><th>Slowed for nothing</th></tr></thead><tbody>{grp}</tbody></table></div>' if grp else ''}""")
+{f'<h3>SOLGUARD by group (only groups with a miss or a needless stop)</h3><div class="wrap"><table><thead><tr><th>Group</th><th>Missed</th><th>Stopped for nothing</th><th>Slowed for nothing</th></tr></thead><tbody>{grp}</tbody></table></div>' if grp else ''}""")
     o = b.get('oracle')
     if o:
         trs = ''.join(f'<tr><td>{e(k)}</td><td class="num">{o["compared"][k]}</td><td class="num">{o["differences"][k]}</td></tr>' for k in o['compared'])

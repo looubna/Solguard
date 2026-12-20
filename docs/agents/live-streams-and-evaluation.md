@@ -193,7 +193,7 @@ Results are in `docs/agents/agent1_eval_results.json` (traces: `agent1_eval_trac
 - Some planted traces stored the answer as the text "True" rather than true. This could have hinted which traces were changed; it is fixed in the LangSmith copy.
 - The traces cover one activity (hand-tool work on the test clip) and two slow-check reasons (new person, unsure).
 
-**LangSmith** (dataset `atrium-agent1-niosh-traces`, experiment `agent1-judge-e9d5b282`):
+**LangSmith** (dataset `solguard-agent1-niosh-traces`, experiment `agent1-judge-e9d5b282`):
 - 110 examples, each with its answer.
 - Each example replays as 4 nested runs: Agent 1 activity (fast model + slow checks), effort M, the central engine's NIOSH check, and the judge's verdict on the 9 rules.
 - Scores attached to each run: rule agreement 0.999, planted error caught 1.0 (55), clean trace passed 1.0 (55).

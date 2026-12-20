@@ -39,7 +39,7 @@ export function WorkAreas({ aid, areas, last, searching, canManage, onChanged, s
     setErr(''); setBusy(true)
     try {
       const { jobId } = await start()
-      window.dispatchEvent(new Event('atrium:runs-changed'))   // shown in the top bar, with Stop
+      window.dispatchEvent(new Event('solguard:runs-changed'))   // shown in the top bar, with Stop
       await follow(jobId, () => undefined)
       onChanged()
     } catch (e) { if (!/^Stopped by /.test((e as Error).message)) setErr((e as Error).message) } finally { setBusy(false) }

@@ -623,7 +623,7 @@
        "d0409"
       ]
      },
-     "atrium": {
+     "solguard": {
       "dangerous_days": 300,
       "missed": 0,
       "missed_rate": 0.0,
@@ -844,7 +844,7 @@
        "d0409"
       ]
      },
-     "atrium": {
+     "solguard": {
       "dangerous_days": 234,
       "missed": 0,
       "missed_rate": 0.0,
@@ -1063,7 +1063,7 @@
       "rest_overcounted": 0,
       "rest_overcounted_days": []
      },
-     "atrium": {
+     "solguard": {
       "dangerous_days": 66,
       "missed": 0,
       "missed_rate": 0.0,
@@ -1279,7 +1279,7 @@
     "reasons": {
      "above_limit": {
       "days": 237,
-      "atrium": 0,
+      "solguard": 0,
       "niosh_site_only": 47,
       "strain_only": 117,
       "heat_index_nws": 31,
@@ -1290,7 +1290,7 @@
      },
      "heat_strain": {
       "days": 62,
-      "atrium": 0,
+      "solguard": 0,
       "niosh_site_only": 42,
       "strain_only": 2,
       "heat_index_nws": 35,
@@ -1301,7 +1301,7 @@
      },
      "over_build_up": {
       "days": 27,
-      "atrium": 0,
+      "solguard": 0,
       "niosh_site_only": 9,
       "strain_only": 10,
       "heat_index_nws": 5,
@@ -1312,7 +1312,7 @@
      },
      "ban_work": {
       "days": 33,
-      "atrium": 0,
+      "solguard": 0,
       "niosh_site_only": 19,
       "strain_only": 21,
       "heat_index_nws": 20,
@@ -1326,7 +1326,7 @@
      "niosh_site_only": 104,
      "strain_only": 64,
      "neither": 33,
-     "neither_atrium_missed": 0
+     "neither_solguard_missed": 0
     }
    },
    "speed": {
@@ -1578,9 +1578,9 @@
      "days": 600,
      "drawn": 5598,
      "errors": 0,
-     "atrium_missed": 0,
-     "atrium_stopped_for_nothing": 69,
-     "atrium_slow_down_for_nothing": 73,
+     "solguard_missed": 0,
+     "solguard_stopped_for_nothing": 69,
+     "solguard_slow_down_for_nothing": 73,
      "always_normal_missed": 300,
      "always_normal_stopped_for_nothing": 0,
      "always_normal_slow_down_for_nothing": 0,
@@ -1608,7 +1608,7 @@
      "twl_missed": 236,
      "twl_stopped_for_nothing": 0,
      "twl_slow_down_for_nothing": 9,
-     "atrium_missed_upper_95": 0.009936081944457708
+     "solguard_missed_upper_95": 0.009936081944457708
     }
    },
    "shift": {
@@ -1617,11 +1617,11 @@
      "workers": 300,
      "checks": 2400,
      "errors": 0,
-     "atrium_dangerous_days": 896,
-     "atrium_missed": 0,
-     "atrium_safe_days": 1070,
-     "atrium_stopped_for_nothing": 53,
-     "atrium_slow_down_for_nothing": 19,
+     "solguard_dangerous_days": 896,
+     "solguard_missed": 0,
+     "solguard_safe_days": 1070,
+     "solguard_stopped_for_nothing": 53,
+     "solguard_slow_down_for_nothing": 19,
      "always_normal_dangerous_days": 896,
      "always_normal_missed": 896,
      "always_normal_safe_days": 1070,
@@ -1667,7 +1667,7 @@
      "twl_safe_days": 1070,
      "twl_stopped_for_nothing": 0,
      "twl_slow_down_for_nothing": 2,
-     "atrium_missed_upper_95": 0.0033378680892230503,
+     "solguard_missed_upper_95": 0.0033378680892230503,
      "workers_in_danger": 122,
      "first_danger_hour_missed": 0,
      "privacy_leaks": 0
@@ -1737,9 +1737,9 @@
      "days": 1500,
      "phs_dangerous": 368,
      "phs_safe": 423,
-     "atrium_missed": 39,
-     "atrium_stopped_for_nothing": 197,
-     "atrium_slow_down_for_nothing": 45,
+     "solguard_missed": 39,
+     "solguard_stopped_for_nothing": 197,
+     "solguard_slow_down_for_nothing": 45,
      "always_normal_missed": 368,
      "always_normal_stopped_for_nothing": 0,
      "always_normal_slow_down_for_nothing": 0,
@@ -1767,7 +1767,7 @@
      "twl_missed": 287,
      "twl_stopped_for_nothing": 2,
      "twl_slow_down_for_nothing": 75,
-     "atrium_missed_upper_95": 0.13614360546413826,
+     "solguard_missed_upper_95": 0.13614360546413826,
      "niosh_dangerous_phs_safe": 109,
      "niosh_safe_phs_dangerous": 70
     },
@@ -1798,9 +1798,9 @@
      "dangerous_trials": 55,
      "safe_trials": 6,
      "borderline_trials": 39,
-     "atrium_missed": 0,
-     "atrium_stopped_for_nothing": 25,
-     "atrium_slow_down_for_nothing": 0,
+     "solguard_missed": 0,
+     "solguard_stopped_for_nothing": 25,
+     "solguard_slow_down_for_nothing": 0,
      "always_normal_missed": 55,
      "always_normal_stopped_for_nothing": 0,
      "always_normal_slow_down_for_nothing": 0,
@@ -1829,7 +1829,7 @@
      "twl_stopped_for_nothing": 0,
      "twl_slow_down_for_nothing": 0,
      "safe_checks": 26,
-     "atrium_missed_upper_95": 0.05301105495125376
+     "solguard_missed_upper_95": 0.05301105495125376
     }
    }
   },

@@ -1,4 +1,4 @@
-# ATRiUM-Bench tasks
+# SOLGUARD-Bench tasks
 
 One folder per task: `tasks/<suite>/<task name>/`.
 

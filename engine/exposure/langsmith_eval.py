@@ -27,7 +27,7 @@ import pandas as pd
 from exposure import agent as A, eval_agent2 as E
 from heatsim import workrest as WR
 
-DATASET = 'atrium-agent2-shifts'
+DATASET = 'solguard-agent2-shifts'
 WORK, COOL = ('sun', 'shade')
 
 
@@ -99,7 +99,7 @@ def _unpack(inp: dict):
 def build_dataset(client, n: int = 60, seed: int = 21):
     if client.has_dataset(dataset_name=DATASET):
         return client.read_dataset(dataset_name=DATASET)
-    ds = client.create_dataset(DATASET, description='ATRiUM Agent 2 (exposure & recovery): generated shifts on a Gulf site with the '
+    ds = client.create_dataset(DATASET, description='SOLGUARD Agent 2 (exposure & recovery): generated shifts on a Gulf site with the '
                                                     'true state of every minute, and named cases with one expected answer. '
                                                     'Generated data only: no real worker, no health data.')
     ex = []

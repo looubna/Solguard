@@ -1,4 +1,4 @@
-# ATRiUM Agent 2: Exposure & Recovery, fixes and lifecycle (9 November 2026)
+# SOLGUARD Agent 2: Exposure & Recovery, fixes and lifecycle (9 November 2026)
 
 **What Agent 2 does:** for each worker, every minute, it writes down where they are, how hot it is there, whether they
 are working or resting, and whether the rest is real recovery (a cool spot). It adds this up over the shift and over the
@@ -140,7 +140,7 @@ engine extends a finished break but never shortens one; the maps-updating flag).
 
 ## LangSmith test (9 November 2026)
 
-Dataset `atrium-agent2-shifts` (70 examples): 60 generated shifts (another seed than the MLflow evaluation) + 10 named
+Dataset `solguard-agent2-shifts` (70 examples): 60 generated shifts (another seed than the MLflow evaluation) + 10 named
 cases with one expected answer. The **real Agent 2 code runs** on each example (not a replay); each step is a nested run
 in the trace view: 1 minute grid → 4 working or resting → 6 rest needed (rule) → 8 work/rest pattern → 9 message.
 Generated data only: no real worker, no health data.

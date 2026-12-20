@@ -7,9 +7,9 @@
   "dangerous_trials": 55,
   "safe_trials": 6,
   "borderline_trials": 39,
-  "atrium_missed": 0,
-  "atrium_stopped_for_nothing": 25,
-  "atrium_slow_down_for_nothing": 0,
+  "solguard_missed": 0,
+  "solguard_stopped_for_nothing": 25,
+  "solguard_slow_down_for_nothing": 0,
   "always_normal_missed": 55,
   "always_normal_stopped_for_nothing": 0,
   "always_normal_slow_down_for_nothing": 0,
@@ -38,7 +38,7 @@
   "twl_stopped_for_nothing": 0,
   "twl_slow_down_for_nothing": 0,
   "safe_checks": 26,
-  "atrium_missed_upper_95": 0.05301105495125376
+  "solguard_missed_upper_95": 0.05301105495125376
  },
  "scores": {
   "checks": {
@@ -48,7 +48,7 @@
    "rest_overcounted": 0,
    "rest_overcounted_days": []
   },
-  "atrium": {
+  "solguard": {
    "dangerous_days": 55,
    "missed": 0,
    "missed_rate": 0.0,
@@ -285,7 +285,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -332,7 +332,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -374,7 +374,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -414,7 +414,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -460,7 +460,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -505,7 +505,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -549,7 +549,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -593,7 +593,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -633,7 +633,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -681,7 +681,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -727,7 +727,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -771,7 +771,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -811,7 +811,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -854,7 +854,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -899,7 +899,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -946,7 +946,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -992,7 +992,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1033,7 +1033,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 3,
+    "solguard": 3,
     "what": "urgent_cool",
     "factors": [
      "core_high_unacclimatized",
@@ -1082,7 +1082,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1130,7 +1130,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1177,7 +1177,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1223,7 +1223,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 3,
+    "solguard": 3,
     "what": "urgent_cool",
     "factors": [
      "core_high_unacclimatized",
@@ -1264,7 +1264,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -1309,7 +1309,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1352,7 +1352,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1399,7 +1399,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1447,7 +1447,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1497,7 +1497,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 3,
+    "solguard": 3,
     "what": "urgent_cool",
     "factors": [
      "core_high_unacclimatized",
@@ -1546,7 +1546,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1594,7 +1594,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1641,7 +1641,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "body_check",
     "factors": [
      "core_high_unacclimatized",
@@ -1683,7 +1683,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1731,7 +1731,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1777,7 +1777,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1821,7 +1821,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1862,7 +1862,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1906,7 +1906,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1953,7 +1953,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2002,7 +2002,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "body_check",
     "factors": [
      "core_high_unacclimatized",
@@ -2042,7 +2042,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2090,7 +2090,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2134,7 +2134,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2180,7 +2180,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2222,7 +2222,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2270,7 +2270,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -2315,7 +2315,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -2359,7 +2359,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -2398,7 +2398,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -2442,7 +2442,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2488,7 +2488,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2534,7 +2534,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2583,7 +2583,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2624,7 +2624,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2672,7 +2672,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2719,7 +2719,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2766,7 +2766,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2813,7 +2813,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 3,
+    "solguard": 3,
     "what": "urgent_cool",
     "factors": [
      "core_high_unacclimatized",
@@ -2859,7 +2859,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2908,7 +2908,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2956,7 +2956,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3001,7 +3001,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3044,7 +3044,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -3086,7 +3086,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3132,7 +3132,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3177,7 +3177,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "heat_strain",
@@ -3217,7 +3217,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "body_not_recovered",
@@ -3259,7 +3259,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3300,7 +3300,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3342,7 +3342,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3385,7 +3385,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3433,7 +3433,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3481,7 +3481,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -3526,7 +3526,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -3567,7 +3567,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -3612,7 +3612,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3657,7 +3657,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3702,7 +3702,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3748,7 +3748,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3794,7 +3794,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3841,7 +3841,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3884,7 +3884,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3928,7 +3928,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -3975,7 +3975,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -4019,7 +4019,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -4059,7 +4059,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -4103,7 +4103,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4149,7 +4149,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4198,7 +4198,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 3,
+    "solguard": 3,
     "what": "urgent_cool",
     "factors": [
      "core_high_unacclimatized",
@@ -4244,7 +4244,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4286,7 +4286,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4334,7 +4334,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -4382,7 +4382,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 3,
+    "solguard": 3,
     "what": "urgent_cool",
     "factors": [
      "core_high_unacclimatized",
@@ -4430,7 +4430,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4478,7 +4478,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4527,7 +4527,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4575,7 +4575,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4625,7 +4625,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4671,7 +4671,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4717,7 +4717,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4763,7 +4763,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "body_check",
     "factors": [
      "core_high_unacclimatized"
@@ -4802,7 +4802,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4851,7 +4851,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4897,7 +4897,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4944,7 +4944,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4992,7 +4992,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -5039,7 +5039,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "iso7933_near_limit"
@@ -5078,7 +5078,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -5124,7 +5124,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -5169,7 +5169,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -5216,7 +5216,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -5262,7 +5262,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -5305,7 +5305,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -5354,7 +5354,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -5400,7 +5400,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -5444,7 +5444,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -5487,7 +5487,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -5533,7 +5533,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -5579,7 +5579,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -5627,7 +5627,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -5675,7 +5675,7 @@
     "cool_rest_last_hour": 999
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",

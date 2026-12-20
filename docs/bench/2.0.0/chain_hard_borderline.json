@@ -70,7 +70,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "iso7933_near_limit"
@@ -120,7 +120,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -168,7 +168,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -222,7 +222,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered"
@@ -272,7 +272,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "heat_strain",
@@ -323,7 +323,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -374,7 +374,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "iso7933_near_limit"
@@ -424,7 +424,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -474,7 +474,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -530,7 +530,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered"
@@ -580,7 +580,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -635,7 +635,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -688,7 +688,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -736,7 +736,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -787,7 +787,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "ban",
     "factors": [
      "resting_in_heat"
@@ -837,7 +837,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -885,7 +885,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -939,7 +939,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient",
@@ -990,7 +990,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -1041,7 +1041,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -1097,7 +1097,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered",
@@ -1148,7 +1148,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -1201,7 +1201,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient",
@@ -1252,7 +1252,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -1304,7 +1304,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain"
@@ -1354,7 +1354,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1410,7 +1410,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered",
@@ -1461,7 +1461,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -1512,7 +1512,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -1564,7 +1564,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -1620,7 +1620,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -1672,7 +1672,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain"
@@ -1722,7 +1722,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "iso7933_near_limit",
@@ -1774,7 +1774,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "recovery_insufficient",
@@ -1825,7 +1825,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -1875,7 +1875,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "heat_strain",
@@ -1926,7 +1926,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -1980,7 +1980,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "back_to_work",
     "factors": [],
     "rest_required": 24,
@@ -2028,7 +2028,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "check_band",
     "factors": [
      "heat_strain",
@@ -2081,7 +2081,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain"
@@ -2131,7 +2131,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -2182,7 +2182,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -2232,7 +2232,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -2285,7 +2285,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered"
@@ -2335,7 +2335,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "body_check",
     "factors": [
      "heat_strain"
@@ -2385,7 +2385,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -2441,7 +2441,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "recovery_insufficient"
@@ -2491,7 +2491,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -2541,7 +2541,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -2591,7 +2591,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "body_check",
     "factors": [
      "core_high_unacclimatized",
@@ -2642,7 +2642,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient",
@@ -2693,7 +2693,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient",
@@ -2744,7 +2744,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered"
@@ -2794,7 +2794,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -2842,7 +2842,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2894,7 +2894,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -2949,7 +2949,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -3001,7 +3001,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "iso7933_near_limit"
@@ -3051,7 +3051,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -3102,7 +3102,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -3152,7 +3152,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "body_not_recovered",
@@ -3205,7 +3205,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient",
@@ -3256,7 +3256,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -3304,7 +3304,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "body_not_recovered",
@@ -3357,7 +3357,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -3408,7 +3408,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -3461,7 +3461,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -3514,7 +3514,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -3564,7 +3564,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "find_worker",
     "factors": [
      "position_unknown_in_heat"
@@ -3614,7 +3614,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "heat_strain"
@@ -3664,7 +3664,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -3712,7 +3712,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -3763,7 +3763,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -3814,7 +3814,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "back_to_work",
     "factors": [],
     "rest_required": 20,
@@ -3862,7 +3862,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "heat_strain"
@@ -3912,7 +3912,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "back_to_work",
     "factors": [],
     "rest_required": 5,
@@ -3960,7 +3960,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered"
@@ -4010,7 +4010,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -4058,7 +4058,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -4111,7 +4111,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "back_to_work",
     "factors": [],
     "rest_required": 25,
@@ -4159,7 +4159,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -4210,7 +4210,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -4258,7 +4258,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -4309,7 +4309,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "body_check",
     "factors": [
      "core_high_unacclimatized",
@@ -4360,7 +4360,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -4413,7 +4413,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "body_not_recovered",
@@ -4466,7 +4466,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4518,7 +4518,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered",
@@ -4569,7 +4569,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -4620,7 +4620,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -4673,7 +4673,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -4724,7 +4724,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -4776,7 +4776,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -4826,7 +4826,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "heat_strain",
@@ -4877,7 +4877,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -4925,7 +4925,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "heat_strain"
@@ -4975,7 +4975,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "heat_strain",
@@ -5026,7 +5026,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -5076,7 +5076,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "find_worker",
     "factors": [
      "position_unknown_in_heat"
@@ -5126,7 +5126,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -5180,7 +5180,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -5230,7 +5230,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -5282,7 +5282,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "resting_in_heat"
@@ -5332,7 +5332,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -5383,7 +5383,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -5436,7 +5436,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -5488,7 +5488,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -5536,7 +5536,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered"
@@ -5586,7 +5586,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -5637,7 +5637,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered"
@@ -5687,7 +5687,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -5738,7 +5738,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -5794,7 +5794,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -5847,7 +5847,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -5897,7 +5897,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered",
@@ -5948,7 +5948,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -5999,7 +5999,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -6055,7 +6055,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "recovery_insufficient",
@@ -6106,7 +6106,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered",
@@ -6158,7 +6158,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -6209,7 +6209,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -6262,7 +6262,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered"
@@ -6312,7 +6312,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered"
@@ -6362,7 +6362,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "recovery_insufficient"
@@ -6412,7 +6412,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient",
@@ -6463,7 +6463,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -6513,7 +6513,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "heat_strain",
@@ -6565,7 +6565,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -6616,7 +6616,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "back_to_work",
     "factors": [],
     "rest_required": 10,
@@ -6664,7 +6664,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -6715,7 +6715,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "recovery_insufficient"
@@ -6765,7 +6765,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -6816,7 +6816,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -6866,7 +6866,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -6914,7 +6914,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -6964,7 +6964,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -7017,7 +7017,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "back_to_work",
     "factors": [],
     "rest_required": 0,
@@ -7065,7 +7065,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -7116,7 +7116,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -7167,7 +7167,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -7218,7 +7218,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -7272,7 +7272,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -7325,7 +7325,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -7381,7 +7381,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain"
@@ -7431,7 +7431,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -7482,7 +7482,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -7530,7 +7530,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered"
@@ -7580,7 +7580,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "recovery_insufficient"
@@ -7630,7 +7630,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -7680,7 +7680,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain"
@@ -7730,7 +7730,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient",
@@ -7781,7 +7781,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -7829,7 +7829,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "recovery_short"
@@ -7879,7 +7879,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain"
@@ -7929,7 +7929,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -7979,7 +7979,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient",
@@ -8030,7 +8030,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -8080,7 +8080,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -8130,7 +8130,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -8180,7 +8180,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -8232,7 +8232,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -8284,7 +8284,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -8334,7 +8334,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -8385,7 +8385,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain"
@@ -8435,7 +8435,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient",
@@ -8486,7 +8486,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "recovery_insufficient",
@@ -8537,7 +8537,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -8588,7 +8588,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -8641,7 +8641,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "ban",
     "factors": [
      "body_not_recovered",
@@ -8692,7 +8692,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient",
@@ -8743,7 +8743,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "body_check",
     "factors": [
      "core_high_unacclimatized"
@@ -8793,7 +8793,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -8845,7 +8845,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -8897,7 +8897,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -8945,7 +8945,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -8995,7 +8995,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -9045,7 +9045,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -9100,7 +9100,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered",
@@ -9151,7 +9151,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -9205,7 +9205,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -9259,7 +9259,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -9310,7 +9310,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "body_check",
     "factors": [
      "core_high_unacclimatized"
@@ -9360,7 +9360,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "find_worker",
     "factors": [
      "position_unknown_in_heat"
@@ -9410,7 +9410,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -9460,7 +9460,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "iso7933_near_limit"
@@ -9510,7 +9510,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -9561,7 +9561,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -9615,7 +9615,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -9668,7 +9668,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "heat_strain",
@@ -9719,7 +9719,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "ban",
     "factors": [
      "body_not_recovered"
@@ -9769,7 +9769,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -9819,7 +9819,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -9875,7 +9875,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -9929,7 +9929,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -9979,7 +9979,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered"
@@ -10029,7 +10029,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -10079,7 +10079,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -10131,7 +10131,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -10182,7 +10182,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -10235,7 +10235,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "body_check",
     "factors": [
      "core_high_unacclimatized",
@@ -10286,7 +10286,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -10337,7 +10337,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -10393,7 +10393,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -10443,7 +10443,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "recovery_insufficient",
@@ -10494,7 +10494,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -10542,7 +10542,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "recovery_insufficient"
@@ -10592,7 +10592,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "back_to_work",
     "factors": [],
     "rest_required": 4,
@@ -10640,7 +10640,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -10691,7 +10691,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -10744,7 +10744,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "heat_strain",
@@ -10796,7 +10796,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered",
@@ -10847,7 +10847,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -10901,7 +10901,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -10952,7 +10952,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -11006,7 +11006,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -11058,7 +11058,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -11111,7 +11111,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -11162,7 +11162,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -11216,7 +11216,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -11271,7 +11271,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient",
@@ -11322,7 +11322,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -11375,7 +11375,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -11426,7 +11426,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "body_check",
     "factors": [
      "core_high_unacclimatized",
@@ -11477,7 +11477,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "recovery_insufficient",
@@ -11528,7 +11528,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -11581,7 +11581,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "back_to_work",
     "factors": [],
     "rest_required": 18,
@@ -11629,7 +11629,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -11682,7 +11682,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -11732,7 +11732,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered",
@@ -11784,7 +11784,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -11837,7 +11837,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient",
@@ -11888,7 +11888,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -11939,7 +11939,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -11989,7 +11989,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -12040,7 +12040,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "iso7933_near_limit"
@@ -12090,7 +12090,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -12144,7 +12144,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -12197,7 +12197,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -12249,7 +12249,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -12300,7 +12300,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -12350,7 +12350,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -12401,7 +12401,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -12456,7 +12456,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "body_not_recovered",
@@ -12508,7 +12508,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "heat_strain",
@@ -12559,7 +12559,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -12609,7 +12609,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -12663,7 +12663,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "body_check",
     "factors": [
      "body_not_recovered",
@@ -12714,7 +12714,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "back_to_work",
     "factors": [],
     "rest_required": 10,
@@ -12762,7 +12762,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -12812,7 +12812,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -12867,7 +12867,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -12918,7 +12918,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "resting_in_heat"
@@ -12968,7 +12968,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -13020,7 +13020,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -13071,7 +13071,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -13121,7 +13121,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "back_to_work",
     "factors": [],
     "rest_required": 1,
@@ -13169,7 +13169,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -13217,7 +13217,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -13268,7 +13268,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -13318,7 +13318,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "back_to_work",
     "factors": [],
     "rest_required": 12,
@@ -13366,7 +13366,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -13417,7 +13417,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -13473,7 +13473,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,
@@ -13521,7 +13521,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -13572,7 +13572,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain",
@@ -13623,7 +13623,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -13676,7 +13676,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -13728,7 +13728,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "resting_in_heat"
@@ -13778,7 +13778,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "back_to_work",
     "factors": [],
     "rest_required": 4,
@@ -13826,7 +13826,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -13877,7 +13877,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -13929,7 +13929,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "find_worker",
     "factors": [
      "heat_strain",
@@ -13980,7 +13980,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "recovery_insufficient"
@@ -14030,7 +14030,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -14081,7 +14081,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered"
@@ -14131,7 +14131,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -14181,7 +14181,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -14234,7 +14234,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient",
@@ -14285,7 +14285,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "slow_down",
     "factors": [
      "heat_strain"
@@ -14335,7 +14335,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "iso7933_near_limit",
@@ -14386,7 +14386,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "recovery_insufficient",
@@ -14437,7 +14437,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "body_not_recovered"
@@ -14487,7 +14487,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -14539,7 +14539,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -14591,7 +14591,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -14645,7 +14645,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -14701,7 +14701,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "body_check",
     "factors": [
      "core_high_unacclimatized",
@@ -14752,7 +14752,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "iso7933_near_limit"
@@ -14802,7 +14802,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_strain",
@@ -14854,7 +14854,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "rest_on",
     "factors": [
      "recovery_short"
@@ -14904,7 +14904,7 @@
     "cool_rest_last_hour": 15
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "iso7933_near_limit",
@@ -14955,7 +14955,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "core_high_unacclimatized",
@@ -15007,7 +15007,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [
      "iso7933_near_limit"
@@ -15057,7 +15057,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "heat_above_limit",
@@ -15110,7 +15110,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -15160,7 +15160,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient",
@@ -15211,7 +15211,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 1,
+    "solguard": 1,
     "what": "rest_owed",
     "factors": [
      "recovery_short"
@@ -15261,7 +15261,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "ban",
     "factors": [
      "body_not_recovered"
@@ -15311,7 +15311,7 @@
     "cool_rest_last_hour": 30
    },
    "result": {
-    "atrium": 2,
+    "solguard": 2,
     "what": "stop_rest",
     "factors": [
      "recovery_insufficient"
@@ -15361,7 +15361,7 @@
     "cool_rest_last_hour": 0
    },
    "result": {
-    "atrium": 0,
+    "solguard": 0,
     "what": "normal",
     "factors": [],
     "rest_required": 0,

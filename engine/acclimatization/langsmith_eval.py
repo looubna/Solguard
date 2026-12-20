@@ -19,13 +19,13 @@ import json
 
 from acclimatization import agent as A4, histories as H
 
-DATASET = 'atrium-agent4-acclimatization'
+DATASET = 'solguard-agent4-acclimatization'
 
 
 def build_dataset(client, n: int = 40, seed: int = 41):
     if client.has_dataset(dataset_name=DATASET):
         return client.read_dataset(dataset_name=DATASET)
-    ds = client.create_dataset(DATASET, description='ATRiUM Agent 4 (acclimatization): generated work histories of several '
+    ds = client.create_dataset(DATASET, description='SOLGUARD Agent 4 (acclimatization): generated work histories of several '
                                                     'weeks with known answers (GPS gaps, seasons, leave, returns, shift length, '
                                                     'medicine flag) and named cases. Generated data only: no real worker.')
     ex = [{'inputs': {'spec': s}, 'outputs': {'expect': None},

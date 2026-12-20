@@ -1,19 +1,19 @@
 """Stage 5 (monitor): every worker-minute Agent 1 produces on a live stream becomes a LangSmith trace (project
-'atrium-agent1-live'): activity (fast model + slow checks with their reasons) -> effort inputs -> effort M. Sent in a
+'solguard-agent1-live'): activity (fast model + slow checks with their reasons) -> effort inputs -> effort M. Sent in a
 background thread, never blocking the engine; nothing is sent without LANGSMITH_API_KEY (engine/.env).
 Sent: activity names, probabilities, numbers, track ids like 'cam1-17'. Not sent: images, worker names, positions.
 """
 import os
 import threading
 
-PROJECT = 'atrium-agent1-live'
+PROJECT = 'solguard-agent1-live'
 _lock = threading.Lock()
 
 
 def enabled() -> bool:
     from .eval_agent1 import _keys_from_env_file
     _keys_from_env_file()
-    return bool(os.environ.get('LANGSMITH_API_KEY')) and os.environ.get('ATRIUM_LIVE_TRACING', '1') != '0'
+    return bool(os.environ.get('LANGSMITH_API_KEY')) and os.environ.get('SOLGUARD_LIVE_TRACING', '1') != '0'
 
 
 def _send(site: str, messages: list[dict]):

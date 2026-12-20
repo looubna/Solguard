@@ -17,7 +17,7 @@ export class EngineError extends Error {
 
 async function call<T>(path: string, init?: RequestInit): Promise<T> {
   const r = await fetch(BASE + path, { ...init, credentials: 'include' })  // the sign-in cookie goes with every request
-  if (r.status === 401 && !path.startsWith('/auth/')) window.dispatchEvent(new Event('atrium:signed-out'))  // session ended
+  if (r.status === 401 && !path.startsWith('/auth/')) window.dispatchEvent(new Event('solguard:signed-out'))  // session ended
   if (!r.ok) {
     let msg = `${r.status} ${r.statusText}`
     try {

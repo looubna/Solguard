@@ -1,4 +1,4 @@
-"""ATRiUM Central Heat-Risk Assessment Engine: one risk level per worker from the four agents, with its reasons.
+"""SOLGUARD Central Heat-Risk Assessment Engine: one risk level per worker from the four agents, with its reasons.
 
 Steps (all rules, each one traceable in the output):
   1. check each agent's message is there, fresh and good enough (missing inputs are listed, never silently OK)
@@ -50,7 +50,7 @@ BODY_CORE = {'core_high_unacclimatized', 'heat_strain'}                         
 BODY_MINOR = {'hr_rising_over_days', 'body_not_recovered', 'sensor_unreliable', 'sensor_unreliable_in_heat',
               'no_signal_in_heat'}  # body or sensor notes that do not confirm a stop
 # Preventive notes go to the supervisor's list only (severity 0, params.supervisorOnly), not to the worker (14 Nov 2026):
-# on the wristband they were right (at a dangerous time) 10-26 % of the time in ATRiUM-Bench; below 70 % people do
+# on the wristband they were right (at a dangerous time) 10-26 % of the time in SOLGUARD-Bench; below 70 % people do
 # worse with a warning system than without (Wickens & Dixon 2007) and obey alerts as often as they are right (Bliss et
 # al. 1995). Rest owed stays on the wristband once the hour's average is over the limit.
 SUPERVISOR_ONLY = {'body_not_recovered', 'resting_in_heat', 'sensor_unreliable', 'hr_rising_over_days'}
@@ -219,7 +219,7 @@ def assess(worker: str, *, workload: dict | None = None, exposure: dict | None =
             and iso['backToWorkMinutesTo38'] <= ISO_AHEAD_MIN:  # resting: back at work, the limit would come soon
         factors.append(_f('iso7933_near_limit', 'exposure', 0, core=iso['coreC'], minutes=iso['backToWorkMinutesTo38'], resting=True))
     # 4. level. A stop from body signs alone (no heat, rule or ISO 7933 sign beside them) needs a heart-rate sign and a
-    # core-temperature sign together; one kind alone is "check and cool off", not "stop" (ATRiUM-Bench 2.0.0: the
+    # core-temperature sign together; one kind alone is "check and cool off", not "stop" (SOLGUARD-Bench 2.0.0: the
     # heart-rate-based core estimate alone stopped 14-37 safe days per 300; it is an estimate, +-0.3 C).
     # Emergencies (level 3) and reported symptoms are never held back.
     codes = {f_['code'] for f_ in factors if f_['severity'] >= 1 or f_['code'] == 'iso7933_near_limit'}

@@ -1,4 +1,4 @@
-# ATRiUM Agent 1: workflow (as built, 8 November 2026)
+# SOLGUARD Agent 1: workflow (as built, 8 November 2026)
 
 **Changes on 8 November 2026:** the slow path (InternVL3 + LoRA every ~30 s) is wired into the chain; the REBA posture
 score is removed; cameras can be calibrated automatically from the drone 3D model.

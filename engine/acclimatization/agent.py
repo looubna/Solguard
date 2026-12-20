@@ -1,4 +1,4 @@
-"""ATRiUM Agent 4, Acclimatization Assessment: is this worker used to working in this heat yet?
+"""SOLGUARD Agent 4, Acclimatization Assessment: is this worker used to working in this heat yet?
 
 Rules from occupational heat-stress guidance, no machine learning:
   NIOSH 2016 (Criteria for a Recommended Standard, Occupational Exposure to Heat and Hot Environments, ch. 4):

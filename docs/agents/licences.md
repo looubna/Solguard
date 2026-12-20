@@ -1,6 +1,6 @@
-# Licence register (ATRiUM)
+# Licence register (SOLGUARD)
 
-Development uses the best tools available. Licences are settled **at public launch** (founder's decision, 2 November 2026). This register lists every third-party model, library and dataset ATRiUM depends on, its licence, and what launch requires. Each component sits behind a small interface, so it can be replaced without touching the rest.
+Development uses the best tools available. Licences are settled **at public launch** (founder's decision, 2 November 2026). This register lists every third-party model, library and dataset SOLGUARD depends on, its licence, and what launch requires. Each component sits behind a small interface, so it can be replaced without touching the rest.
 
 Status: **keep** (permissive, attribution only) · **buy** (commercial licence needed for a closed product) · **replace** (swap before launch) · **check** (verify terms).
 
@@ -52,7 +52,7 @@ Status: **keep** (permissive, attribution only) · **buy** (commercial licence n
 | **Slade et al. 2021** wearable sensor set (simtk.org/projects/energy-est) | Effort model `pose_speed` (camera hip/knee angles + speed → M) | MIT use agreement (SimTK project) | keep (attribution: Slade, Kochenderfer, Delp, Collins 2021, *Nat Commun* 12:4312); **check** the SimTK agreement text at launch |
 | **WEEE** (Zenodo 6420886) | Effort model `wrist` (wristband movement → M) | CC BY 4.0 | keep (attribution: Gashi et al. 2022, *Sci Data* 9:537) |
 | Slade et al. 2019 (github.com/pslade2/EnergyExpenditureEstimation) | Insole test only (not in the product) | No licence file in the repository; the article says CC0 | **check** before any product use |
-| ATRiUM site data | Product training (future) | Own (worker consent, DPIA) | keep |
+| SOLGUARD site data | Product training (future) | Own (worker consent, DPIA) | keep |
 
 ## Also before launch
 - **Face-based fatigue detection (planned):** the EU AI Act bans emotion recognition from faces at work (since 2 Feb 2025), with an exception for medical or safety reasons. Detecting physical fatigue for heat safety should fall under that exception. It must be designed, documented and labelled as a safety measure for physical states, never as emotion or mood. Worker consent and a DPIA are required, and camera stills keep faces only for this purpose. Legal check before launch.

@@ -60,7 +60,7 @@ The law in the six countries asks for different staff depending on the number of
 
 ## First sign-in
 
-The first account is `admin@atrium.local`, now a **Supervisor on every site**. Its temporary password is in
+The first account is `admin@solguard.local`, now a **Supervisor on every site**. Its temporary password is in
 `engine/data/auth/LOCAL_ACCOUNTS.json` (owner-only file).
 1. Sign in with it and choose your own password.
 2. Open **Users** to add supervisors.
@@ -91,7 +91,7 @@ supervisor nor the person themselves can decide that alone.
    - **Approve** stays disabled until the reviewer ticks "I checked this licence on the [authority] register: valid,
      and the name matches" and chooses one of *their own* medical sites.
    - Without UAE PASS, the page reminds them to check a photo ID in person.
-   - A company's first medical person is approved by ATRiUM: `.venv/bin/python -m heatsim.auth requests`, then
+   - A company's first medical person is approved by SOLGUARD: `.venv/bin/python -m heatsim.auth requests`, then
      `approve-request <id> <site>`.
 3. **After approval:**
    - The account records the licence (authority, number, expiry) and **who checked it and when**.

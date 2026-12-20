@@ -17,7 +17,7 @@ import json
 
 from chain import cases as C, eval_chain as E
 
-DATASET = 'atrium-chain-agents1-4'
+DATASET = 'solguard-chain-agents1-4'
 
 
 def _jobs():
@@ -30,7 +30,7 @@ def _jobs():
 def build_dataset(client):
     if client.has_dataset(dataset_name=DATASET):
         return client.read_dataset(dataset_name=DATASET)
-    ds = client.create_dataset(DATASET, description='ATRiUM Agents 1-4 together: generated site days through the real dashboard '
+    ds = client.create_dataset(DATASET, description='SOLGUARD Agents 1-4 together: generated site days through the real dashboard '
                                                     'path (camera, GPS, wristband, register, past days) with expected answers, '
                                                     'and each heat hazard again with one input made worse (no camera, GPS lost, '
                                                     'weak signal). Generated data only: no real site or worker.')

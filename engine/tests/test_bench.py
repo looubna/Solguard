@@ -1,4 +1,4 @@
-"""ATRiUM-Bench: margins of error, the task format and its quality checks, the report card."""
+"""SOLGUARD-Bench: margins of error, the task format and its quality checks, the report card."""
 import json
 
 import pytest
@@ -92,7 +92,7 @@ def test_report_card_gives_every_safety_number_its_cases(tmp_path):
             assert r['margin']['n'] > 0 and 0 < r['margin']['upper'] < 1, r['name']
     paths = card.write(c, tmp_path)
     assert all(p.exists() for p in paths)
-    assert '<title>ATRiUM report card</title>' in paths[2].read_text()
+    assert '<title>SOLGUARD report card</title>' in paths[2].read_text()
 
 
 def test_engine_rules_match_the_documents():

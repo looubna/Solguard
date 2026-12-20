@@ -93,7 +93,7 @@ function CompanyTab({ s, onSaved }: { s: CompanySettings; onSaved: (v: CompanySe
       <SaveBar busy={busy} msg={msg} can={!ro} onSave={async () => {
         await save({ company: c, display: d })
         setLang(d.language)
-        window.dispatchEvent(new CustomEvent('atrium:theme', { detail: d.theme }))
+        window.dispatchEvent(new CustomEvent('solguard:theme', { detail: d.theme }))
       }} />
     </Card>
   )

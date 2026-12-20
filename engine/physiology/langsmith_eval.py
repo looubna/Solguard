@@ -23,13 +23,13 @@ import json
 from physiology import agent as A3, shifts as S
 from worker import monitor
 
-DATASET = 'atrium-agent3-wristband'
+DATASET = 'solguard-agent3-wristband'
 
 
 def build_dataset(client, n: int = 60, seed: int = 7):
     if client.has_dataset(dataset_name=DATASET):
         return client.read_dataset(dataset_name=DATASET)
-    ds = client.create_dataset(DATASET, description='ATRiUM Agent 3 (physiological monitoring): generated wristband shifts with '
+    ds = client.create_dataset(DATASET, description='SOLGUARD Agent 3 (physiological monitoring): generated wristband shifts with '
                                                     'planted faults (motion spikes, stuck sensor, weak signal, gaps; readings '
                                                     'every 1 or 6 min) and named cases with one expected answer. Generated data '
                                                     'only: no real worker, no health data.')

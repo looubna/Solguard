@@ -38,7 +38,7 @@ export function WristbandConnect({ aid, wid, device, canManage }: { aid: string;
   }, [load])
   const act = async (f: () => Promise<unknown>) => {
     setErr(''); setBusy(true)
-    try { await f(); await load(); window.dispatchEvent(new Event('atrium:runs-changed')) } catch (e) { setErr((e as Error).message) } finally { setBusy(false) }
+    try { await f(); await load(); window.dispatchEvent(new Event('solguard:runs-changed')) } catch (e) { setErr((e as Error).message) } finally { setBusy(false) }
   }
   const copy = (v: string, what: string) => { navigator.clipboard?.writeText(v).then(() => setCopied(what), () => undefined) }
   const on = row && row.signal !== 'off'

@@ -24,7 +24,7 @@ HOLD_S = 30.0       # a check stands for the windows up to this far from it
 
 
 def available() -> bool:
-    return (DIR / 'lora_final' / 'adapter_config.json').exists() and (DIR / 'atrium_vlm_config.json').exists()
+    return (DIR / 'lora_final' / 'adapter_config.json').exists() and (DIR / 'solguard_vlm_config.json').exists()
 
 
 class SiteVLM:
@@ -33,7 +33,7 @@ class SiteVLM:
         from peft import PeftModel
         from transformers import AutoModelForImageTextToText, AutoProcessor
         self.torch = torch
-        self.cfg = json.loads((DIR / 'atrium_vlm_config.json').read_text())
+        self.cfg = json.loads((DIR / 'solguard_vlm_config.json').read_text())
         self.classes = self.cfg['classes']
         self.device = device or ('cuda' if torch.cuda.is_available() else 'mps' if torch.backends.mps.is_available() else 'cpu')
         self.dtype = torch.float16 if self.device in ('cuda', 'mps') else torch.float32

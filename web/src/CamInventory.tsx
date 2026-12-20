@@ -43,7 +43,7 @@ export function Inventory({ aid, cams, canManage, onChanged, onPlace, placing, d
     try {
       setBusy(t('Starting…'))
       const { jobId } = await start()
-      window.dispatchEvent(new Event('atrium:runs-changed'))   // the top bar shows it with Pause / Discard
+      window.dispatchEvent(new Event('solguard:runs-changed'))   // the top bar shows it with Pause / Discard
       const j = await follow(jobId, (x) => setBusy(searchText(x, t)))
       const r = (j as unknown as { result?: { candidates?: number; photos?: number; notes?: string[] } }).result
       setReport(r ? t('{c} candidate cameras in {p} photos.', { c: r.candidates ?? 0, p: r.photos ?? files.length }) + (r.notes?.length ? ` ${r.notes.join(' ')}` : '') : '')

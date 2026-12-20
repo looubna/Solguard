@@ -1,5 +1,5 @@
 """ISO 7933 Predicted Heat Strain for one worker's day: a heat-balance model of the body (sweat, skin, core), a second
-opinion next to the NIOSH limits that the central engine uses (ATRiUM-Bench 2.0.0: the two standards disagree on many
+opinion next to the NIOSH limits that the central engine uses (SOLGUARD-Bench 2.0.0: the two standards disagree on many
 days; NIOSH missed days where the body's heat balance predicts a rectal temperature over 38.0 C).
 
 Inputs per block of minutes, all from the site model and the agents: air temperature, humidity and wind (site weather),

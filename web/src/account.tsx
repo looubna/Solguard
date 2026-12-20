@@ -51,8 +51,8 @@ export function SignedIn({ children }: { children: ReactNode }) {
   useEffect(() => { load() }, [load])
   useEffect(() => {
     const out = () => setMe(null)
-    window.addEventListener('atrium:signed-out', out)
-    return () => window.removeEventListener('atrium:signed-out', out)
+    window.addEventListener('solguard:signed-out', out)
+    return () => window.removeEventListener('solguard:signed-out', out)
   }, [])
   const signOut = useCallback(() => { authApi.logout().finally(() => setMe(null)) }, [])
   const value = useMemo<Account | null>(() => me ? {
@@ -173,7 +173,7 @@ function SignInPage({ onDone, onRequest }: { onDone: (m: Me) => void; onRequest:
   )
 }
 
-/** A nurse, paramedic or doctor asks for access. Nothing is visible until a licensed medical colleague (or ATRiUM, for a
+/** A nurse, paramedic or doctor asks for access. Nothing is visible until a licensed medical colleague (or SOLGUARD, for a
  * company's first one) has checked the licence on the health authority's register. */
 function RequestPage({ onBack }: { onBack: () => void }) {
   const { t } = useT()

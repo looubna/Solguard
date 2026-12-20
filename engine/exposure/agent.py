@@ -1,4 +1,4 @@
-"""ATRiUM Agent 2, Exposure & Recovery: how long has each worker been in hazardous heat, and have they recovered?
+"""SOLGUARD Agent 2, Exposure & Recovery: how long has each worker been in hazardous heat, and have they recovered?
 
 No machine learning: measured positions x the site's simulated heat maps x NIOSH work/rest guidance and the site's
 country rules, all rules, so every number can be traced. For every minute of a worker's shift:

@@ -21,7 +21,7 @@ test:
 	cd engine && .venv/bin/python -m pytest -q tests
 	cd web && npx vitest run
 
-# ATRiUM-Bench: check every task, run the system and the simple systems on the dev group, write the report card
+# SOLGUARD-Bench: check every task, run the system and the simple systems on the dev group, write the report card
 # (docs/bench/<version>/report_card.html). SPLIT=test for the final-test group (only before a release).
 SPLIT ?= dev
 bench:

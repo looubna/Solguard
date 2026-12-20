@@ -130,7 +130,7 @@ Every run is in MLflow: one experiment per part, with settings, results and plot
 
 | What | Tool | When | Output |
 |---|---|---|---|
-| Every live worker-minute (activity with slow-check reasons → effort inputs → M) | **LangSmith**, project `atrium-agent1-live` | as it happens, in the background; only numbers and activity names | step-by-step traces; tested with 12 recorded live minutes |
+| Every live worker-minute (activity with slow-check reasons → effort inputs → M) | **LangSmith**, project `solguard-agent1-live` | as it happens, in the background; only numbers and activity names | step-by-step traces; tested with 12 recorded live minutes |
 | Has today's data drifted from the test data? | **Evidently**, in its own environment (it needs pandas < 3) | every day at 02:30 per site | HTML report `docs/monitoring/<site>/drift_<day>.html` + JSON |
 | Daily numbers (drifted share, mean confidence, effort, slow-check share, model hash) | **MLflow**, experiment `agent1-monitoring` | daily | time series |
 | **Re-evaluate** | `workload/lifecycle.py` | when drift is found or a model file changes | reruns detector, pose, decision and workflow tests, then the gate. The activity model is re-tested on Kaggle by hand |
@@ -174,6 +174,6 @@ Every run is in MLflow: one experiment per part, with settings, results and plot
 
 - **MLflow:** `cd engine && .venv/bin/mlflow ui --backend-store-uri sqlite:///mlflow.db --port 5001`, then open http://127.0.0.1:5001.
 - **LangSmith:** smith.langchain.com.
-  - Tracing → `atrium-agent1-live`: the live minutes.
-  - Datasets & Experiments → `atrium-agent1-niosh-traces`: the judge experiments `agent1-judge-…` (Claude) and `agent1-judge-qwen3-30b-…` (Qwen), side by side.
+  - Tracing → `solguard-agent1-live`: the live minutes.
+  - Datasets & Experiments → `solguard-agent1-niosh-traces`: the judge experiments `agent1-judge-…` (Claude) and `agent1-judge-qwen3-30b-…` (Qwen), side by side.
 - **Drift reports:** `docs/monitoring/`.

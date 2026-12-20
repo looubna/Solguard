@@ -18,7 +18,7 @@ audit.jsonl (logins, user changes; each site's own audit.jsonl holds health view
 Medical staff ask for access themselves (dashboard: "Medical staff: request access", optionally through their national
 digital identity, heatsim/national_id.py);
 a licensed medical colleague approves after checking the licence on the authority's register. A company's first one is
-approved by ATRiUM: .venv/bin/python -m heatsim.auth requests | approve-request <id> <site>.
+approved by SOLGUARD: .venv/bin/python -m heatsim.auth requests | approve-request <id> <site>.
 Run once: .venv/bin/python -m heatsim.auth create-user <email> "<name>" supervisor|medical  (every site; prints a
 temporary password, to be changed
 at the first sign-in).
@@ -40,7 +40,7 @@ from starlette.requests import HTTPConnection
 from heatsim.fileio import save_json, private
 
 DIR = Path(os.environ.get('HEATSIM_DATA', Path(__file__).resolve().parents[1] / 'data')) / 'auth'  # shared by every engine copy
-COOKIE = 'atrium_session'
+COOKIE = 'solguard_session'
 ROLES = ('supervisor', 'medical')
 CAPS = {'supervisor': {'view', 'act', 'manage', 'users'}, 'medical': {'view', 'act', 'health', 'medical_users'}}
 GRANTS = {'users': 'supervisor', 'medical_users': 'medical'}  # who may give which role: each role adds its own kind
@@ -89,7 +89,7 @@ ROUTES = {
     ('DELETE', '/auth/users/{uid}'): 'any:users|any:medical_users', ('POST', '/auth/users/{uid}/reset'): 'any:users|any:medical_users',
     ('POST', '/auth/users/{uid}/totp'): 'any:users|any:medical_users', ('GET', '/auth/audit'): 'any:users|any:medical_users',
     ('GET', '/analyses/{aid}/audit'): 'view',
-    # medical staff ask for access with their licence; a licensed medical colleague (or ATRiUM) checks it first
+    # medical staff ask for access with their licence; a licensed medical colleague (or SOLGUARD) checks it first
     ('POST', '/auth/requests'): 'open', ('GET', '/auth/requests'): 'any:medical_users',
     ('POST', '/auth/requests/{rid}/approve'): 'any:medical_users', ('POST', '/auth/requests/{rid}/reject'): 'any:medical_users',
     ('GET', '/auth/national'): 'open', ('GET', '/auth/national/identity'): 'open',
@@ -458,14 +458,14 @@ def require_user(u: dict | None = Depends(current_user)) -> dict:
 
 
 def main():
-    if len(sys.argv) >= 2 and sys.argv[1] == 'requests':  # ATRiUM: the requests waiting for a licence check
+    if len(sys.argv) >= 2 and sys.argv[1] == 'requests':  # SOLGUARD: the requests waiting for a licence check
         for r in requests():
             n = r.get('nationalId')
             print(r['id'], r['name'], r['email'], r['authority'], r['licence'], f"{n['provider']} {n['level']}" if n else 'no national ID')
         return
-    if len(sys.argv) >= 4 and sys.argv[1] == 'approve-request':  # ATRiUM approves a company's first medical person
+    if len(sys.argv) >= 4 and sys.argv[1] == 'approve-request':  # SOLGUARD approves a company's first medical person
         from .auth_api import approve
-        print(approve(sys.argv[2], sys.argv[3], True, {'id': 'atrium', 'email': 'ATRiUM (licence checked on the register)'}))
+        print(approve(sys.argv[2], sys.argv[3], True, {'id': 'solguard', 'email': 'SOLGUARD (licence checked on the register)'}))
         return
     if len(sys.argv) >= 5 and sys.argv[1] == 'create-user' and sys.argv[4] in ROLES:
         u, pw = create_user(sys.argv[2], sys.argv[3], sites={'*': sys.argv[4]})

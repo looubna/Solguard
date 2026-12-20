@@ -41,7 +41,7 @@ function Picture({ srcs, fallback }: { srcs: (string | null)[]; fallback: ReactN
 }
 
 /** The Overview (page 1 of the menu), after the reference design (Desktop/Project/dashbord.pdf): the site's heat,
- * the crew and the ATRiUM chain on one screen. Only real data: a panel with nothing to show says so. Health values
+ * the crew and the SOLGUARD chain on one screen. Only real data: a panel with nothing to show says so. Health values
  * (heart rate, core temperature) only in the medical view; supervisors see instructions. */
 export function Overview({ a, now, go, onZone }: { a: Analysis; now: NowStatus | null; go: (p: Page) => void; onZone: (id: number) => void }) {
   const { t } = useT()
@@ -333,7 +333,7 @@ function LiveOps({ a, rows, log, top, loading, go }: { a: Analysis; rows: Worker
   )
 }
 
-/** The ATRiUM chain (Steps 0-8 of docs/ATRiUM-workflow-explained.excalidraw) with what each step says now. */
+/** The SOLGUARD chain (Steps 0-8) with what each step says now. */
 function Workflow({ a, rows, top, wl, m, medical }: {
   a: Analysis; rows: WorkerRow[]; top?: WorkerRow; wl: WorkloadView | null; m: ReturnType<typeof useCrew>['measures']; medical: boolean
 }) {

@@ -3,8 +3,8 @@ proves they may see health data). One connector for the Gulf systems that use th
 authorization-code sign-in; each country is a configuration, and its button appears only when switched on.
 
   uaepass   UAE PASS (UAE)            built in: public test environment with the published proof-of-concept credentials
-                                      (UAEPASS_ENV=staging, default); production after ATRiUM's UAE onboarding
-  ekey      eKey 2.0 / eKey for Business (Bahrain, iGA)      configuration once ATRiUM is registered with iGA
+                                      (UAEPASS_ENV=staging, default); production after SOLGUARD's UAE onboarding
+  ekey      eKey 2.0 / eKey for Business (Bahrain, iGA)      configuration once SOLGUARD is registered with iGA
   nafath    Nafath (Saudi Arabia, SDAIA National Information Center)   configuration after the SDAIA agreement
   theqa     THEQA (Oman, Oman National CERT)                 configuration once subscribed as a service provider
   tawtheeq  Tawtheeq (Qatar, National Authentication System) configuration when open to private companies
@@ -29,7 +29,7 @@ from urllib.parse import urlencode
 import httpx
 
 ENV_UAE = os.environ.get('UAEPASS_ENV', 'staging')
-WEB = os.environ.get('ATRIUM_WEB_URL', 'http://localhost:5173')
+WEB = os.environ.get('SOLGUARD_WEB_URL', 'http://localhost:5173')
 REDIRECT_BASE = os.environ.get('NATIONALID_REDIRECT_BASE', 'http://localhost:8000/auth/national')
 STATE_S, IDENTITY_S = 600, 1800
 
@@ -132,7 +132,7 @@ def userinfo(key: str, token: str) -> dict:
 
 
 def minimal(key: str, info: dict) -> dict:
-    """The only identity facts ATRiUM keeps (see the module note)."""
+    """The only identity facts SOLGUARD keeps (see the module note)."""
     p = provider(key)
     pick = lambda names: next((str(info[n]) for n in names if info.get(n)), '')  # noqa: E731
     name = pick(p['name_claims']) or ' '.join(x for x in (info.get('firstnameEN'), info.get('lastnameEN')) if x)

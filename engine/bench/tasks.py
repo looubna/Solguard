@@ -126,14 +126,14 @@ def check(tasks: list[Task]) -> list[dict]:
     return out
 
 
-def run(tasks: list[Task], split: str | None = None, system: str = 'atrium') -> dict:
+def run(tasks: list[Task], split: str | None = None, system: str = 'solguard') -> dict:
     """Runs the system (or a simple system) on the tasks of one data group. Returns per-task results and totals."""
     rows = []
     for t in tasks:
         if split and t.meta['split'] != split:
             continue
         s = SUITES[t.suite]
-        solve = s['solve'] if system == 'atrium' else s['trivial'][system]
+        solve = s['solve'] if system == 'solguard' else s['trivial'][system]
         try:
             ok, why = s['check'](solve(t.input), t.oracle)
         except Exception as e:  # noqa: BLE001 - a crash is a failed task, recorded

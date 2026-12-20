@@ -3,9 +3,9 @@
   "days": 1500,
   "phs_dangerous": 368,
   "phs_safe": 423,
-  "atrium_missed": 39,
-  "atrium_stopped_for_nothing": 197,
-  "atrium_slow_down_for_nothing": 45,
+  "solguard_missed": 39,
+  "solguard_stopped_for_nothing": 197,
+  "solguard_slow_down_for_nothing": 45,
   "always_normal_missed": 368,
   "always_normal_stopped_for_nothing": 0,
   "always_normal_slow_down_for_nothing": 0,
@@ -33,7 +33,7 @@
   "twl_missed": 287,
   "twl_stopped_for_nothing": 2,
   "twl_slow_down_for_nothing": 75,
-  "atrium_missed_upper_95": 0.13614360546413826,
+  "solguard_missed_upper_95": 0.13614360546413826,
   "niosh_dangerous_phs_safe": 109,
   "niosh_safe_phs_dangerous": 70
  },
@@ -66,7 +66,7 @@
     "d102602"
    ]
   },
-  "atrium": {
+  "solguard": {
    "dangerous_days": 368,
    "missed": 39,
    "missed_rate": 0.10597826086956522,
@@ -277,7 +277,7 @@
    "mild_right_share": 0.3615023474178404
   }
  },
- "atrium_missed": [
+ "solguard_missed": [
   {
    "id": "d0011",
    "source": "main",

@@ -1,7 +1,7 @@
 """Whole-chain lifecycle (Agents 1-4 together -> central engine -> Agent 6): evaluate, approve (gates).
 
   evaluate()  generated site days through the real dashboard path (chain/eval_chain.py) -> MLflow 'chain-agents1-4'
-  gate()      the latest evaluation against GATES, and the ATRiUM-Bench results against BENCH_GATES (danger missed and
+  gate()      the latest evaluation against GATES, and the SOLGUARD-Bench results against BENCH_GATES (danger missed and
               false alarms) -> MLflow 'chain-approval', docs/monitoring/chain_gate_latest.json
 
 Run: .venv/bin/python -m chain.lifecycle evaluate | gate
@@ -21,7 +21,7 @@ GATES = {
     'pairs_failed': {'max': 0},                          # one agent's answer not changing the next step the right way
     'checks_failed': {'max': 0},                         # expected level / instruction / limit / status / factors
 }
-# ATRiUM-Bench (docs/bench/<version>/): both sides of the trade-off are gated.
+# SOLGUARD-Bench (docs/bench/<version>/): both sides of the trade-off are gated.
 # Missed danger: none, on every set. False alarms (14 Nov 2026; replaces limits taken from our own
 # results): the share of alerts given at a dangerous time must be at least 70 %. Below that, people do worse with a
 # warning system than without one (Wickens & Dixon 2007, Theor Issues Ergon Sci 8:201, review of imperfect diagnostic
@@ -48,7 +48,7 @@ OUT = ROOT.parent / 'docs' / 'monitoring'
 
 
 def bench_values() -> dict:
-    """The gated numbers from the latest ATRiUM-Bench results (None when a result file is missing)."""
+    """The gated numbers from the latest SOLGUARD-Bench results (None when a result file is missing)."""
     from bench.card import OUT as B
     j = lambda n: json.loads((B / n).read_text()) if (B / n).exists() else None
     main, close, shift, real = j('chain_bench.json'), j('chain_hard_close.json'), j('chain_hard_shift.json'), j('chain_hard_prospie.json')
@@ -58,17 +58,17 @@ def bench_values() -> dict:
             'real': real and real.get('scores')}
     for k, sc in sets.items():
         if sc:
-            v[f'{k}_stop_alerts_right_pct'] = pct(sc['atrium'].get('stops_right_share'))
+            v[f'{k}_stop_alerts_right_pct'] = pct(sc['solguard'].get('stops_right_share'))
             if f'{k}_mild_messages_right_pct' in v:
-                v[f'{k}_mild_messages_right_pct'] = pct(sc['atrium'].get('mild_right_share'))
+                v[f'{k}_mild_messages_right_pct'] = pct(sc['solguard'].get('mild_right_share'))
     if main:
-        v['bench_dangerous_missed'] = main['scores']['all']['atrium']['missed']
+        v['bench_dangerous_missed'] = main['scores']['all']['solguard']['missed']
     if close:
-        v['close_calls_missed'] = close['summary']['atrium_missed']
+        v['close_calls_missed'] = close['summary']['solguard_missed']
     if shift:
-        v['shift_dangerous_hours_missed'] = shift['summary']['atrium_missed']
+        v['shift_dangerous_hours_missed'] = shift['summary']['solguard_missed']
     if real:
-        v['real_bodies_missed'] = real['summary']['atrium_missed']
+        v['real_bodies_missed'] = real['summary']['solguard_missed']
     return v
 
 
@@ -96,7 +96,7 @@ def gate(out: Path | None = OUT / 'chain_gate_latest.json') -> dict:
             rows.append({'gate': name, 'status': 'missing', 'value': v, **g})
             continue
         ok = v >= g['min'] if 'min' in g else v <= g['max']
-        rows.append({'gate': name, 'status': 'pass' if ok else 'FAIL', 'value': v, 'source': 'ATRiUM-Bench', **g})
+        rows.append({'gate': name, 'status': 'pass' if ok else 'FAIL', 'value': v, 'source': 'SOLGUARD-Bench', **g})
     res = {'approved': all(r['status'] == 'pass' for r in rows),
            'safety_ok': all(r['status'] == 'pass' for r in rows if r.get('safety')), 'gates': rows}
     if out:

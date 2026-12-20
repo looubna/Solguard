@@ -139,7 +139,7 @@ def _chain(days: list[dict]) -> dict:
     out = {}
     for r in rows:
         res = r['result']
-        out[r['id']] = None if 'error' in res else (res['atrium'], res.get('what'), res.get('rest_done') or 0)
+        out[r['id']] = None if 'error' in res else (res['solguard'], res.get('what'), res.get('rest_done') or 0)
     with E.Env() as env:
         named = {}
         from chain import cases as C

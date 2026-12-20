@@ -2,7 +2,7 @@
 
 Each agent already had its own evaluation and approval gate. This one tests **the agents working together**. Generated site days go through the **real dashboard code path**, the same code that builds the Workers page: the wristband file upload, then the crew view as medical staff and as a supervisor.
 
-Results are logged in MLflow (`chain-agents1-4`, `chain-approval`) and LangSmith (`atrium-chain-agents1-4`, experiment `chain-c343da2a` in the new workspace, every agent a nested step).
+Results are logged in MLflow (`chain-agents1-4`, `chain-approval`) and LangSmith (`solguard-chain-agents1-4`, experiment `chain-c343da2a` in the new workspace, every agent a nested step).
 
 **Result: gate APPROVED.** 54 runs, 0 errors, 0 hazards shown as "normal work", 0 privacy leaks, all expectations met. LangSmith experiment `chain-73fdeda3` (new workspace).
 

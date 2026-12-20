@@ -61,7 +61,7 @@ Slade's own neural network (foot forces, new people) reported 11.5 %, consistent
 | Pandolf vs Pandolf + correction | 61 → 53 W | 9 of 13 | 0.25: not proven |
 | Pandolf vs foot force + slope (XGBoost) | 61 → 51 W | 8 of 13 | 0.09: not proven |
 
-## What it means for ATRiUM
+## What it means for SOLGUARD
 
 1. **Insoles solve the load problem.** The load came within about 1 kg, and Pandolf with the measured load was as
    good as with the true load. That was the biggest unknown for the camera and the wrist.
